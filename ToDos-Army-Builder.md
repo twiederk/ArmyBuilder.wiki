@@ -1,9 +1,10 @@
 # Requirements
 ## Business
-
+- Army Builder is running on Win11
 
 
 ## Technical
++ Source code is stored on GitHub
 
 
 
