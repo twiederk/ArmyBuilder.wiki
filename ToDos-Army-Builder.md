@@ -10,8 +10,6 @@
 - New development with C# and TDD
   - check udemy course
   - install Visual Studio 2022
-- Remove unnecessary software
-  - Visual Studio 2010
 
 
 # Know-How
