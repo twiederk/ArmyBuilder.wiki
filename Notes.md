@@ -11,6 +11,7 @@
 * Windows 98 - Installation in VMware (https://youtu.be/7MzEVW48wSU?si=jrfWgFRS6cFY3xow)
 * vb6 migration - Migrating an ancient VB5 program to something newer? - Stack Overflow
 * https://stackoverflow.com/questions/62608392/migrating-an-ancient-vb5-program-to-something-newer
+* https://archive.org/details/microsoft-office-2007-sp3
 
 * https://herohammer-fanzine.com/#fanzine
 * https://grimlegatus.blogspot.com/2014/10/hero-hammer.html
