@@ -12,6 +12,8 @@
 - New development with C# and TDD
   - check udemy course
   - convert mdb to accdb
+    - [Convert MDBs into ACCDBs | DEVelopers HUT (devhut.net)](https://www.devhut.net/convert-mdbs-into-accdbs/)
+  - install Visual Studio 2022
 - Remove unnecessary software
   - Visual Studio 2010
   - WinRAR
