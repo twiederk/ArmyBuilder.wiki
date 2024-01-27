@@ -11,9 +11,7 @@
 # To-Dos
 - New development with C# and TDD
   - check udemy course
-- Convert Visual Basic source code to Visual Basic 6
-- Copy source code from Win98 to Win11
-- Get licence to convert 13142 lines of code
+  - convert mdb to accdb
 - Remove unnecessary software
   - Visual Studio 2010
   - WinRAR
@@ -22,7 +20,7 @@
   - Virtual machines
 - Remove unnecessary downloads
   - ISO files
-- Clean um download folder
+  - clean download folder
 - Store necessary software in proper folders
 - Analyse source of Army Builder
   - How many forms are there?
