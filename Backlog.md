@@ -6,6 +6,9 @@
 * Analyse source of Army Builder
   * How many forms are there? (screenshots)
 * Create own magic system
+  * Spells are like magic items, they provide extra power for additional point costs
+  * for each level a spell caster can buy a spell
+  * "Schädelplatzer-Test"!?
 * Rework magic items
 * Connect points to profile
   * exponential growth of point cost?
