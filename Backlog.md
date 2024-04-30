@@ -1,3 +1,4 @@
+# Implementation
 * Army Builder is running on Win11
 * Source code is stored on GitHub
 * New development with C# and TDD
@@ -5,6 +6,9 @@
   * install Visual Studio 2022
 * Analyse source of Army Builder
   * How many forms are there? (screenshots)
+* Place units on battlefield (Godot)
+
+# Rulesystem
 * Create own magic system
   * Spells are like magic items, they provide extra power for additional point costs
   * for each level a spell caster can buy a spell
