@@ -34,8 +34,7 @@
   * [Azure SQL Database Essentials | Microsoft Learn](https://learn.microsoft.com/en-us/shows/azure-sql-database-essentials/)
   * https://learn.microsoft.com/en-us/azure/azure-sql/database/quickstart-content-reference-guide?view=azuresql
 * Deployment artefact
-  * Install Shield
-  * Single executable file
+  * ClickOnce
 
 
 
