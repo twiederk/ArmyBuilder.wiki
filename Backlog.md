@@ -1,8 +1,18 @@
-# Implementation
-* New development with C# and TDD
-  * Udemy Business: C# Masterclass
-* Analyse source of Army Builder
-  * How many forms are there? (screenshots)
+# New development with C# and TDD
+* Udemy Business: C# Masterclass
+  * Common understanding of C#
+    * Chapter 1+: Introduction, Overview of Visual Studio, DataTypes And Variables
+  * How to build GUI
+    * Chapter 13: WPF - Windows Presentation Foundation
+    * Chapter 14: WPF Project - Currency Converter - Part 1
+    * Chapter 16: WPF Project - Currency Converter - Part 2
+    * Chapter 18: WPF Project - Currency Converter with GUI Database and API - Part 3
+  * Database
+    * Chapter 15: Using Databases With C#
+    * Chapter 17: Linq
+  * TDD
+    * Chapter 23: Unit Testing - Test Driven Development TDD
+
 
 # Rulesystem
 * Create own magic system
