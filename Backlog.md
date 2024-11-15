@@ -1,12 +1,8 @@
 # Implementation
-* Army Builder is running on Win11
-* Source code is stored on GitHub
 * New development with C# and TDD
-  * check udemy course
-  * install Visual Studio 2022
+  * Udemy Business: C# Masterclass
 * Analyse source of Army Builder
   * How many forms are there? (screenshots)
-* Place units on battlefield (Godot)
 
 # Rulesystem
 * Create own magic system
