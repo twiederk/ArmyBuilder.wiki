@@ -1,4 +1,15 @@
-# New development with C# and TDD
+# Goals
+* Build Windows desktop application using C# and TDD
+  * Create, read, update and delete army
+  * Print army on PDF
+  * Support multiple users
+* Build WebInterface
+  * Read and display army
+  * Support multiple users
+
+
+
+# Know-How
 * Udemy Business: C# Masterclass
   * Common understanding of C#
     * Chapter 1+: Introduction, Overview of Visual Studio, DataTypes And Variables
@@ -12,6 +23,21 @@
     * Chapter 17: Linq
   * TDD
     * Chapter 23: Unit Testing - Test Driven Development TDD
+* Cloud database
+  * How to setup, connect and retieve data
+  * [Azure SQL Database Essentials | Microsoft Learn](https://learn.microsoft.com/en-us/shows/azure-sql-database-essentials/)
+  * https://learn.microsoft.com/en-us/azure/azure-sql/database/quickstart-content-reference-guide?view=azuresql
+* Deployment artefact
+  * Install Shield
+  * Single executable file
+
+
+
+# Architecture
+* Where to store which data?
+  * READ ONLY: army books containing units with profile and equipment
+  * CRUD: army
+
 
 
 # Rulesystem
