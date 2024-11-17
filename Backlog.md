@@ -28,6 +28,8 @@
   * https://learn.microsoft.com/en-us/azure/azure-sql/database/quickstart-content-reference-guide?view=azuresql
 * Deployment artefact
   * ClickOnce
+* Read about Sync (see email)
+  * [Synchronizing Databases Using Microsoft Sync Framework](https://www.c-sharpcorner.com/article/synchronizing-databases-using-microsoft-sync-framework/)
 
 
 
