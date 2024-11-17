@@ -37,6 +37,15 @@
 * Where to store which data?
   * READ ONLY: army books containing units with profile and equipment
   * CRUD: army
+* Use sync framework to sync local and cloud database
+
+
+
+# GUI
+* Always display current point value of army
+* Create army by choosing army list
+* Add units to army. Units have a name. 
+* Add character, regiment, war machine, monster to unit
 
 
 
