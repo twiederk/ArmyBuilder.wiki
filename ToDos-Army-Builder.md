@@ -15,8 +15,6 @@
 # To-Dos
 * Implement zoo manger with sqlite
   * Chapter 15: Using Databases With C#
-* Why only one datarow?
-  * Test statement in sqlite
 * Create database on Azure
 * Read about Sync
 
