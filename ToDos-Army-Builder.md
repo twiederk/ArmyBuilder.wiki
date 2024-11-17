@@ -6,9 +6,7 @@
 
 ## Technical
 * [DONE] Learn to connect to sqlite
-* Learn how to setup Azure SQL database
-* Learn to connect and retrieve data from azure SQL database
-* Learn testing
+
 
 
 
