@@ -1,9 +1,3 @@
-* learn testing
-* Learn to connect to sqlite dB
-* Learn how to setup Azure SQL database
-* Learn to connect and retrieve data from azure SQL database
-
-
 # Goals
 * Build Windows desktop application using C# and TDD
   * Create, read, update and delete army
