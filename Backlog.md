@@ -19,7 +19,6 @@
     * Chapter 16: WPF Project - Currency Converter - Part 2
     * Chapter 18: WPF Project - Currency Converter with GUI Database and API - Part 3
   * Database
-    * Chapter 15: Using Databases With C#
     * Chapter 17: Linq
   * TDD
     * Chapter 23: Unit Testing - Test Driven Development TDD
