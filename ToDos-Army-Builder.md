@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Build WPF displaying data from database
+* [DONE] Build WPF displaying data from database
 
 
 
@@ -13,9 +13,12 @@
 # To-Dos
 * Implement "Remove Animal"
 * Implement "Add Animal to Zoo"
-* Create database on Azure
-* Read about Sync (see email)
-  * [Synchronizing Databases Using Microsoft Sync Framework](https://www.c-sharpcorner.com/article/synchronizing-databases-using-microsoft-sync-framework/)
+* Create release on GitHub
+  * Create release artifact with ClickOnce
+  * Publish release artifact on GitHub Pages
+  * Install release from GitHub pages
+  * Let Markus test the installation
+
 
 
 # Know-How
