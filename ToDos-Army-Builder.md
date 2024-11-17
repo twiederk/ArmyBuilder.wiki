@@ -16,7 +16,8 @@
 * Implement "Remove Animal"
 * Implement "Add Animal to Zoo"
 * Create database on Azure
-* Read about Sync
+* Read about Sync (see email)
+  * [Synchronizing Databases Using Microsoft Sync Framework](https://www.c-sharpcorner.com/article/synchronizing-databases-using-microsoft-sync-framework/)
 
 
 # Know-How
