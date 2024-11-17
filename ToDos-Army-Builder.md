@@ -13,8 +13,8 @@
 
 
 # To-Dos
-* Implement zoo manger with sqlite
-  * Chapter 15: Using Databases With C#
+* Implement "Remove Animal"
+* Implement "Add Animal to Zoo"
 * Create database on Azure
 * Read about Sync
 
