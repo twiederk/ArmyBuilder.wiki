@@ -11,8 +11,6 @@
 
 
 # To-Dos
-* Implement "Remove Animal"
-* Implement "Add Animal to Zoo"
 * Single release file
   * Create single release file with Visual Studio 2022
   * Upload it to d20cs
