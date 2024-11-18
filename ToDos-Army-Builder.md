@@ -1,6 +1,7 @@
 # Requirements
 ## Business
-* [DONE] Build WPF displaying data from database
+* [DONE] Build WPF application displaying data from database
+* Publish application
 
 
 
@@ -9,15 +10,19 @@
 
 
 
-
 # To-Dos
 * Implement "Remove Animal"
 * Implement "Add Animal to Zoo"
+* Single release file
+  * Create single release file with Visual Studio 2022
+  * Upload it to d20cs
+  * Download and install single release file
+* ClickOnce
+  * Create ClickOnce with Visual Studio 2022
+  * Upload it to d20cs
+  * Download and install application via ClickOnce
 * Create release on GitHub
-  * Create release artifact with ClickOnce
-  * Publish release artifact on GitHub Pages
-  * Install release from GitHub pages
-  * Let Markus test the installation
+* Let Markus test the publish process
 
 
 
