@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* Create release on GitHub
 * Let Markus test the publish process
 
 
