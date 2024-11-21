@@ -11,13 +11,14 @@
 * [DONE] Learn how to use dependency injection
 * [DONE] Learn how to use Dapper as ORM
 * Use ORM and dependency injection
-
+* Let Markus test the publish process
 
 
 # To-Dos
 * Implement Repository and use it via dependency injection
 * Replace existing database calls with dapper
-* Let Markus test the publish process
+* Fill zoo and animal listboxes only once with database call, later on use ObservableCollection to add items
+
 
 
 # Know-How
