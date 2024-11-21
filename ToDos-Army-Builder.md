@@ -16,12 +16,9 @@
 
 # To-Dos
 * Replace existing database calls with dapper
-  * ShowAssociatedAnimals
   * RemoveAnimalFromZoo_Click
   * AddAnimalToZoo_Click
 * Use dapper contrib
-* Fill zoo and animal listboxes only once with database call, later on use ObservableCollection to add items
-* How to fill and update the AccociatedAnimals listbox
 
 
 # Know-How
