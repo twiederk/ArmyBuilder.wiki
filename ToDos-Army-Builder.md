@@ -17,8 +17,6 @@
 # To-Dos
 * Replace existing database calls with dapper
   * ShowAssociatedAnimals
-  * DeleteZoo_Click
-  * DeleteAnimal_Click
   * RemoveAnimalFromZoo_Click
   * AddAnimalToZoo_Click
 * Use dapper contrib
