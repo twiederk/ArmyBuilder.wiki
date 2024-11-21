@@ -8,15 +8,16 @@
 
 ## Technical
 * [DONE] Learn to connect to sqlite
-* Learn how to use Dapper as ORM
-* Learn how to use dependency injection
+* [DONE] Learn how to use dependency injection
+* [DONE] Learn how to use Dapper as ORM
 * Use ORM and dependency injection
 
 
 
 # To-Dos
-* Let Markus test the publish process
+* Implement Repository and use it via dependency injection
 * Replace existing database calls with dapper
+* Let Markus test the publish process
 
 
 # Know-How
