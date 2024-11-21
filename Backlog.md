@@ -33,6 +33,15 @@
 
 
 
+# Project Setup
+* Setup solution with two projects
+  * ArmyBuilder
+    * Add sqlite, ORM and dependency injection
+  * ArmyBuilder.Test
+    * Add FluentAssertions
+
+
+
 # Architecture
 * Where to store which data?
   * READ ONLY: army books containing units with profile and equipment
