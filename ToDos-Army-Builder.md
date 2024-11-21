@@ -2,11 +2,15 @@
 ## Business
 * [DONE] Build WPF application displaying data from database
 * [DONE] Publish application
+* [DONE] Add menu bar with menu item
 
 
 
 ## Technical
 * [DONE] Learn to connect to sqlite
+* Learn how to use ORM
+* Learn how to use dependency injection
+* Use ORM and dependency injection
 
 
 
