@@ -17,6 +17,7 @@
 # To-Dos
 * Implement Repository and use it via dependency injection
 * Replace existing database calls with dapper
+* Use dapper contrib
 * Fill zoo and animal listboxes only once with database call, later on use ObservableCollection to add items
 
 
