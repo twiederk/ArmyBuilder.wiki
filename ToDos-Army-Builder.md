@@ -11,7 +11,7 @@
 * [DONE] Learn how to use dependency injection
 * [DONE] Learn how to use Dapper as ORM
 * [DONE] Use ORM and dependency injection
-* Let Markus test the publish process
+* [DONE] Let Markus test the publish process
 
 
 # To-Dos
