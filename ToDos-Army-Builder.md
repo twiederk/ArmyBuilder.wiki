@@ -15,8 +15,6 @@
 
 
 # To-Dos
-* Implement Zoo with list of animals
-  * Clear asso table when animal is deleted, also reload ups 
 * Use dapper contrib
 
 
