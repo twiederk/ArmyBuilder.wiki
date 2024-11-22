@@ -42,6 +42,11 @@
 
 
 
+# Deployment
+* Bug: ClickOnce overwrites the database during updating the application
+
+
+
 # Architecture
 * Where to store which data?
   * READ ONLY: army books containing units with profile and equipment
