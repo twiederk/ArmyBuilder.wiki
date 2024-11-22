@@ -10,10 +10,6 @@
 
 
 # Know-How
-* Learn how to create cloud database
-* Learn to connect to cloud database and retrieve data. 
-* Learn Drag'n'Drop in C#
-* Analyse Drag'n'Drop in web
 * Udemy Business: C# Masterclass
   * Common understanding of C#
     * Chapter 1+: Introduction, Overview of Visual Studio, DataTypes And Variables
