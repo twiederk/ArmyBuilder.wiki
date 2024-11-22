@@ -10,12 +10,12 @@
 * [DONE] Learn to connect to sqlite
 * [DONE] Learn how to use dependency injection
 * [DONE] Learn how to use Dapper as ORM
-* Use ORM and dependency injection
+* [DONE] Use ORM and dependency injection
 * Let Markus test the publish process
 
 
 # To-Dos
-* Use dapper contrib
+
 
 
 # Know-How
