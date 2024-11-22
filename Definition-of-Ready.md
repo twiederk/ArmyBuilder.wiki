@@ -1,2 +1,2 @@
 * Create new branch
-* Update version in title
+* Update version in MainWindow title
