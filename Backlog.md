@@ -26,8 +26,6 @@
   * How to setup, connect and retieve data
   * [Azure SQL Database Essentials | Microsoft Learn](https://learn.microsoft.com/en-us/shows/azure-sql-database-essentials/)
   * https://learn.microsoft.com/en-us/azure/azure-sql/database/quickstart-content-reference-guide?view=azuresql
-* Deployment artefact
-  * ClickOnce
 * Read about Sync (see email)
   * [Synchronizing Databases Using Microsoft Sync Framework](https://www.c-sharpcorner.com/article/synchronizing-databases-using-microsoft-sync-framework/)
 
@@ -36,7 +34,9 @@
 # Project Setup
 * Setup solution with two projects
   * ArmyBuilder
-    * Add sqlite, ORM and dependency injection
+    * Add sqlite
+    * Add dapper (ORM)
+    * Add dependency injection and verify with test class
   * ArmyBuilder.Test
     * Add FluentAssertions
 
