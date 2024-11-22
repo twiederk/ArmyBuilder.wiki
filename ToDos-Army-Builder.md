@@ -17,7 +17,6 @@
 # To-Dos
 * Replace existing database calls with dapper
   * RemoveAnimalFromZoo_Click
-  * AddAnimalToZoo_Click
 * Implement Zoo with list of animals
   * Clear asso table when animal is deleted, also reload ups 
 * Use dapper contrib
