@@ -5,7 +5,7 @@
 
 
 ## Technical
-* Learn how to create cloud database
+* [DONE] Learn how to create cloud database
 * Learn to connect to cloud database and retrieve data. 
 * Learn Drag'n'Drop in C#
 
