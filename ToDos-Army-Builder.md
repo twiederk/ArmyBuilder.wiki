@@ -16,6 +16,8 @@
 
 
 # Know-How
+* Fix security issue
+* Analyse current architecture
 
 
 
