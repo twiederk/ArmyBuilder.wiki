@@ -25,6 +25,7 @@
 * [Neuer Name für Azure Active Directory](https://learn.microsoft.com/de-de/entra/fundamentals/new-name)
 * [Use service principals & managed identities in Azure DevOps](https://learn.microsoft.com/en-us/azure/devops/integrate/get-started/authentication/service-principal-managed-identity?view=azure-devops&wt.mc_id=searchAPI_azureportal_inproduct_rmskilling&sessionId=55c08ba4de4d445a953c816f61ba3e12)
 * [Connect to and query Azure SQL Database using .NET and the Microsoft.Data.SqlClient library](https://learn.microsoft.com/en-us/azure/azure-sql/database/azure-sql-dotnet-quickstart?view=azuresql&tabs=visual-studio%2Cpasswordless%2Cservice-connector%2Cportal)
+* [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/?wt.mc_id=rmskilling_az_onboarding_showebpage_gdc)
 
 
 
