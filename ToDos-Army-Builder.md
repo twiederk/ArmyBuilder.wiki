@@ -14,7 +14,8 @@
 
 # To-Dos
 * Check all functions (buttons) in GUI
-  * Document bugs and fix them
+  * Add Zoo: fails
+  * Add Animal: fails
 * Create script which creates proper database in MSSQL
 
 
