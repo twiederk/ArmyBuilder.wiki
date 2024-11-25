@@ -1,13 +1,9 @@
 # Requirements
 ## Business
-* [DONE] Add Drag'n'Drop of to add animal to zoo
 
 
 
 ## Technical
-* [DONE] Learn how to create cloud database
-* [DONE] Learn Drag'n'Drop in C#
-* [DONE] Learn to connect to cloud database and retrieve data
 * Let Markus test the publish process
 
 
@@ -17,7 +13,7 @@
 
 
 # Idea
-* Create 2nd database user with ready only access
+
 
 
 # Know-How
