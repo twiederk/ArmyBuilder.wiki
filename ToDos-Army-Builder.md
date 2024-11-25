@@ -1,19 +1,25 @@
 # Requirements
 ## Business
-* Add Drag'n'Drop of to add animal to zoo
+* [DONE] Add Drag'n'Drop of to add animal to zoo
 
 
 
 ## Technical
 * [DONE] Learn how to create cloud database
-* Learn to connect to cloud database and retrieve data. 
-* Learn Drag'n'Drop in C#
+* [DONE] Learn Drag'n'Drop in C#
+* Learn to connect to cloud database and retrieve data
 * Let Markus test the publish process
 
 
+
 # To-Dos
-* Replace Add Animal To Zoo button with Drag'n'Drop
-  * Update database after drop
+* Check all functions (buttons) in GUI
+  * Document bugs and fix them
+* Create script which creates proper database in MSSQL
+
+
+
+# Idea
 * Create 2nd database user with ready only access
 
 
