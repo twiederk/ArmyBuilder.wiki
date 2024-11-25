@@ -1,4 +1,3 @@
-# Know-How
 * Udemy Business: C# Masterclass
   * Common understanding of C#
     * Chapter 1+: Introduction, Overview of Visual Studio, DataTypes And Variables
