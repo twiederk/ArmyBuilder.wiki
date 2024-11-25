@@ -7,16 +7,12 @@
 ## Technical
 * [DONE] Learn how to create cloud database
 * [DONE] Learn Drag'n'Drop in C#
-* Learn to connect to cloud database and retrieve data
+* [DONE] Learn to connect to cloud database and retrieve data
 * Let Markus test the publish process
 
 
 
 # To-Dos
-* Check all functions (buttons) in GUI
-  * Add Zoo: fails
-  * Add Animal: fails
-* Create script which creates proper database in MSSQL
 
 
 
