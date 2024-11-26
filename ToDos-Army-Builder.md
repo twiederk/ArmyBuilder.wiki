@@ -13,8 +13,8 @@
     * Add sqlite
     * Add dapper (ORM)
     * Add dependency injection and verify with test class
-  * ArmyBuilder.Test
-    * Add FluentAssertions
+  * [DONE] ArmyBuilder.Test
+    * [DONE] Add FluentAssertions
 * Publish with ClickOnce to /download/armybuilder
 
 * Let Markus test the publish process
