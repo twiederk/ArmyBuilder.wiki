@@ -9,8 +9,8 @@
 
 ## Technical
 * Use ZooDB2 instead of MyZooManangerDB
+  * Create separate schema for Zoo Manager (zoo) and Army Builder (army)
   * Delete MyZooManagerDB
-* Use different schematas for different applications
 * Setup solution with two projects
   * ArmyBuilder
     * Add sqlite
