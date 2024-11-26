@@ -9,14 +9,6 @@
 
 
 
-# Project Setup
-* Setup solution with two projects
-  * ArmyBuilder
-    * Add sqlite
-    * Add dapper (ORM)
-    * Add dependency injection and verify with test class
-  * ArmyBuilder.Test
-    * Add FluentAssertions
 
 
 
