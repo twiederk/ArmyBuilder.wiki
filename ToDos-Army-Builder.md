@@ -2,7 +2,7 @@
 ## Business
 * Create application with
   * [DONE] title "Warhammer Armeelisten (v0.1.0.0)"
-  * menu bar containing "Datei" menu with menu item "Neu..."
+  * [DONE] menu bar containing "Datei" menu with menu item "Neu..."
   * by selecting "Neu..." display list of army lists
 
 
@@ -24,6 +24,8 @@
 
 
 # Idea
+* Add icon for Army Builder
+* Replace menu bar with modern user interface like in MS Word
 * Create separate schema for Zoo Manager (zoo) and Army Builder (army)
 
 
