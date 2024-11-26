@@ -3,7 +3,7 @@
 * Create application with
   * menu bar containing "Datei" menu with menu item "Neu..."
     * by selecting "Neu..." display list of army lists
-  * title "Army Builder (v0.1.0.0)"
+  * [DONE] title "Warhammer Armeelisten (v0.1.0.0)"
 
 
 
