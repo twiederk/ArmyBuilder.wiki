@@ -15,6 +15,7 @@
     * Add dependency injection and verify with test class
   * ArmyBuilder.Test
     * Add FluentAssertions
+* Publish with ClickOnce to /download/armybuilder
 
 * Let Markus test the publish process
 
