@@ -14,7 +14,6 @@
   * [DONE] ArmyBuilder.Test
     * [DONE] Add FluentAssertions
 * Publish with ClickOnce to /download/armybuilder
-
 * Let Markus test the publish process
 
 
@@ -26,6 +25,15 @@
 # Idea
 * Add icon for Army Builder
 * Replace menu bar with modern user interface like in MS Word
+  * Get code from GitHub CoPilot
+  * Create colored bar to the left containing New icon to create new army
+  * List existing armies in center of screen with information about
+    * Army list
+    * Points
+    * Author
+    * Date of creation
+    * Date of last update
+    * Number of battles won and lost
 * Create separate schema for Zoo Manager (zoo) and Army Builder (army)
 
 
