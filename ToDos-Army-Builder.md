@@ -3,7 +3,7 @@
 * Create application with
   * [DONE] title "Warhammer Armeelisten (v0.1.0.0)"
   * [DONE] menu bar containing "Datei" menu with menu item "Neu..."
-  * by selecting "Neu..." display list of army lists
+  * by selecting "Neu..." display list of army lists from database
 
 
 
@@ -13,21 +13,20 @@
     * [DONE] Add dependency injection and verify with test class
   * [DONE] ArmyBuilder.Test
     * [DONE] Add FluentAssertions
-* Publish with ClickOnce to /download/armybuilder
+* Publish with ClickOnce to GitHub pages
 * Let Markus test the publish process
 
 
 
 # To-Dos
 * Rename table army to armylist
-* Create packages/folders to structure code files (GUI and Domain)
 * Display available army lists in list box of NewArmyView
 * Display the name of the selected army list in ArmyView
-
 * Create separate report for publishing releases to GitHub pages
 
 
 # Idea
+* Create GUI package for GUI classes
 * Add icon for Army Builder
 * Replace menu bar with modern user interface like in MS Word
   * Get code from GitHub CoPilot
