@@ -19,9 +19,7 @@
 
 
 # To-Dos
-* Analyse warhammer database from Army Builder of Battle Axe Online
-* Create sqlite database containing army lists
-* Connect to sqlite database and retrieve army lists
+* Rename table army to  armylist
 * Display available army lists in list box of NewArmyView
 * Display the name of the selected army list in ArmyView
 
