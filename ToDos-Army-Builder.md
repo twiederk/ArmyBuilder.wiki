@@ -19,10 +19,13 @@
 
 
 # To-Dos
-* Rename table army to armylist
+* Create IArmyBuilderRepository interface
+* Implement IArmyBuilderRepositorySqlite
+* Retrieve army lists from sqlite database
 * Display available army lists in list box of NewArmyView
 * Display the name of the selected army list in ArmyView
 * Create separate report for publishing releases to GitHub pages
+* What is `PRAGMA foreign_keys=OFF;`
 
 
 # Idea
