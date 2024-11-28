@@ -19,11 +19,13 @@
 
 
 # To-Dos
-* Rename table army to  armylist
+* Rename table army to armylist
 * Move class ArmyList from Test project to Prod
 * Create packages/folders to structure code files (GUI and Domain)
 * Display available army lists in list box of NewArmyView
 * Display the name of the selected army list in ArmyView
+
+* Create separate report for publishing releases to GitHub pages
 
 
 # Idea
