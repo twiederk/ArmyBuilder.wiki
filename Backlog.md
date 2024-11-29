@@ -9,10 +9,25 @@
 
 
 
+# Technical Dept
+* Fix names: armybuilder.db and ArmyBuilderTest.db
+* Use in-memory database for tests
 
 
 
 # GUI
+* Create GUI package for GUI classes
+* Add icon for Army Builder
+* Replace menu bar with modern user interface like in MS Word
+  * Get code from GitHub CoPilot
+  * Create colored bar to the left containing New icon to create new army
+  * List existing armies in center of screen with information about
+    * Army list
+    * Points
+    * Author
+    * Date of creation
+    * Date of last update
+    * Number of battles won and lost
 * Always display current point value of army
 * Create army by choosing army list
 * Add units to army. Units have a name. 
@@ -22,6 +37,7 @@
 
 # Database
 * Create 2nd database user with ready only access
+* Create separate schema for Zoo Manager (zoo) and Army Builder (army)
 
 
 
