@@ -19,7 +19,10 @@
 
 
 # To-Dos
-* Create separate report for publishing releases to GitHub pages
+* Create separate repository for publishing releases to GitHub pages
+* Create publish configuration in Visual Studio 2022
+* Commit build artifact to separate respository and push it
+* Check under https://twiederk.github.io/<repo-name>/
 
 
 # Idea
