@@ -19,10 +19,7 @@
 
 
 # To-Dos
-* Create separate repository for publishing releases to GitHub pages
-* Create publish configuration in Visual Studio 2022
-* Commit build artifact to separate respository and push it
-* Check under https://twiederk.github.io/<repo-name>/
+* Check under https://twiederk.github.io/ArmyBuilderPublish/
 
 
 # Idea
