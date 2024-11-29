@@ -30,6 +30,7 @@
 
 
 # Idea
+* Use in-memory database for tests
 * Create GUI package for GUI classes
 * Add icon for Army Builder
 * Replace menu bar with modern user interface like in MS Word
