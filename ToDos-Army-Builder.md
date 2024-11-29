@@ -19,8 +19,6 @@
 
 
 # To-Dos
-* Create IArmyBuilderRepository interface
-* Implement IArmyBuilderRepositorySqlite
 * Retrieve army lists from sqlite database
 * Display available army lists in list box of NewArmyView
 * Display the name of the selected army list in ArmyView
