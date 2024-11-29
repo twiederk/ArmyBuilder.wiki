@@ -3,7 +3,7 @@
 * Create application with
   * [DONE] title "Warhammer Armeelisten (v0.1.0.0)"
   * [DONE] menu bar containing "Datei" menu with menu item "Neu..."
-  * by selecting "Neu..." display list of army lists from database
+  * [DONE] by selecting "Neu..." display list of army lists from database
 
 
 
@@ -19,13 +19,11 @@
 
 
 # To-Dos
-* Translate name of army lists to german
 * Create separate report for publishing releases to GitHub pages
-* What is `PRAGMA foreign_keys=OFF;`
-* Fix names: armybuilder.db and ArmyBuilderTest.db
 
 
 # Idea
+* Fix names: armybuilder.db and ArmyBuilderTest.db
 * Use in-memory database for tests
 * Create GUI package for GUI classes
 * Add icon for Army Builder
