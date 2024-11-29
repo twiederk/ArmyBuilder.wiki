@@ -13,13 +13,13 @@
     * [DONE] Add dependency injection and verify with test class
   * [DONE] ArmyBuilder.Test
     * [DONE] Add FluentAssertions
-* Publish with ClickOnce to GitHub pages
+* [DONE] Publish with ClickOnce to GitHub pages
 * Let Markus test the publish process
 
 
 
 # To-Dos
-* Check under https://twiederk.github.io/ArmyBuilderPublish/
+
 
 
 # Idea
