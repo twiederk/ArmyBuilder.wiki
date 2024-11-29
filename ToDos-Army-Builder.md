@@ -19,9 +19,7 @@
 
 
 # To-Dos
-* Retrieve army lists from sqlite database
-* Display available army lists in list box of NewArmyView
-* Display the name of the selected army list in ArmyView
+* Translate name of army lists to german
 * Create separate report for publishing releases to GitHub pages
 * What is `PRAGMA foreign_keys=OFF;`
 * Fix names: armybuilder.db and ArmyBuilderTest.db
