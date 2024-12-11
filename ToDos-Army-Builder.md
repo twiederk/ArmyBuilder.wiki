@@ -1,7 +1,7 @@
 # Requirements
 ## Business
-* Display character, regiment, war machine and monster of army list in a list box
 * Add icon for Army Builder
+* Display character, regiment, war machine and monster of army list in a list box
 
 
 ## Technical
@@ -12,6 +12,7 @@
 
 # To-Dos
 * Update version in publish settings
+* Add icon by using properties of project
 
 
 
