@@ -11,6 +11,7 @@
 
 
 # To-Dos
+* Update version in publish settings
 
 
 
