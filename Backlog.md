@@ -10,14 +10,11 @@
 
 
 # Technical Dept
-* Fix names: armybuilder.db and ArmyBuilderTest.db
 * Use in-memory database for tests
 
 
 
 # GUI
-* Create GUI package for GUI classes
-* Add icon for Army Builder
 * Replace menu bar with modern user interface like in MS Word
   * Get code from GitHub CoPilot
   * Create colored bar to the left containing New icon to create new army
