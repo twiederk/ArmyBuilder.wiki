@@ -13,7 +13,8 @@
 # To-Dos
 * Update version in publish settings
 * Add icon by using properties of project
-* remove base_width and base_height from table main_model
+* remove `base_width` and `base_height` from table `main_model`
+* remove `base_width` and `base_height` from table `profile`
 
 
 
