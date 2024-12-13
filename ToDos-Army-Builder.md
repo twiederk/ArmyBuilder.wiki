@@ -12,7 +12,7 @@
 
 # To-Dos
 * Create classes
-  * ArmyList
+  * ✅ ArmyList
   * ArmyCategory
   * MainModel
   * SingleModel
