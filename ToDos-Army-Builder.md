@@ -11,7 +11,13 @@
 
 
 # To-Dos
-* Update version in publish settings
+* Create classes
+  * ArmyList
+  * ArmyCategory
+  * MainModel
+  * SingleModel
+  * Profile
+* Load data with dapper into classes
 * remove `base_width` and `base_height` from table `main_model`
 * remove `base_width` and `base_height` from table `profile`
 
