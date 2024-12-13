@@ -1,7 +1,50 @@
 # SQLite
+## Export
 * To export database
   * ``sqlite3 your_database_name.db .dump > output.sql``
 * To export only the schema without data:
   * ``sqlite3 your_database_name.db ".schema" > schema.sql``
 * To export a specific table:
   * ``sqlite3 your_database_name.db ".dump table_name" > output.sql``
+
+## Import
+### Create and import
+* Create empty database: `sqlite3 armybuilder.db`
+* Create schema and import data
+```
+.read create_database_sqlite.sql
+.read data.sql
+```
+
+### Verification
+
+```
+SELECT count(*) FROM army_list;
+-- => 15
+SELECT count(*) FROM army_category;
+-- => 4
+SELECT count(*) FROM profile;
+-- => 867
+SELECT count(*) FROM main_model;
+-- => 1093
+SELECT count(*) FROM single_model;
+-- => 1242
+```
+
+## Select statements
+```
+-- count main models by army list
+SELECT al.name, count(*) FROM army_list al, main_model mm WHERE al.id = mm.army_list_id GROUP BY mm.army_list_id;
+
+
+-- display main models of high elf army list
+SELECT al.name, mm.name FROM army_list al, main_model mm WHERE al.id = mm.army_list_id AND al.id = 7;
+
+
+-- display single models of high elf army list
+SELECT al.name, mm.name, sm.name FROM army_list al, main_model mm, single_model sm WHERE al.id = mm.army_list_id AND mm.id = sm.main_model_id AND al.id = 7;
+
+ 
+-- display single models with profile of high elf army list
+SELECT al.name, ac.category, mm.name, mm.points, sm.name, p.movement, p.weapon_skill, p.ballistic_skill, p.strength, p.toughness, p.wounds, p.initiative, p.attacks, p.moral, p.points FROM army_list al, army_category ac, main_model mm, single_model sm, profile p WHERE mm.army_category_id = ac.id AND al.id = mm.army_list_id AND mm.id = sm.main_model_id AND sm.profile_id = p.id AND al.id = 7 ORDER BY ac.category, mm.name;
+```
