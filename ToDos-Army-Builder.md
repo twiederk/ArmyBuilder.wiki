@@ -11,13 +11,7 @@
 
 
 # To-Dos
-* Create classes
-  * ✅ ArmyList
-  * ArmyCategory
-  * MainModel
-  * SingleModel
-  * Profile
-* Load data with dapper into classes
+* Load MainModel with all SingleModels and their Profile for an army list
 * remove `base_width` and `base_height` from table `main_model`
 * remove `base_width` and `base_height` from table `profile`
 
