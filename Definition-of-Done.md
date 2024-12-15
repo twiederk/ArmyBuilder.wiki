@@ -1,6 +1,10 @@
 * Create pull request and merge code into main branch
   * Squash and merge
+  * Title: Version: x.x.x.x
+  * Description: Content of commit
 * Create release on GitHub
+  * Tag: Version_x_x_x_x
+  * Description: Content of commit
 * Publish in Visual Studio 2022 to ArmyBuilderPublish
   * WARNING: change the autolfcr setting in git first
   * commit and push published files
