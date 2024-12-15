@@ -1,3 +1,4 @@
+* Rebase and squash on main branch
 * Create pull request and merge code into main branch
 * Create release on GitHub
 * Publish in Visual Studio 2022 to ArmyBuilderPublish
