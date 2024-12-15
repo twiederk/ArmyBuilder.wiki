@@ -29,6 +29,9 @@
 * Always display current point value of army
 * Add units to army. Units have a name. 
 * Add character, regiment, war machine, monster to unit
+## Allies
+* Display drop down containing allied army lists
+* Every unit belonging to another army list counts a ally
 
 
 
