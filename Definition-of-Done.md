@@ -6,9 +6,9 @@
   * Tag: Version_x_x_x_x
   * Description: Content of commit
 * Publish in Visual Studio 2022 to ArmyBuilderPublish
-  * WARNING: change the autolfcr setting in git first
+  * WARNING: change the autolfcr setting in git first `git config --global core.autocrlf false`
   * commit and push published files
-  * WARNING: change the autolfcr setting in git back
+  * WARNING: change the autolfcr setting in git back `git config --global core.autocrlf true`
   * check [GitHub actions](https://github.com/twiederk/ArmyBuilderPublish/actions)
   * install [newest version](https://twiederk.github.io/ArmyBuilderPublish/)
 
