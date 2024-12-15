@@ -11,6 +11,7 @@
 
 # Technical Dept
 * Use in-memory database for tests
+* Fix names: armybuilder.db and ArmyBuilderTest.db
 
 
 
@@ -26,7 +27,6 @@
     * Date of last update
     * Number of battles won and lost
 * Always display current point value of army
-* Create army by choosing army list
 * Add units to army. Units have a name. 
 * Add character, regiment, war machine, monster to unit
 
@@ -35,6 +35,8 @@
 # Database
 * Create 2nd database user with ready only access
 * Create separate schema for Zoo Manager (zoo) and Army Builder (army)
+* remove `base_width` and `base_height` from table `main_model`
+* remove `base_width` and `base_height` from table `profile`
 
 
 
