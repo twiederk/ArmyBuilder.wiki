@@ -6,7 +6,7 @@
 
 ## Technical
 * Fix names: armybuilder.db and ArmyBuilderTest.db
-* Create GUI package for GUI classes
+*[DONE] Create GUI package for GUI classes
 
 
 
