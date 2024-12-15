@@ -1,22 +1,26 @@
 # Requirements
 ## Business
 * [DONE] Add icon for Army Builder
-* Display character, regiment, war machine and monster of army list in a list box
+* [DONE] Display character, regiment, war machine and monster of army list in a list box
 
 
 ## Technical
-* Fix names: armybuilder.db and ArmyBuilderTest.db
-*[DONE] Create GUI package for GUI classes
+* [DONE] Create GUI package for GUI classes
 
 
 
 # To-Dos
-* remove `base_width` and `base_height` from table `main_model`
-* remove `base_width` and `base_height` from table `profile`
 
 
 
 # Idea
+* remove `base_width` and `base_height` from table `main_model`
+* remove `base_width` and `base_height` from table `profile`
+* Fix names: armybuilder.db and ArmyBuilderTest.db
+ArmyView
+* Filter list box of army list by character, trooper, war machines and monster
+* Display detail information about selected main model (name, description, points)
+* Display detail information about single model of selected main model (name, description, profile)
 
 
 
