@@ -11,6 +11,8 @@
 
 
 # To-Dos
+* Display error message, if no army list is selected and the OK button is pressed
+* Create compontent to display single models and profile
 
 
 
