@@ -15,7 +15,9 @@
 
 
 # Idea
-* How to display description of single model?
+* Display description of single model
+* Display number of miniatures of main models
+* Calculate save of single model
 
 
 
