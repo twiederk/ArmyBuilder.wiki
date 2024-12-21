@@ -11,12 +11,11 @@
 
 
 # To-Dos
-* Does single models have a description
-
 
 
 
 # Idea
+* How to display description of single model?
 
 
 
