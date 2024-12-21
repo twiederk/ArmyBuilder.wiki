@@ -18,6 +18,7 @@
 * Display description of single model
 * Display number of miniatures of main models
 * Calculate save of single model
+* Display army category of main model in German
 
 
 
