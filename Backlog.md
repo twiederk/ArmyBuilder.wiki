@@ -16,19 +16,15 @@
 
 
 # GUI
-* Replace menu bar with modern user interface like in MS Word
-  * Get code from GitHub CoPilot
-  * Create colored bar to the left containing New icon to create new army
-  * List existing armies in center of screen with information about
-    * Army list
-    * Points
-    * Author
-    * Date of creation
-    * Date of last update
-    * Number of battles won and lost
 * Always display current point value of army
-* Add units to army. Units have a name. 
 * Add character, regiment, war machine, monster to unit
+* Display description of single model
+* Display number of miniatures of main models
+* Display army category of main model in German
+* Calculate and display save of single model
+
+
+
 ## Allies
 * Display drop down containing allied army lists
 * Every unit belonging to another army list counts a ally
@@ -40,6 +36,7 @@
 * Create separate schema for Zoo Manager (zoo) and Army Builder (army)
 * remove `base_width` and `base_height` from table `main_model`
 * remove `base_width` and `base_height` from table `profile`
+* Rename Musician and Standard Bearer MainModels to Musiker and Standartenträger
 
 
 
