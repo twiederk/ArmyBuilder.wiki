@@ -19,6 +19,16 @@
 
 
 # To-Dos
+* Army
+  * points = sum of unit points
+  * Unit(s)
+    * MainModel(s)
+    * Count of MainModel
+    * points = sum of count of MainModel(s)
+      * SingleModel
+        * Profile
+        * Options
+        * points = Profile + Options
 
 
 
