@@ -36,7 +36,7 @@
 * Create separate schema for Zoo Manager (zoo) and Army Builder (army)
 * remove `base_width` and `base_height` from table `main_model`
 * remove `base_width` and `base_height` from table `profile`
-* Rename Musician and Standard Bearer MainModels to Musiker and Standartenträger
+
 
 
 
