@@ -19,6 +19,7 @@
 
 
 # To-Dos
+* Use TDD to create the following data structure
 * Army
   * points = sum of unit points
   * Unit(s)
@@ -29,6 +30,7 @@
         * Profile
         * Options
         * points = Profile + Options
+* Understand TreeView to display this data structure
 
 
 
