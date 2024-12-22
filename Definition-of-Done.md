@@ -4,6 +4,7 @@
   * Description: Content of commit
 * Create release on GitHub
   * Tag: Version_x_x_x_x
+  * Release title: Version x.x.x.x
   * Description: Content of commit
 * Publish in Visual Studio 2022 to ArmyBuilderPublish
   * WARNING: change the autolfcr setting in git first `git config --global core.autocrlf false`
