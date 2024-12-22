@@ -23,6 +23,7 @@
 
 
 # Idea
+* Extract view components in ArmyView in different componentes/classes
 
 
 
