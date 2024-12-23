@@ -2,9 +2,9 @@
 ## Business
 * Rename Musician and Standard Bearer MainModels to Musiker and Standartenträger
 * Display army
-  * Army (Name, Points)
+  * [DONE] Army (Name, Points)
    * Unit (Name, Points)
-      * MainModel (Name, Count, Points) 
+      * [DONE] MainModel (Count, Name, Points) 
         * [DONE] SingleModel (Name, Profile)
 * Add units to army using Drag'n'Drop 
 
@@ -16,7 +16,6 @@
 
 
 # To-Dos
-* Use TDD to create the following data structure
 * Army
   * points = sum of unit points
   * Unit(s)
@@ -27,7 +26,6 @@
         * Profile
         * Options
         * points = Profile + Options
-* Add entity classes as data to TreeNodes
 
 
 # Idea
