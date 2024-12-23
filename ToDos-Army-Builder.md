@@ -1,10 +1,10 @@
 # Requirements
 ## Business
 * Rename Musician and Standard Bearer MainModels to Musiker and Standartenträger
-* Display army with points
-  * Army.Name, army.Points
-   * Unit.Name, unit.Points
-      * MainModel (Name, count points) 
+* Display army
+  * Army (Name, Points)
+   * Unit (Count, Name, Points)
+      * MainModel (Name, Count, Points) 
         * SingleModel (Name, Profile)
 * Add units to army using Drag'n'Drop 
 
