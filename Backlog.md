@@ -12,11 +12,24 @@
 # Technical Dept
 * Use in-memory database for tests
 * Fix names: armybuilder.db and ArmyBuilderTest.db
+* Where to store the count of MainModels?
+* Extract view components in ArmyView in different componentes/classes
 
 
 
 # GUI
 * Always display current point value of army
+  * Update points when MainModel is dropped on Army/Unit
+* Display heading of Profile in DataTemplate of SingleModelNode
+* Replace menu bar with modern user interface like in MS Word
+  * Create colored bar to the left containing New icon to create new army
+  * List existing armies in center of screen with information about
+    * Army list
+    * Points
+    * Author
+    * Date of creation
+    * Date of last update
+    * Number of battles won and lost
 * Add character, regiment, war machine, monster to unit
 * Display description of single model
 * Display number of miniatures of main models
