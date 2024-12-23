@@ -16,12 +16,15 @@
 
 
 # To-Dos
+* Create tests for ArmyTreeNode.AddUnit and Army.AddUnit
+* Create tests for UnitTreeNode.AddMainModel and Unit.AddMainModel
+* Create Clone of droppedMainModel
+* Find better name for class Pair
 
 
 
 # Idea
 * Where to store the count of MainModels?
-  * Find better name for class Pair
 * Display heading of Profile in DataTemplate of SingleModelNode
 * Extract view components in ArmyView in different componentes/classes
 * Replace menu bar with modern user interface like in MS Word
