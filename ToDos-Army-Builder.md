@@ -17,6 +17,7 @@
 
 # To-Dos
 * Implement calculation of points of Army and Unit
+* Find better name for class Pair
 
 
 
