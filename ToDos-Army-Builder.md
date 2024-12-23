@@ -7,7 +7,7 @@
         * [DONE] SingleModel (Name, Profile)
 * [DONE] Calculate points of army
 * [DONE] Rename Musician and Standard Bearer MainModels to Musiker and Standartenträger
-* Add units to army using Drag'n'Drop
+* [DONE] Add units to army using Drag'n'Drop
 
 
 
@@ -16,8 +16,7 @@
 
 
 # To-Dos
-* Create tests for ArmyTreeNode.AddUnit and Army.AddUnit
-* Create tests for UnitTreeNode.AddMainModel and Unit.AddMainModel
+
 
 
 
