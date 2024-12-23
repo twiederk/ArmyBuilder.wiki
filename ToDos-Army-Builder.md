@@ -5,9 +5,9 @@
     * [DONE]Unit (Name, Points)
       * [DONE] MainModel (Count, Name, Points) 
         * [DONE] SingleModel (Name, Profile)
-* Calculate points of army
-* Add units to army using Drag'n'Drop
+* [DONE] Calculate points of army
 * [DONE] Rename Musician and Standard Bearer MainModels to Musiker and Standartenträger
+* Add units to army using Drag'n'Drop
 
 
 
@@ -16,12 +16,12 @@
 
 
 # To-Dos
-* Implement calculation of points of Army and Unit
-* Find better name for class Pair
 
 
 
 # Idea
+* Where to store the count of MainModels?
+  * Find better name for class Pair
 * Display heading of Profile in DataTemplate of SingleModelNode
 * Extract view components in ArmyView in different componentes/classes
 * Replace menu bar with modern user interface like in MS Word
