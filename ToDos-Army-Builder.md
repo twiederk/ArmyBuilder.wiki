@@ -30,8 +30,7 @@
         * Profile
         * Options
         * points = Profile + Options
-* Understand TreeView to display this data structure
-
+* Add entity classes as data to TreeNodes
 
 
 # Idea
