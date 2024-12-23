@@ -5,7 +5,7 @@
   * Army (Name, Points)
    * Unit (Count, Name, Points)
       * MainModel (Name, Count, Points) 
-        * SingleModel (Name, Profile)
+        * [DONE] SingleModel (Name, Profile)
 * Add units to army using Drag'n'Drop 
 
 
