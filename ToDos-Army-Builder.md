@@ -18,7 +18,6 @@
 # To-Dos
 * Create tests for ArmyTreeNode.AddUnit and Army.AddUnit
 * Create tests for UnitTreeNode.AddMainModel and Unit.AddMainModel
-* Create Clone of droppedMainModel
 * Update points when MainModel is dropped on Army/Unit
 
 
