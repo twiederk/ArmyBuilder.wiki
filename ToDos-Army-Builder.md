@@ -1,9 +1,9 @@
 # Requirements
 ## Business
 * Rename Musician and Standard Bearer MainModels to Musiker and Standartenträger
-* Display army
+* [DONE] Display army
   * [DONE] Army (Name, Points)
-   * Unit (Name, Points)
+    * [DONE]Unit (Name, Points)
       * [DONE] MainModel (Count, Name, Points) 
         * [DONE] SingleModel (Name, Profile)
 * Add units to army using Drag'n'Drop 
@@ -16,16 +16,11 @@
 
 
 # To-Dos
-* Army
-  * points = sum of unit points
-  * Unit(s)
-    * MainModel(s)
-    * Count of MainModel
-    * points = sum of count of MainModel(s)
-      * SingleModel
-        * Profile
-        * Options
-        * points = Profile + Options
+* Unit class must store count of MainModels
+* UnitTreeNode
+  * create children out of list of MainModels and count
+* Implement calculation of points of Army and Unit
+
 
 
 # Idea
