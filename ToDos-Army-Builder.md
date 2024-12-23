@@ -5,8 +5,9 @@
     * [DONE]Unit (Name, Points)
       * [DONE] MainModel (Count, Name, Points) 
         * [DONE] SingleModel (Name, Profile)
-* Add units to army using Drag'n'Drop 
-* Rename Musician and Standard Bearer MainModels to Musiker and Standartenträger
+* Calculate points of army
+* Add units to army using Drag'n'Drop
+* [DONE] Rename Musician and Standard Bearer MainModels to Musiker and Standartenträger
 
 
 
