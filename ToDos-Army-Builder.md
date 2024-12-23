@@ -31,6 +31,7 @@
 
 
 # Idea
+* Display heading of Profile in DataTemplate of SingleModelNode
 * Extract view components in ArmyView in different componentes/classes
 * Replace menu bar with modern user interface like in MS Word
   * Create colored bar to the left containing New icon to create new army
