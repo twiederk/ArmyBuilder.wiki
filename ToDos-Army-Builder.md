@@ -20,7 +20,6 @@
 * Create tests for UnitTreeNode.AddMainModel and Unit.AddMainModel
 * Create Clone of droppedMainModel
 * Update points when MainModel is dropped on Army/Unit
-* Remove duplicate code in list*_Drop methods
 
 
 
