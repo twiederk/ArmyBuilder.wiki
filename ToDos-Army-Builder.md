@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* Check if tests are green
 * MainModel should calculate points with Count * Points
 * Unit should calculate points by just summing up the MainModel.Points
 * Check Udemy tutorials about Observable points
