@@ -21,6 +21,7 @@
 
 # Idea
 * Points must know their ArmyCatetory
+* Added increase and decrease of MainModel.Count
 
 
 
