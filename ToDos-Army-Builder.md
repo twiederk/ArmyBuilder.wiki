@@ -10,8 +10,8 @@
 
 
 # To-Dos
-* MainModel should calculate points with Count * Points
-* Unit should calculate points by just summing up the MainModel.Points
+* Display MainModel.Count like "10x"
+* Display MainModel.Name with Points "Spearmen (12)"
 * Check Udemy tutorials about Observable points
 * Check Udemy tutorials about Events points
 * Ask AI about observable points
