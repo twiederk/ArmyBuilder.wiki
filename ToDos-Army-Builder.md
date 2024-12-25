@@ -20,6 +20,7 @@
 
 
 # Idea
+* Points must know their ArmyCatetory
 
 
 
