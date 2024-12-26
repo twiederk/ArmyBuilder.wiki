@@ -10,8 +10,6 @@
 
 
 # To-Dos
-* Display MainModel.Count like "10x"
-* Display MainModel.Name with Points "Spearmen (12)"
 * Check Udemy tutorials about Observable points
 * Check Udemy tutorials about Events points
 * Ask AI about observable points
@@ -19,6 +17,7 @@
 
 
 # Idea
+* Display total point to right of TreeView, use whole width for each TreeNode
 * Points must know their ArmyCatetory
 * Added increase and decrease of MainModel.Count
 
