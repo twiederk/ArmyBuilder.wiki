@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * [DONE] Add count to MainModel
-* Update points when MainModel is added to Army/Unit
+* [DONE] Update points when MainModel is added to Army/Unit
 * Start new army with empty instance of Army 
 
 
