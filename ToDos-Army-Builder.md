@@ -17,6 +17,7 @@
 
 
 # To-Dos
+* Add unit tests to load example army from database
 
 
 
