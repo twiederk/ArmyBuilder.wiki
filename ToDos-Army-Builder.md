@@ -9,8 +9,6 @@
     * Points
     * Author
     * Date of creation
-    * Date of last update
-    * Number of battles won and lost
 
 
 
