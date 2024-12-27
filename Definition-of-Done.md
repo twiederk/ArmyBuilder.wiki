@@ -1,7 +1,7 @@
 * All unit tests are green (21 Tests)
 * Create pull request and merge code into main branch
   * Squash and merge
-  * Title: Version: x.x.x.x
+  * Title: Version: x.x.x.x (Remove #-Hash from title)
   * Description: Content of commit
 * Create release on GitHub
   * Tag: Version_x_x_x_x
