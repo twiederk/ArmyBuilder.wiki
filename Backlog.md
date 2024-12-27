@@ -1,6 +1,6 @@
 # Goals
 * Build Windows desktop application using C# and TDD
-  * Create, read, update and delete army
+  * Create✅, read, update and delete army
   * Print army on PDF
   * Support multiple users
 * Build WebInterface
@@ -10,31 +10,18 @@
 
 
 # Technical Dept
+* Points must know their ArmyCatetory
+* Extract view components in ArmyView in different componentes/classes
 * Use in-memory database for tests
 * Fix names: armybuilder.db and ArmyBuilderTest.db
-* Extract view components in ArmyView in different componentes/classes
-* Points must know their ArmyCatetory
 
 
 
 # GUI
-* Add option to remove main model from unit
-* Add option to remove unit from army
 * Display total point to right of TreeView, use whole width for each TreeNode
 * Display heading of Profile in DataTemplate of SingleModelNode
-* Replace menu bar with modern user interface like in MS Word
-  * Create colored bar to the left containing New icon to create new army
-  * List existing armies in center of screen with information about
-    * Army list
-    * Points
-    * Author
-    * Date of creation
-    * Date of last update
-    * Number of battles won and lost
-* Add character, regiment, war machine, monster to unit
 * Display description of single model
 * Display number of real miniatures of main models
-* Display army category of main model in German
 * Calculate and display save of single model
 
 
