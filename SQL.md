@@ -55,4 +55,8 @@ SELECT * FROM army;
 -- display armies with units
 SELECT a.id, a.name AS army_name, u.name AS unit_name FROM army a, unit u WHERE a.id = u.army_id;
 
+-- display armies with units and main models
+SELECT a.id, a.name AS army_name, u.name AS unit_name, mm.name AS main_model_name, umm.count FROM army a, unit u, unit_main_model umm, main_model mm WHERE a.id = u.army_id AND u.id = umm.unit_id AND mm.id = umm.main_model_id;
+
+
 ```
