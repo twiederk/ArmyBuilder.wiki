@@ -1,5 +1,17 @@
 # Requirements
 ## Business
+* Add option to remove main model from unit
+* Add option to remove unit from army
+* Replace menu bar with modern user interface like in MS Word
+  * Create colored bar to the left containing New icon to create new army
+  * List existing armies in center of screen with information about
+    * Army list
+    * Points
+    * Author
+    * Date of creation
+    * Date of last update
+    * Number of battles won and lost
+
 
 
 ## Technical
