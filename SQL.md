@@ -38,7 +38,7 @@ SELECT al.name, count(*) FROM army_list al, main_model mm WHERE al.id = mm.army_
 
 
 -- display main models of high elf army list
-SELECT al.name, mm.name FROM army_list al, main_model mm WHERE al.id = mm.army_list_id AND al.id = 7;
+SELECT al.name, mm.id, mm.name FROM army_list al, main_model mm WHERE al.id = mm.army_list_id AND al.id = 7;
 
 
 -- display single models of high elf army list
