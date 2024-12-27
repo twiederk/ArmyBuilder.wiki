@@ -14,6 +14,7 @@
 ```
 .read create_database_sqlite.sql
 .read data.sql
+.read data_army.sql 
 ```
 
 ### Verification
