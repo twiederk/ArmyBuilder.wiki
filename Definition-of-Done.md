@@ -14,5 +14,7 @@
   * WARNING: change the autolfcr setting in git back `git config --global core.autocrlf true`
   * check [GitHub actions](https://github.com/twiederk/ArmyBuilderPublish/actions)
   * install [newest version](https://twiederk.github.io/ArmyBuilderPublish/)
+* Delete merged branch (local and remote)
 * Move ideas to backlog
+
 
