@@ -23,6 +23,7 @@
 
 # Idea
 * Update screenshot in README.md with new version of ArmyBuilder
+* Display image of main models
 
 
 
