@@ -5,6 +5,7 @@
 * Replace menu bar with modern user interface like in MS Word
   * Create colored bar to the left containing New icon to create new army
   * List existing armies in center of screen with information about
+    * [DONE] Army name
     * Army list
     * Points
     * Author
@@ -17,7 +18,7 @@
 
 
 # To-Dos
-* Add unit tests to load example army from database
+* Check storing army two times ArmyViewModel and ArmyTreeViewModel
 
 
 
