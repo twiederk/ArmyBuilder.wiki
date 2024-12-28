@@ -18,13 +18,16 @@
 
 
 # To-Dos
-* Check storing army two times ArmyViewModel and ArmyTreeViewModel
+* Add army list, author, date of creation and points to army
+* Load army list when existing army is loaded
 
 
 
-# Idea
+# Ideas
 * Update screenshot in README.md with new version of ArmyBuilder
 * Display image of main models
+* Add option to navigate from ArmyView to StartView
+* Replace ok-Button in NewArmyView with double click
 
 
 
