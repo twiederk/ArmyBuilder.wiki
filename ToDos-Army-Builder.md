@@ -19,6 +19,10 @@
 
 
 # Ideas
+* Add option to collapse army on unit level
+* When I doulbe click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
+* When I double click on a main model in the army list and a unit is selected in the army tree the main model is added to the selected unit
+* When I drop a main model on an empty space in the army tree a new unit is created.
 
 
 
