@@ -4,7 +4,7 @@
   * Create colored bar to the left containing New icon to create new army
   * List existing armies in center of screen with information about
     * [DONE] Army name
-    * Army list
+    * [DONE] Army list
     * Points
     * Author
     * Date of creation
