@@ -24,11 +24,32 @@
 
 
 # GUI
+* Replace Labels with TextBoxes
+* Create army in database when new army is created
+* Create unit in database when it is added to army/unit
+* Update points in database when total points of army change
+* Calculate and display save of single model
+
+## StartView
+* Create colored bar to the left containing New icon to create new army
+
+## NewArmyView
+* Replace ok-Button in NewArmyView with double click
+* Add option to navigate to StartView
+
+## ArmyView
+* Display image of main models
+* Add unit to army with double click on MainModel in ArmyList
+* Add option to remove main model from unit
+* Add option to remove unit from army
+* Add option to navigate to StartView
+* Update screenshot in README.md with new version of ArmyBuilder
 * Display total point to right of TreeView, use whole width for each TreeNode
 * Display heading of Profile in DataTemplate of SingleModelNode
 * Display description of single model
 * Display number of real miniatures of main models
-* Calculate and display save of single model
+
+
 
 
 
