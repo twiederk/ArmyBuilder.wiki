@@ -29,6 +29,7 @@
 * Display image of main models
 * Add option to navigate from ArmyView to StartView
 * Replace ok-Button in NewArmyView with double click
+* Add unit to army with double click on MainModel in ArmyList
 
 
 
