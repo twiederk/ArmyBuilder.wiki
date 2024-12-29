@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Add unit to army with double click on MainModel in ArmyList
-* Replace ok-Button in NewArmyView with double click
+* ✅ Replace ok-Button in NewArmyView with double click
 * Add option to remove main model from unit
 * Add option to remove unit from army
 
