@@ -16,7 +16,7 @@
 
 
 # Domain
-* Army should contain date of last update and number of battles won and lost
+* Army should contain `date of creation`, `date of last update` and `number of battles won and lost`
 * Points must know their ArmyCatetory
 * MainModel should calculate points based on SingleModels
 * SingleModel should calculate points based on Profile, Equipment and abilities
