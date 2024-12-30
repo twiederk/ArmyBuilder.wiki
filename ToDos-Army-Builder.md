@@ -14,6 +14,7 @@
 
 # To-Dos
 * Update unit in database when count is changed
+  * Move Code/Commands to change count from MainModelTreeView to ArmyViewModel
 * Update points in database when total points of army change
 * Delete main models from unit when unit is deleted
 
