@@ -8,14 +8,15 @@
 
 
 ## Technical
-* Create army in database when new army is created
-* Create unit in database when it is added to army/unit
-* Update points in database when total points of army change
+* Store army in database 
 
 
 
 # To-Dos
-
+* Create unit in database when it is added to army
+* Update unit in database main model is added to unit
+* Update unit in database when count is changed
+* Update points in database when total points of army change
 
 
 # Ideas
