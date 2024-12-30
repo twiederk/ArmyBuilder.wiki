@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Update unit in database main model is added to unit
 * Update unit in database when count is changed
 * Update points in database when total points of army change
 * Delete main models from unit when unit is deleted
