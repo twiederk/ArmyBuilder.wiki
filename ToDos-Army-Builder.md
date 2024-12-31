@@ -21,6 +21,8 @@
 * Update points in database when total points of army change
 * Delete main models from unit when unit is deleted
 * ArmyTreeViewModel should provide access to TreeViewNode.Army, instead of keeping a reference in ArmyTreeViewModel._army
+* Rename propert children of TreeNodes to classes (Units, MainModels, SingleModels)
+* Check renaming of ArmyTreeViewModel.Root
 
 
 # Ideas
