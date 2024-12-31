@@ -2,6 +2,7 @@
 ## Business
 * ✅ Add option to navigate from ArmyView to StartView
 * Add option to navigate from NewArmyView to StartView
+* Add option to quit program
 * ✅ Update points in database when total points of army change
 * Add option to delete army
 * Add option to remove main model from unit
@@ -23,6 +24,9 @@
 
 # Ideas
 * Add link to release in GitHub, so that it can be installed using ClickOnce (`https://yourserver.com/YourApp/Application%20Files/YourAppName_1_0_0_0/YourAppName_1_0_0_0.application`)
+* Add info menu
+* Add preferences menu
+
 
 
 # Know-How
