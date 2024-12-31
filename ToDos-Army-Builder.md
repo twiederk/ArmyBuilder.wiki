@@ -4,7 +4,7 @@
 * ✅ Add option to navigate from NewArmyView to StartView
 * ✅ Add option to quit program
 * ✅ Update points in database when total points of army change
-* Add option to delete army
+* ✅ Add option to delete army
 * Add option to remove main model from unit
 * Add option to remove unit from army
 * ✅ Bug Streitwagen only displays one SingleModel instead of three
@@ -17,7 +17,7 @@
 
 
 # To-Dos
-* Bug when navigating back from ArmyView to StartView the list of armies does not update
+* Improve layout of delete army button
 
 
 
