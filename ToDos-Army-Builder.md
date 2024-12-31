@@ -1,12 +1,12 @@
 # Requirements
 ## Business
 * Add unit to army with double click on MainModel in ArmyList
-* ✅ Replace ok-Button in NewArmyView with double click
+* Replace ok-Button in NewArmyView with double click
 
 
 
 ## Technical
-* ✅ Store army in database 
+* Store army in database 
 
 
 
