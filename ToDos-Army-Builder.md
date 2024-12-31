@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * Add option to navigate from ArmyView to StartView
-* Update points in database when total points of army change
+* ✅ Update points in database when total points of army change
 * Add option to delete army
 * Add option to remove main model from unit
 * Add option to remove unit from army
@@ -15,6 +15,7 @@
 
 
 # To-Dos
+* Bug when navigating back from ArmyView to StartView the list of armies does not update
 
 
 
