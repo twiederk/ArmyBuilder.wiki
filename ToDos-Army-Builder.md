@@ -11,13 +11,6 @@
 
 
 # To-Dos
-* Update unit in database when count is changed
-  * Move Code/Commands to change count from MainModelTreeView to ArmyViewModel
-  * Delete RelayCommands. Instead have the same behavior like for creating a unit or adding a main model
-    * Call method in ArmyView.axml.cs
-      * Use data provided from the GUI compontent. TreeNode (sender) already contain the necessary data!
-      * Access ArmyViewModel and execute _respository call
-      * Call method on GUI component to update it
 * Update points in database when total points of army change
 * Delete main models from unit when unit is deleted
 * ArmyTreeViewModel should provide access to TreeViewNode.Army, instead of keeping a reference in ArmyTreeViewModel._army
