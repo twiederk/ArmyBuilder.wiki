@@ -13,8 +13,7 @@
 # To-Dos
 * Update points in database when total points of army change
 * Delete main models from unit when unit is deleted
-* ArmyTreeViewModel should provide access to TreeViewNode.Army, instead of keeping a reference in ArmyTreeViewModel._army
-* Check renaming of ArmyTreeViewModel.Root
+
 
 
 
@@ -26,7 +25,7 @@
 * When I doulbe click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
 * When I double click on a main model in the army list and a unit is selected in the army tree the main model is added to the selected unit
 * When I drop a main model on an empty space in the army tree a new unit is created.
-
+* Check if it is possible change type of  ArmyTreeViewModel.Root which is ObservableCollection<ArmyTreeNode> to something which is not a Collection
 
 
 # Know-How
