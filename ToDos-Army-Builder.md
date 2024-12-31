@@ -6,18 +6,18 @@
 
 
 ## Technical
-* Store army in database 
+* ✅ Store army in database 
 
 
 
 # To-Dos
-* Update points in database when total points of army change
-* Delete main models from unit when unit is deleted
 
 
 
 
 # Ideas
+* Update points in database when total points of army change
+* Delete main models from unit when unit is deleted
 * Bug Streitwagen only displays one SingleModel instead of three
 * Add option to remove main model from unit
 * Add option to remove unit from army
