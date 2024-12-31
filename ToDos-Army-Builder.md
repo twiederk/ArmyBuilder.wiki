@@ -2,7 +2,7 @@
 ## Business
 * ✅ Add option to navigate from ArmyView to StartView
 * Add option to navigate from NewArmyView to StartView
-* Add option to quit program
+* ✅ Add option to quit program
 * ✅ Update points in database when total points of army change
 * Add option to delete army
 * Add option to remove main model from unit
