@@ -1,16 +1,9 @@
 # Requirements
 ## Business
-* ✅ Add option to navigate from ArmyView to StartView
-* ✅ Add option to navigate from NewArmyView to StartView
-* ✅ Add option to quit program
-* ✅ Update points in database when total points of army change
-* ✅ Add option to delete army
-* ✅ Bug Streitwagen only displays one SingleModel instead of three
 
 
 
 ## Technical
-* ✅ Delete main models from unit when unit is deleted
 
 
 
@@ -28,7 +21,7 @@
 * Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 * Use only Menu or ToolBarTray in Views
 * ArmyView: Allow multi selection in list boxes, so musician and standard bearer can be dropped together on a unit
-
+* Add link to ClickOnce installation on README.md
 
 
 # Know-How
