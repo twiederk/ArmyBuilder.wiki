@@ -27,6 +27,8 @@
 * Add info menu
 * Add preferences menu
 * Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
+* Use only Menu or ToolBarTray in Views
+* ArmyView: Allow multi selection in list boxes, so musician and standard bearer can be dropped together on a unit
 
 
 
