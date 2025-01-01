@@ -8,11 +8,7 @@
   * Support multiple users
 
 
-* Add option to remove main model from unit
-* Add option to remove unit from army
 * Add link to release in GitHub, so that it can be installed using ClickOnce (`https://yourserver.com/YourApp/Application%20Files/YourAppName_1_0_0_0/YourAppName_1_0_0_0.application`)
-* Add info menu
-* Add preferences menu
 * Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 * Use only Menu or ToolBarTray in Views
 * ArmyView: Allow multi selection in list boxes, so musician and standard bearer can be dropped together on a unit
@@ -34,6 +30,8 @@
 
 
 # GUI
+* Add info menu
+* Add preferences menu
 * Replace Labels with TextBoxes
 * Calculate and display save of single model
 
@@ -44,6 +42,8 @@
 * Add option to navigate to StartView
 
 ## ArmyView
+* Add option to remove main model from unit
+* Add option to remove unit from army
 * Add option to collapse army on unit level
 * When I doulbe click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
 * When I double click on a main model in the army list and a unit is selected in the army tree the main model is added to the selected unit
