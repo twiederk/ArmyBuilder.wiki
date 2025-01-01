@@ -17,7 +17,6 @@
 
 
 # To-Dos
-* Improve layout of delete army button
 
 
 
