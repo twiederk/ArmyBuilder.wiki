@@ -2,7 +2,7 @@
 ## Business
 * ✅ Add option to remove main model from unit
 * ✅ Add option to remove unit from army
-* Add option to print
+* Add option to print army
 
 
 
@@ -14,6 +14,10 @@
 
 
 # To-Dos
+* Print name of army as headline
+* Print name of each Unit
+* Print name of each MainModel
+* Print name of each SingleModel
 
 
 
