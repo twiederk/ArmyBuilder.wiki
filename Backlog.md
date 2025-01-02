@@ -1,6 +1,6 @@
 # Goals
 * Build Windows desktop application using C# and TDD
-  * Create✅, read✅, update and delete✅ army
+  * ✅ Create, read, update and delete army
   * Print army on PDF
   * Support multiple users
 * Build WebInterface
