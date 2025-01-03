@@ -1,7 +1,7 @@
 # Goals
 * Build Windows desktop application using C# and TDD
   * ✅ Create, read, update and delete army
-  * Print army on PDF
+  * ✅ Print army on PDF
   * Support multiple users
 * Build WebInterface
   * Read and display army
@@ -9,7 +9,9 @@
 
 
 
+
 # Technical Dept
+* Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 * Check if it is possible change type of  ArmyTreeViewModel.Root which is ObservableCollection<ArmyTreeNode> to something which is not a Collection
 * Extract view components in ArmyView in different componentes/classes
 * Fix names: armybuilder.db and ArmyBuilderTest.db
@@ -45,14 +47,18 @@
 * Display heading of Profile in DataTemplate of SingleModelNode
 * Display description of single model
 * Display number of real miniatures of main models
+* Allies
+  * Display drop down containing allied army lists
+  * Every unit belonging to another army list counts a ally
+* Call PDF Viewer in separate process
 
 
 
-
-
-## Allies
-* Display drop down containing allied army lists
-* Every unit belonging to another army list counts a ally
+# Print
+* Print headline of profile in SingleModelPrintComponent
+* Print army category in German in MainModelPrintComponent
+* Print total points of army
+* Print points of army per army category
 
 
 
