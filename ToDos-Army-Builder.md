@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * ✅ Print headline of profile in SingleModelPrintComponent
-* Print army category in German in MainModelPrintComponent
+* ✅ Print army category in German in MainModelPrintComponent
 * Print total points of army
 * Print points of army per army category
 
