@@ -11,6 +11,10 @@
 
 
 # Technical Dept
+* Handle exception when temp_army.pdf is already in use
+* Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
+* Add 2nd example army based on `Hochelfen_Armee.pdf`
+* Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 * Fix names: armybuilder.db and ArmyBuilderTest.db
 
 
@@ -24,6 +28,7 @@
 
 
 # GUI
+* Add example data to Gui components so layout can be viewed in Designer
 * Use only Menu or ToolBarTray in Views
 * Add info menu
 * Add preferences menu
@@ -34,6 +39,8 @@
 * Create colored bar to the left containing New icon to create new army
 
 ## ArmyView
+* Display ArmyCategoryPoints
+
 * Allow multi selection in list boxes, so musician and standard bearer can be dropped together on a unit
 * Add option to collapse army on unit level
 * When I doulbe click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
@@ -48,9 +55,13 @@
   * Display drop down containing allied army lists
   * Every unit belonging to another army list counts a ally
 
+# ArmyPrint
+* Print allowed ranges of points for different army categories in percentages or calculated values based on army total points
+* Print army category points in a table
 
 
 # Database
+* Display info while cloud database is sleeping and needs time to wake up
 * Create 2nd database user with ready only access
 * Create separate schema for Zoo Manager (zoo) and Army Builder (army)
 * remove `base_width` and `base_height` from table `main_model`
