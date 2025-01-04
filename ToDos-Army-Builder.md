@@ -23,7 +23,7 @@
 * Display info while cloud database is sleeping and needs time to wake up
 * Handle exception when temp_army.pdf is already in use
 * Add example data to Gui components so layout can be viewed in Designer
-
+* Add 2nd example army based on `Hochelfen_Armee.pdf`
 
 
 # Know-How
