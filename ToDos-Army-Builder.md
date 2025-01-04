@@ -9,7 +9,7 @@
 
 ## Technical
 * Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
-* Check if it is possible change type of  ArmyTreeViewModel.Root which is ObservableCollection<ArmyTreeNode> to something which is not a Collection
+* ✅ Check if it is possible change type of  ArmyTreeViewModel.Root which is ObservableCollection<ArmyTreeNode> to something which is not a Collection
 * ✅ Extract view components in ArmyView in different componentes/classes
 * ✅ Call PDF Viewer in separate process
 
