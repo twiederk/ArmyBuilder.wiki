@@ -21,6 +21,7 @@
 
 # Ideas
 * Display info while cloud database is sleeping and needs time to wake up
+* Handle exception when temp_army.pdf is already in use
 
 
 
