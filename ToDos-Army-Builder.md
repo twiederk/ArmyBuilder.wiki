@@ -20,6 +20,7 @@
 
 
 # Ideas
+* Display info while cloud database is sleeping and needs time to wake up
 
 
 
