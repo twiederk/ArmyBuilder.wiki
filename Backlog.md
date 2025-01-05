@@ -6,13 +6,11 @@
 * Build WebInterface
   * Read and display army
   * Support multiple users
-* Calculate and display save of single model
 
 
 
 # Technical Dept
 * Add 2nd example army based on `Hochelfen_Armee.pdf`
-* Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 * Fix names: armybuilder.db and ArmyBuilderTest.db
 
 
