@@ -35,7 +35,7 @@
   * Display only slots of Equipment
   * Display label when the slot can't be changed
   * Display Drop-Down when the slot can be changed
-
+* Add equipment to ArmyExample1 using the current class diagram
 
 
 
