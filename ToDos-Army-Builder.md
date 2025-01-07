@@ -13,6 +13,9 @@
 
 
 # To-Dos
+* Display equipment in army tree
+* Add Monster to ArmyExample1
+* Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
 * SlotProfiles in client db (CharacterSlotProfile, ArmyStandardBearerSlotProfile, ArmyMusicianSlotProfile, TrooperSlotProfile, StandardBearerSlotProfile, MusicianSlotProfile, EmptySlotProfile, MonsterSlotProfile)
 * SlotTypes (Sword Hand, Shield Hand, Range Weapon, Armor, Misc, Standard, Instrument, MonsterWeapon, MonsterArmor)
 * Reusing model of client db
@@ -29,7 +32,6 @@
   * SingleModel can have option to select between all Armor (Character)
 * Import all Items from client.db
 * Create separate classes and tables for MeleeWeapon, RangeWeapon, Armor, Shield, Misc, Instrument, Standard
-* Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
 * Each Item needs an Empty Item, which shows that an Item can be selected here
 * GUI
   * Display only slots of Equipment
