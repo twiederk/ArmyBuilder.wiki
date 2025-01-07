@@ -14,6 +14,7 @@
 
 # To-Dos
 * Display equipment in army tree
+  * Create Gui classes for Equipment and Slot
 * Add Monster to ArmyExample1
 
 * Rename ArmyControl to ArmyTreeControl
