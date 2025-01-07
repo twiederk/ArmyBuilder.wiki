@@ -15,6 +15,8 @@
 # To-Dos
 * Display equipment in army tree
 * Add Monster to ArmyExample1
+
+* Rename ArmyControl to ArmyTreeControl
 * Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
 * SlotProfiles in client db (CharacterSlotProfile, ArmyStandardBearerSlotProfile, ArmyMusicianSlotProfile, TrooperSlotProfile, StandardBearerSlotProfile, MusicianSlotProfile, EmptySlotProfile, MonsterSlotProfile)
 * SlotTypes (Sword Hand, Shield Hand, Range Weapon, Armor, Misc, Standard, Instrument, MonsterWeapon, MonsterArmor)
