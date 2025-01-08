@@ -15,11 +15,13 @@
 
 
 # To-Dos
-* Create SlowViewModel
-* Dummy implementation of allAllowed = true
-* Display label of Slot (Waffe, Fernwaffe, Rüstung, Schild, Standarte, Instrument, Mag. Gegenstand)
 * Display equipment in army tree
   * Create Gui classes for Equipment and Slot
+  * Create SlotViewModel
+  * Display label of Slot (Waffe, Fernwaffe, Rüstung, Schild, Standarte, Instrument, Mag. Gegenstand)
+  * Display points of Item
+
+* Dummy implementation of allAllowed = true
 * Add to ArmyExample1
   * Monster with Save
   * ArmyStandardBearer
