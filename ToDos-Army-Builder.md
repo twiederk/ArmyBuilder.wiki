@@ -15,7 +15,8 @@
 
 
 # To-Dos
-* Create all itmes for ArmyExample1
+* Try to replace Slot.ItemName with Item.Name
+* Create SlowViewModel
 * Dummy implementation of allAllowed = true
 * Display equipment in army tree
   * Create Gui classes for Equipment and Slot
