@@ -21,6 +21,7 @@
   * Indent equipment
   * Remove Aqua color
   * Add spacing between the lines
+* Implementes equals and hashCode of entity classes
 
 * Dummy implementation of allAllowed = true
 * Add to ArmyExample1
