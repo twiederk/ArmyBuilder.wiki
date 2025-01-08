@@ -15,7 +15,7 @@
 # To-Dos
 * Display equipment in army tree
   * Create Gui classes for Equipment and Slot
-* Add Monster to ArmyExample1
+* Add Monster to ArmyExample1 with Save
 
 * Rename ArmyControl to ArmyTreeControl
 * Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
