@@ -15,6 +15,8 @@
 
 
 # To-Dos
+* Create all itmes for ArmyExample1
+* Dummy implementation of allAllowed = true
 * Display equipment in army tree
   * Create Gui classes for Equipment and Slot
 * Add to ArmyExample1
