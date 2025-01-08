@@ -1,6 +1,8 @@
 # Requirements
 ## Business
 * Calculate and display save of single model
+  * Add items
+  * Add options
 * Print army category points in a table
 * Bug: Handle exception when temp_army.pdf is already in use
 
@@ -15,8 +17,14 @@
 # To-Dos
 * Display equipment in army tree
   * Create Gui classes for Equipment and Slot
-* Add Monster to ArmyExample1 with Save
-
+* Add to ArmyExample1
+  * Monster with Save
+  * ArmyStandardBearer
+  * StandardBearer
+  * Musician
+  * Wizard
+  * Unit with horses including character on horse
+  * Special character
 * Rename ArmyControl to ArmyTreeControl
 * Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
 * SlotProfiles in client db (CharacterSlotProfile, ArmyStandardBearerSlotProfile, ArmyMusicianSlotProfile, TrooperSlotProfile, StandardBearerSlotProfile, MusicianSlotProfile, EmptySlotProfile, MonsterSlotProfile)
