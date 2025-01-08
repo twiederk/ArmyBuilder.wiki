@@ -15,9 +15,9 @@
 
 
 # To-Dos
-* Try to replace Slot.ItemName with Item.Name
 * Create SlowViewModel
 * Dummy implementation of allAllowed = true
+* Display label of Slot (Waffe, Fernwaffe, Rüstung, Schild, Standarte, Instrument, Mag. Gegenstand)
 * Display equipment in army tree
   * Create Gui classes for Equipment and Slot
 * Add to ArmyExample1
