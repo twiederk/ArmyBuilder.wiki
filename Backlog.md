@@ -5,8 +5,10 @@
   * Support equipment
 
 
-# Technical Dept
+# Domain
 * Bug: Handle exception when temp_army.pdf is already in use
+* Calculate and display save of single model
+* Store equipment in database
 * Implemente equals and hashCode of entity classes
 * Add 2nd example army based on `Hochelfen_Armee.pdf`
 * Fix names: armybuilder.db and ArmyBuilderTest.db
@@ -20,13 +22,9 @@
   * Wizard
   * Unit with horses including character on horse
   * Special character
-
-
-# Domain
 * Army should contain `date of creation`, `date of last update` and `number of battles won and lost`
 * MainModel should calculate points based on SingleModels
 * SingleModel should calculate points based on Profile, Equipment and abilities
-* Calculate and display save of single model
 
 
 # GUI
