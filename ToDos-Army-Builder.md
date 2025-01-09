@@ -1,19 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Display equipment in ArmyTree
-
-
-
-## Technical
-
-
-
-# To-Dos
-* DoD
-
-
-
-# Ideas
 * Display selectable items
   * Dummy implementation of allAllowed = true
 * Import all Items from client.db
@@ -22,6 +8,24 @@
 * SlotProfiles in client db (CharacterSlotProfile, ArmyStandardBearerSlotProfile, ArmyMusicianSlotProfile, TrooperSlotProfile, StandardBearerSlotProfile, MusicianSlotProfile, EmptySlotProfile, MonsterSlotProfile)
 * Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
 * SlotTypes (Sword Hand, Shield Hand, Range Weapon, Armor, Misc, Standard, Instrument, MonsterWeapon, MonsterArmor)
+
+
+
+## Technical
+
+
+
+
+# To-Dos
+* Import items from MS Access database to Sqlite database
+* TDD: Load items from database
+* TDD: Load all selectable items from database
+* TDD: Add items to SingleModels
+* TDD: Add selectable items to SingleModels
+* TDD: Clone SingleModels by cloning MainModels
+
+
+# Ideas
 
 
 
