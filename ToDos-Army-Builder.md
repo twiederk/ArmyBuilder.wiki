@@ -15,13 +15,18 @@
 
 
 # To-Dos
-* Display equipment in army tree
-  * Display label of Slot (Waffe, Fernwaffe, Rüstung, Schild, Standarte, Instrument, Mag. Gegenstand)
-  * Add spacing between the lines
-* Implementes equals and hashCode of entity classes
-
 * Update Item in Slot in combobox_SelectionChanged
+* Rename ArmyControl to ArmyTreeControl
 * Dummy implementation of allAllowed = true
+
+
+
+# Ideas
+* Create EquipmentTreeNode to allow to collapse the equipment
+* Display total points of equipment
+* Display items in different foreground color
+* Implemente equals and hashCode of entity classes
+* Implement save of equipment to army
 * Add to ArmyExample1
   * Monster with Save
   * ArmyStandardBearer
@@ -30,37 +35,12 @@
   * Wizard
   * Unit with horses including character on horse
   * Special character
-* Rename ArmyControl to ArmyTreeControl
 * Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
 * SlotProfiles in client db (CharacterSlotProfile, ArmyStandardBearerSlotProfile, ArmyMusicianSlotProfile, TrooperSlotProfile, StandardBearerSlotProfile, MusicianSlotProfile, EmptySlotProfile, MonsterSlotProfile)
 * SlotTypes (Sword Hand, Shield Hand, Range Weapon, Armor, Misc, Standard, Instrument, MonsterWeapon, MonsterArmor)
-* Reusing model of client db
-  * reuse existing data
-  * SlotTypes does not match (Sword Hand and Shield Hand)
-  * Options are not supported
-* Simplest approach
-  * Add Armor to SingleModel
-  * Armor has Save
-  * Convert Data from client.db to armybuilder.db
-  * SingleModel can have none Armor (WarMachine, Monster)
-  * SingleModel can have an Armor which is assigned to it (Trooper, Special Character)
-  * SingleModel can have options to have other Armor (Trooper)
-  * SingleModel can have option to select between all Armor (Character)
 * Import all Items from client.db
-* Create separate classes and tables for MeleeWeapon, RangeWeapon, Armor, Shield, Misc, Instrument, Standard
-* Each Item needs an Empty Item, which shows that an Item can be selected here
-* GUI
-  * Display only slots of Equipment
-  * Display label when the slot can't be changed
-  * Display Drop-Down when the slot can be changed
-* Add equipment to ArmyExample1 using the current class diagram
-
-
-
-# Ideas
-* Create EquipmentTreeNode to allow to collapse the equipment
-* Display total points of equipment
-* Display items in different foreground color
+  * Create separate classes and tables for MeleeWeapon, RangeWeapon, Armor, Shield, Misc, Instrument, Standard
+  * Each Item needs an Empty Item, which shows that an Item can be selected here
 
 
 # Know-How
