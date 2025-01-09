@@ -10,8 +10,8 @@
 
 # To-Dos
 * Update Item in Slot in combobox_SelectionChanged
-* Rename ArmyControl to ArmyTreeControl
 * Dummy implementation of allAllowed = true
+* Create EquipmentTreeNode to allow to collapse the equipment
 
 
 
@@ -21,7 +21,6 @@
 * Print army category points in a table
 * Bug: Handle exception when temp_army.pdf is already in use
 * Calculate and display save of single model
-* Create EquipmentTreeNode to allow to collapse the equipment
 * Display total points of equipment
 * Display items in different foreground color
 * Implemente equals and hashCode of entity classes
