@@ -6,16 +6,27 @@
 
 
 # Technical Dept
+* Bug: Handle exception when temp_army.pdf is already in use
+* Implemente equals and hashCode of entity classes
 * Add 2nd example army based on `Hochelfen_Armee.pdf`
 * Fix names: armybuilder.db and ArmyBuilderTest.db
-
+* Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
+* Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
+* Add to ArmyExample1
+  * Monster with Save
+  * ArmyStandardBearer
+  * StandardBearer
+  * Musician
+  * Wizard
+  * Unit with horses including character on horse
+  * Special character
 
 
 # Domain
 * Army should contain `date of creation`, `date of last update` and `number of battles won and lost`
 * MainModel should calculate points based on SingleModels
 * SingleModel should calculate points based on Profile, Equipment and abilities
-
+* Calculate and display save of single model
 
 
 # GUI
@@ -29,6 +40,8 @@
 * Create colored bar to the left containing New icon to create new army
 
 ## ArmyView
+* Display total points of equipment
+* Display items in different foreground color
 * Display ArmyCategoryPoints
 * Allow multi selection in list boxes, so musician and standard bearer can be dropped together on a unit
 * Add option to collapse army on unit level
@@ -46,8 +59,9 @@
 
 
 # ArmyPrint
+* Print army category points in a table
 * Print allowed ranges of points for different army categories in percentages or calculated values based on army total points
-
+* Print equipment
 
 # Database
 * Display info while cloud database is sleeping and needs time to wake up
