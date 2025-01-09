@@ -17,7 +17,6 @@
 # To-Dos
 * Display equipment in army tree
   * Display label of Slot (Waffe, Fernwaffe, Rüstung, Schild, Standarte, Instrument, Mag. Gegenstand)
-  * Display points of Item
   * Indent equipment
   * Remove Aqua color
   * Add spacing between the lines
