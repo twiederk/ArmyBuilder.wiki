@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Display equipment in ArmyTree
+* [DONE] Display equipment in ArmyTree
 
 
 
@@ -9,11 +9,12 @@
 
 
 # To-Dos
-* Dummy implementation of allAllowed = true
+* DoD
 
 
 
 # Ideas
+* Dummy implementation of allAllowed = true
 * Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
 * Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 * Print army category points in a table
@@ -37,7 +38,9 @@
 * Import all Items from client.db
   * Create separate classes and tables for MeleeWeapon, RangeWeapon, Armor, Shield, Misc, Instrument, Standard
   * Each Item needs an Empty Item, which shows that an Item can be selected here
-
+* Store equipment in database
+* Dummy implementation of allAllowed = true
+* Print equipment
 
 # Know-How
 
