@@ -10,7 +10,6 @@
 
 # To-Dos
 * Dummy implementation of allAllowed = true
-* Create EquipmentTreeNode to allow to collapse the equipment
 
 
 
