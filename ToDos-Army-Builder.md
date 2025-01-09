@@ -23,6 +23,7 @@
   * Add spacing between the lines
 * Implementes equals and hashCode of entity classes
 
+* Update Item in Slot in combobox_SelectionChanged
 * Dummy implementation of allAllowed = true
 * Add to ArmyExample1
   * Monster with Save
