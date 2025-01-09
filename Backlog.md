@@ -2,11 +2,7 @@
 * Build Windows desktop application using C# and TDD
   * ✅ Create, read, update and delete army
   * ✅ Print army on PDF
-  * Support multiple users
-* Build WebInterface
-  * Read and display army
-  * Support multiple users
-
+  * Support equipment
 
 
 # Technical Dept
