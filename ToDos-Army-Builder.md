@@ -17,7 +17,6 @@
 # To-Dos
 * Display equipment in army tree
   * Display label of Slot (Waffe, Fernwaffe, Rüstung, Schild, Standarte, Instrument, Mag. Gegenstand)
-  * Indent equipment
   * Remove Aqua color
   * Add spacing between the lines
 * Implementes equals and hashCode of entity classes
@@ -60,7 +59,8 @@
 
 
 # Ideas
-
+* Create EquipmentTreeNode to allow to collapse the equipment
+* Display total points of equipment
 
 
 # Know-How
