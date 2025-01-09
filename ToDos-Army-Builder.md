@@ -1,16 +1,10 @@
 # Requirements
 ## Business
-* Calculate and display save of single model
-  * Add items
-  * Add options
-* Print army category points in a table
-* Bug: Handle exception when temp_army.pdf is already in use
+* Display equipment in ArmyTree
 
 
 
 ## Technical
-* Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
-* Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 
 
 
@@ -22,6 +16,11 @@
 
 
 # Ideas
+* Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
+* Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
+* Print army category points in a table
+* Bug: Handle exception when temp_army.pdf is already in use
+* Calculate and display save of single model
 * Create EquipmentTreeNode to allow to collapse the equipment
 * Display total points of equipment
 * Display items in different foreground color
