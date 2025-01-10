@@ -18,6 +18,13 @@
 
 # To-Dos
 * Import items from MS Access database to Sqlite database
+  * Armor 77
+  * Instrument 1
+  * MeleeWeapon 204
+  * RangedWeapon 21
+  * Standard 55
+  * Misc 86
+  * All Items => 444
 * TDD: Load items from database
 * TDD: Load all selectable items from database
 * TDD: Add items to SingleModels
