@@ -30,6 +30,20 @@ SELECT count(*) FROM main_model;
 -- => 1093
 SELECT count(*) FROM single_model;
 -- => 1242
+SELECT count(*) FROM melee_weapon;
+-- => 204
+SELECT count(*) FROM ranged_weapon;
+-- => 21
+SELECT count(*) FROM armor;
+-- => 77
+SELECT count(*) FROM shield;
+-- => 1
+SELECT count(*) FROM standard;
+-- => 55
+SELECT count(*) FROM instrument;
+-- => 1
+SELECT count(*) FROM misc;
+-- => 86
 ```
 
 ## Select statements
