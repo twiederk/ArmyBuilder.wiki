@@ -35,9 +35,9 @@ SELECT count(*) FROM melee_weapon;
 SELECT count(*) FROM ranged_weapon;
 -- => 21
 SELECT count(*) FROM armor;
--- => 77
+-- => 60
 SELECT count(*) FROM shield;
--- => 0
+-- => 17
 SELECT count(*) FROM standard;
 -- => 55
 SELECT count(*) FROM instrument;
