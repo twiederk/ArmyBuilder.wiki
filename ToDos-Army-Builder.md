@@ -25,7 +25,7 @@
   * ✅ Misc 86
   * ✅ All Items => 444
   * ✅ Create SQL statement to sum up the number of datarows of item tables
-  * Separate Shield from Armor
+  * ✅ Separate Shield from Armor
 * Assign items to single models
   * Fill slot table
   * Fill column item_class based on the table (melee_weapon, ranged_weapon, etc. ) in which the id is stored
