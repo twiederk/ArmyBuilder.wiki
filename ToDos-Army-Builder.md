@@ -17,21 +17,21 @@
 
 # To-Dos
 * Import items from MS Access database to Sqlite database
-  * Armor 77
+  * ✅ MeleeWeapon 204
+  * ✅ RangedWeapon 21
+  * ✅ Armor 77
   * Instrument 1
-  * MeleeWeapon 204
-  * RangedWeapon 21
   * Standard 55
   * Misc 86
   * All Items => 444
   * Create SQL statement to sum up the number of datarows of item tables
+  * Separate Shield from Armor
 * Assign items to single models
   * Fill slot table
   * Fill column item_class based on the table (melee_weapon, ranged_weapon, etc. ) in which the id is stored
 * Load items from database
 * Add items to SingleModels
 * Clone SingleModels by cloning MainModels
-* Separate Shield from Armor
 
 # Ideas
 * Dummy implementation of allAllowed = true
