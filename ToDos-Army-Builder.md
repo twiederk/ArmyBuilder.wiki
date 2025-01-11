@@ -20,7 +20,7 @@
   * ✅ MeleeWeapon 204
   * ✅ RangedWeapon 21
   * ✅ Armor 77
-  * Standard 55
+  * ✅ Standard 55
   * Instrument 1
   * Misc 86
   * All Items => 444
