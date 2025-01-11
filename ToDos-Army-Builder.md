@@ -7,7 +7,7 @@
 * SlotProfiles in client db (CharacterSlotProfile, ArmyStandardBearerSlotProfile, ArmyMusicianSlotProfile, TrooperSlotProfile, StandardBearerSlotProfile, MusicianSlotProfile, EmptySlotProfile, MonsterSlotProfile)
 * Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
 * SlotTypes (Sword Hand, Shield Hand, Range Weapon, Armor, Misc, Standard, Instrument, MonsterWeapon, MonsterArmor)
-
+* Display label for each slot (Rüstung, Schild, Waffee, Fernwaffe)
 
 
 ## Technical
