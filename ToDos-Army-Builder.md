@@ -1,7 +1,6 @@
 # Requirements
 ## Business
-* Display selectable items
-  * Dummy implementation of allAllowed = true
+* Display equipment of single model
 * Import all Items from client.db
   * Create separate classes and tables for MeleeWeapon, RangeWeapon, Armor, Shield, Misc, Instrument, Standard
   * Each Item needs an Empty Item, which shows that an Item can be selected here
@@ -25,14 +24,15 @@
   * Standard 55
   * Misc 86
   * All Items => 444
-* TDD: Load items from database
-* TDD: Load all selectable items from database
-* TDD: Add items to SingleModels
-* TDD: Add selectable items to SingleModels
-* TDD: Clone SingleModels by cloning MainModels
+* Load items from database
+* Add items to SingleModels
+* Clone SingleModels by cloning MainModels
 
 
 # Ideas
+* Dummy implementation of allAllowed = true
+* Load all selectable items from database
+* Add selectable items to SingleModels
 
 
 
