@@ -27,7 +27,7 @@
 * Load items from database
 * Add items to SingleModels
 * Clone SingleModels by cloning MainModels
-
+* Separate Shield from Armor
 
 # Ideas
 * Dummy implementation of allAllowed = true
