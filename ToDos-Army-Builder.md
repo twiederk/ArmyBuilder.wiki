@@ -22,9 +22,9 @@
   * ✅ Armor 77
   * ✅ Standard 55
   * ✅ Instrument 1
-  * Misc 86
-  * All Items => 444
-  * Create SQL statement to sum up the number of datarows of item tables
+  * ✅ Misc 86
+  * ✅ All Items => 444
+  * ✅ Create SQL statement to sum up the number of datarows of item tables
   * Separate Shield from Armor
 * Assign items to single models
   * Fill slot table
