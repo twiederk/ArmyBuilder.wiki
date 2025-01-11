@@ -20,8 +20,8 @@
   * ✅ MeleeWeapon 204
   * ✅ RangedWeapon 21
   * ✅ Armor 77
-  * Instrument 1
   * Standard 55
+  * Instrument 1
   * Misc 86
   * All Items => 444
   * Create SQL statement to sum up the number of datarows of item tables
