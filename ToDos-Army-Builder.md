@@ -28,6 +28,7 @@
 * Slots which contain a NONE item and are not editable can be deleted!?
 * Improve asserts in test ArmyBulderRepositorySqlite.should_read_equipments_of_army_list testing method ArmyListEquipment
 * Create test for ArmyViewModel.assignEquipment()
+* ArmyTreeView: Support mouse wheel to scroll
 
 
 
