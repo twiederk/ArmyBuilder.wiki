@@ -32,6 +32,7 @@
 * Load items from database
 * Add items to SingleModels
 * Clone SingleModels by cloning MainModels
+* Slots which contain a NONE item and are not editable can be deleted!!!
 
 # Ideas
 * Dummy implementation of allAllowed = true
