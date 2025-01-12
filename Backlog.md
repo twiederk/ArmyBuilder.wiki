@@ -4,23 +4,16 @@
   * ✅ Print army on PDF
   * Support equipment
 
-* Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
-* Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
-* Save and load equipment or army in database
-* Dummy implementation of allAllowed = true
-* Load all selectable items from database
-* Add selectable items to SingleModels
-* Add ArmyList enum to simplify SQL statements and ORM mapping
-* Rename Standard to Banner!?
+
+# Domain
+* Improve asserts in test ArmyBulderRepositorySqlite.should_read_equipments_of_army_list testing method ArmyListEquipment
+* Create test for ArmyViewModel.assignEquipment()
 * What about MonsterWeapon and MonsterArmor
   * `SELECT s.id AS slot_id, sm.id AS single_model_id, sm.name FROM  slot s, single_model sm WHERE sm.id = s.single_model_id AND s.item_id in (70, 80);`
 * Slots which contain a NONE item and are not editable can be deleted!?
-* Improve asserts in test ArmyBulderRepositorySqlite.should_read_equipments_of_army_list testing method ArmyListEquipment
-* Create test for ArmyViewModel.assignEquipment()
-* ArmyTreeView: Support mouse wheel to scroll
-
-
-# Domain
+* Add ArmyList enum to simplify SQL statements and ORM mapping
+* Rename Standard to Banner!?
+* Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
 * Bug: Handle exception when temp_army.pdf is already in use
 * Calculate and display save of single model
 * Store equipment in database
@@ -53,6 +46,8 @@
 * Create colored bar to the left containing New icon to create new army
 
 ## ArmyView
+* Support mouse wheel to scroll in ArmyTreeView
+* Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
 * Display total points of equipment
 * Display items in different foreground color
 * Display ArmyCategoryPoints
@@ -77,6 +72,9 @@
 * Print equipment
 
 # Database
+* Add selectable items to Slots
+* Save and load equipment or army in database
+* Load all selectable items from database
 * Display info while cloud database is sleeping and needs time to wake up
 * remove `base_width` and `base_height` from table `main_model`
 * remove `base_width` and `base_height` from table `profile`
