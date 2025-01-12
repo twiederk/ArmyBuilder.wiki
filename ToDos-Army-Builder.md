@@ -42,6 +42,8 @@
 * Add selectable items to SingleModels
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * Rename Standard to Banner!?
+* What about MonsterWeapon and MonsterArmor
+  * `SELECT s.id AS slot_id, sm.id AS single_model_id, sm.name FROM  slot s, single_model sm WHERE sm.id = s.single_model_id AND s.item_id in (70, 80);`
 
 
 
