@@ -78,9 +78,9 @@ SELECT a.id, a.name AS army_name, u.name AS unit_name FROM army a, unit u WHERE 
 SELECT a.id, a.name AS army_name, u.name AS unit_name, mm.name AS main_model_name, umm.count FROM army a, unit u, unit_main_model umm, main_model mm WHERE a.id = u.army_id AND u.id = umm.unit_id AND mm.id = umm.main_model_id;
 
 -- display all single models with all slots with item
-SELECT sm.id, sm.name, i.name FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id;
+SELECT s.id AS slot_id, sm.id, sm.name, i.id, i.name FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id;
 
 -- display slots with item of high elf spearmen 
-SELECT sm.id, sm.name, i.name FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id WHERE sm.id = 46814;
+SELECT s.id AS slot_id, sm.id, sm.name, i.id, i.name FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id WHERE sm.id = 46814;
 
 ```
