@@ -28,8 +28,8 @@
   * ✅ Separate Shield from Armor
 * Assign items to single models
   * ✅ Fill slot table
-  * Fill column item_class based on the table (melee_weapon, ranged_weapon, etc. ) in which the id is stored
-* Load items from database
+  * ✅ Fill column item_class based on the table (melee_weapon, ranged_weapon, etc. ) in which the id is stored
+* ✅ Load items from database
 * Add items to SingleModels
 * Clone SingleModels by cloning MainModels
 * Slots which contain a NONE item and are not editable can be deleted!!!
