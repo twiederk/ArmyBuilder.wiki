@@ -8,6 +8,8 @@
   * Tag: Version_x_x_x_x
   * Release title: Version x.x.x.x
   * Description: Content of commit
+* Checkout main branch
+* Pull
 * Publish in Visual Studio 2022 to ArmyBuilderPublish
   * Change to directory `ArmyBuilderPublish`
   * WARNING: change the autolfcr setting in git first `git config --global core.autocrlf false`
