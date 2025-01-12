@@ -37,6 +37,7 @@
 * Dummy implementation of allAllowed = true
 * Load all selectable items from database
 * Add selectable items to SingleModels
+* Add ArmyList enum to simplify SQL statements and ORM mapping
 
 
 
