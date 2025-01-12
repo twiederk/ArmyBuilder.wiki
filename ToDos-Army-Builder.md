@@ -16,7 +16,7 @@
 
 # Ideas
 * Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
-* Display label for each slot (Rüstung, Schild, Waffee, Fernwaffe)
+* Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
 * Save and load equipment or army in database
 * Dummy implementation of allAllowed = true
 * Load all selectable items from database
