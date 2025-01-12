@@ -30,9 +30,10 @@
   * ✅ Fill slot table
   * ✅ Fill column item_class based on the table (melee_weapon, ranged_weapon, etc. ) in which the id is stored
 * ✅ Load items from database
-* ✅ Add items to SingleModels
-* Clone SingleModels by cloning MainModels
-* Create test for assignEquipment
+* Add items to SingleModels
+  * Improve test of ArmyListEquipment
+  * Create test for assignEquipment
+* ✅ Clone SingleModels by cloning MainModels
 * Slots which contain a NONE item and are not editable can be deleted!!!
 
 # Ideas
