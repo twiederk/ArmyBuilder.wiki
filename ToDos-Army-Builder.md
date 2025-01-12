@@ -39,6 +39,7 @@
 * Load all selectable items from database
 * Add selectable items to SingleModels
 * Add ArmyList enum to simplify SQL statements and ORM mapping
+* Rename Standard to Banner!?
 
 
 
