@@ -46,6 +46,8 @@ SELECT count(*) FROM misc;
 -- => 86
 SELECT (SELECT COUNT(*) FROM melee_weapon) + (SELECT COUNT(*) FROM ranged_weapon) + (SELECT COUNT(*) FROM armor) + (SELECT COUNT(*) FROM shield) + (SELECT COUNT(*) FROM standard) + (SELECT COUNT(*) FROM instrument) + (SELECT COUNT(*) FROM misc) AS total_count;
 -- => 444
+SELECT COUNT(*) FROM slot;
+-- => 4780
 ```
 
 ## Select statements
