@@ -32,6 +32,7 @@
 * ✅ Load items from database
 * Add items to SingleModels
   * Improve test of ArmyListEquipment
+    * => Equiment instances have all the id 0!!!
   * Create test for assignEquipment
 * ✅ Clone SingleModels by cloning MainModels
 * Slots which contain a NONE item and are not editable can be deleted!!!
