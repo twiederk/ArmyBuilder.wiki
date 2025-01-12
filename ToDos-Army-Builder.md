@@ -16,7 +16,7 @@
 
 
 # To-Dos
-* Import items from MS Access database to Sqlite database
+* ✅ Import items from MS Access database to Sqlite database
   * ✅ MeleeWeapon 204
   * ✅ RangedWeapon 21
   * ✅ Armor 77
@@ -26,16 +26,15 @@
   * ✅ All Items => 444
   * ✅ Create SQL statement to sum up the number of datarows of item tables
   * ✅ Separate Shield from Armor
-* Assign items to single models
+* ✅ Assign items to single models
   * ✅ Fill slot table
   * ✅ Fill column item_class based on the table (melee_weapon, ranged_weapon, etc. ) in which the id is stored
 * ✅ Load items from database
-* Add items to SingleModels
-  * Improve test of ArmyListEquipment
-    * => Equiment instances have all the id 0!!!
-  * Create test for assignEquipment
+* ✅ Add items to SingleModels
 * ✅ Clone SingleModels by cloning MainModels
 * Slots which contain a NONE item and are not editable can be deleted!!!
+* Improve asserts in test ArmyBulderRepositorySqlite.should_read_equipments_of_army_list testing method ArmyListEquipment
+* Create test for ArmyViewModel.assignEquipment()
 
 # Ideas
 * Dummy implementation of allAllowed = true
