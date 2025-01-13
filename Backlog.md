@@ -42,7 +42,6 @@
 * Create colored bar to the left containing New icon to create new army
 
 ## ArmyView
-* Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
 * Display total points of equipment
 * Display items in different foreground color
 * Display ArmyCategoryPoints
