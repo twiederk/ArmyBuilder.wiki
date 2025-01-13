@@ -13,7 +13,9 @@
 
 
 # To-Dos
-* Implement AllItems method based on selectable items
+* SelectableItems contain only items of proper ArmyList
+* Sort SelectableItems alphabetically
+* Cache SelectableItems
 * Refactor ArmyViewModel
   * foreach -> Stream
   * extract methods in LoadMainModels()
