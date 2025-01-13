@@ -31,7 +31,7 @@
 * Bug: None is displayed twice in MeleeWeapon and Armor
 * Add item_class table in database
 * None item should be displayed on to of selectabel items list
-
+* Create ArmyBuilderService which loads main models and adds equipment etc. Replace ArmyViewModel.LoadMainModels with this service.
 
 
 
