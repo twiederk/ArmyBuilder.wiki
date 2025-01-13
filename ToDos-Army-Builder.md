@@ -12,7 +12,8 @@
 
 
 # To-Dos
-* DoD
+* Update slots of spearmen (2220 - 2223), by setting armor to editable
+* Update test should_read_equipment_of_single_model to assert it editable is set properly
 
 
 
