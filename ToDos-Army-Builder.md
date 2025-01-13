@@ -1,6 +1,7 @@
 # Requirements
 ## Business
 * Add selectable items to Slots
+* Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
 * Support mouse wheel to scroll in ArmyTreeView
 
 
@@ -12,8 +13,7 @@
 
 
 # To-Dos
-* Update slots of spearmen (2220 - 2223), by setting armor to editable
-* Update test should_read_equipment_of_single_model to assert it editable is set properly
+* Implement AllItems method based on selectable items
 * Refactor ArmyViewModel
   * foreach -> Stream
   * extract methods in LoadMainModels()
