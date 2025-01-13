@@ -7,7 +7,7 @@
 
 
 ## Technical
-* Implemente equals and hashCode of entity classes
+* Implement equals and hashCode of entity classes
 
 
 
