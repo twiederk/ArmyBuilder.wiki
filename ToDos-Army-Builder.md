@@ -1,7 +1,7 @@
 # Requirements
 ## Business
+* ✅ Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
 * Add selectable items to Slots
-* Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
 * Support mouse wheel to scroll in ArmyTreeView
 
 
@@ -12,9 +12,9 @@
 
 
 # To-Dos
-* Display label for each slot in German (Rüstung, Schild, Waffe, Fernwaffe)
-  * Implement method in `SlotViewModel`
-* Cache SelectableItems
+* Add test to SlotViewMode.SlotName()
+* Add test to filter an sort items in ArmyViewModel
+* Create/Import selectable items in database
   * Character
   * Trooper
   * War Machine
@@ -22,7 +22,7 @@
 * Refactor ArmyViewModel
   * foreach -> Stream
   * extract methods in LoadMainModels()
-* Create/Import selectable items in database
+* Cache SelectableItems
 
 
 
@@ -30,6 +30,7 @@
 * Bug: Crash when equipment of Belannaer, Lehrmeister von Hoeth expands
 * Bug: None is displayed twice in MeleeWeapon and Armor
 * Add item_class table in database
+* None item should be displayed on to of selectabel items list
 
 
 
