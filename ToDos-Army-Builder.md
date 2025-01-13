@@ -21,8 +21,8 @@
 
 
 # Ideas
-Bug: Crash when equipment of Belannaer, Lehrmeister von Hoeth expands
-
+* Bug: Crash when equipment of Belannaer, Lehrmeister von Hoeth expands
+* Add item_class table
 
 
 
