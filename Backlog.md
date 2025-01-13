@@ -16,8 +16,6 @@
 * Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
 * Bug: Handle exception when temp_army.pdf is already in use
 * Calculate and display save of single model
-* Store equipment in database
-* Implemente equals and hashCode of entity classes
 * Add 2nd example army based on `Hochelfen_Armee.pdf`
 * Fix names: armybuilder.db and ArmyBuilderTest.db
 * Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
@@ -46,7 +44,6 @@
 * Create colored bar to the left containing New icon to create new army
 
 ## ArmyView
-* Support mouse wheel to scroll in ArmyTreeView
 * Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
 * Display total points of equipment
 * Display items in different foreground color
@@ -72,7 +69,6 @@
 * Print equipment
 
 # Database
-* Add selectable items to Slots
 * Save and load equipment or army in database
 * Load all selectable items from database
 * Display info while cloud database is sleeping and needs time to wake up
