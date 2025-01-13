@@ -17,6 +17,7 @@
 
 
 # Ideas
+Bug: Crash when equipment of Belannaer, Lehrmeister von Hoeth expands
 
 
 
