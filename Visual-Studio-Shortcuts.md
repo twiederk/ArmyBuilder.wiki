@@ -7,4 +7,5 @@
 | Crtl + Shift + L | delete line |
 | Shift + Alt + Arrow-key | multi cursor |
 | Crtl + R, T | run tests |
+| Crtl + T | Search for methods |
 
