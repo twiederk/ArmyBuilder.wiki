@@ -13,6 +13,8 @@
 
 
 # To-Dos
+* Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
+  * Implement method in `SlotViewModel`
 * Cache SelectableItems
 * Refactor ArmyViewModel
   * foreach -> Stream
@@ -20,9 +22,11 @@
 
 
 
+
 # Ideas
 * Bug: Crash when equipment of Belannaer, Lehrmeister von Hoeth expands
-* Add item_class table
+* Bug: None is displayed twice in MeleeWeapon and Armor
+* Add item_class table in database
 
 
 
