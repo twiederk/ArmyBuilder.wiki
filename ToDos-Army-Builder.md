@@ -18,8 +18,8 @@
   * select * from melee_weapon where id = 6055;
   * => `id|name|points|description|army_list_id|unique|magic`
   * => `6055|Stab des Cyeos|25||7|1|1`
-  * id|ItemId|Editable|AllItems|ItemClass
-  * 77|6055|1|0|4 => Misc
+  * `id|ItemId|Editable|AllItems|ItemClass`
+  * `77|6055|1|0|4 => Misc`
   * Slot of "Stab des Cyeos" enthält ItemClass.Misc, but "Stab des Cyeos" is stored in melee_weapon table
   * => Create default items in ArmyBuilderRespositorySqlite with the name of the problem.
 
