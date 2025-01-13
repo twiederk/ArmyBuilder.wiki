@@ -14,7 +14,6 @@
 
 # To-Dos
 * SelectableItems contain only items of proper ArmyList
-* Sort SelectableItems alphabetically
 * Cache SelectableItems
 * Refactor ArmyViewModel
   * foreach -> Stream
