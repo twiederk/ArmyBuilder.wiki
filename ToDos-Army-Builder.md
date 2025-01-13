@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* SelectableItems contain only items of proper ArmyList
 * Cache SelectableItems
 * Refactor ArmyViewModel
   * foreach -> Stream
