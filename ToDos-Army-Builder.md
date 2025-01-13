@@ -14,6 +14,9 @@
 # To-Dos
 * Update slots of spearmen (2220 - 2223), by setting armor to editable
 * Update test should_read_equipment_of_single_model to assert it editable is set properly
+* Refactor ArmyViewModel
+  * foreach -> Stream
+  * extract methods in LoadMainModels()
 
 
 
