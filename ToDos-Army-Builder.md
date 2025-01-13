@@ -13,7 +13,7 @@
 
 
 # To-Dos
-* Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
+* Display label for each slot in German (Rüstung, Schild, Waffe, Fernwaffe)
   * Implement method in `SlotViewModel`
 * Cache SelectableItems
 * Refactor ArmyViewModel
