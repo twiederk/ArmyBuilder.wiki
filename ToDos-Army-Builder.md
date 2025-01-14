@@ -12,7 +12,8 @@
 
 
 # To-Dos
-* Add test to filter an sort items in ArmyViewModel
+* Write down how equipment of Belannaer must be displayed
+* Insert Stab des Cyeos into misc table
 * Bug: Crash when equipment of Belannaer, Lehrmeister von Hoeth expands
   * select * from melee_weapon where id = 6055;
   * => `id|name|points|description|army_list_id|unique|magic`
@@ -24,6 +25,7 @@
   * Slot of "Stab des Cyeos" enthält ItemClass.Misc, but "Stab des Cyeos" is stored in melee_weapon table
   * => Why is item not displayed?
 * Bug: None is displayed twice in MeleeWeapon and Armor
+* Add test to filter an sort items in ArmyViewModel
 * Create/Import selectable items in database
   * Character
   * Trooper
