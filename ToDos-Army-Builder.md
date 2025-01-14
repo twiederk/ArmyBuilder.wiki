@@ -13,6 +13,10 @@
 
 # To-Dos
 * Write down how equipment of Belannaer must be displayed
+  * Sternenmantel: ItemClass: Armor (3), editable = false
+  * Waffe: Klinge von Bel-Korhadris: MeleeWeapon (0), editable = false
+  * Das Buch des Phönix: Misc (4), editable = false
+  * Stab des Cyeos, editable = false
 * Insert Stab des Cyeos into misc table
 * Bug: Crash when equipment of Belannaer, Lehrmeister von Hoeth expands
   * select * from melee_weapon where id = 6055;
