@@ -81,6 +81,6 @@ SELECT a.id, a.name AS army_name, u.name AS unit_name, mm.name AS main_model_nam
 SELECT s.id AS slot_id, sm.id, sm.name, i.id, i.name FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id;
 
 -- display slots with item of high elf spearmen 
-SELECT s.id AS slot_id, slot.item_class, sm.id, sm.name, i.id, i.name FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id WHERE sm.id = 46814;
+SELECT s.id AS slot_id, sm.id, sm.name, i.id, i.name, s.item_class FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id WHERE sm.id = 46814;
 
 ```
