@@ -18,8 +18,10 @@
   * select * from melee_weapon where id = 6055;
   * => `id|name|points|description|army_list_id|unique|magic`
   * => `6055|Stab des Cyeos|25||7|1|1`
+  * `select * from slot where id = 77;`
   * `id|ItemId|Editable|AllItems|ItemClass`
   * `77|6055|1|0|4 => Misc`
+  * Updated: `77|46369|6055|1|1|1|0`
   * Slot of "Stab des Cyeos" enthält ItemClass.Misc, but "Stab des Cyeos" is stored in melee_weapon table
   * => Why is item not displayed?
 * Bug: None is displayed twice in MeleeWeapon and Armor
