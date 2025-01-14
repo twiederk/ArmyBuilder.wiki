@@ -12,7 +12,6 @@
 
 
 # To-Dos
-* Add test to SlotViewMode.SlotName()
 * Add test to filter an sort items in ArmyViewModel
 * Bug: Crash when equipment of Belannaer, Lehrmeister von Hoeth expands
   * select * from melee_weapon where id = 6055;
