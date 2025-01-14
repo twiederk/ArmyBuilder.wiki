@@ -14,7 +14,7 @@
 # To-Dos
 * Bug: None is displayed twice in MeleeWeapon and Armor
 * Don't set selectable items when editable is false
-* Add test to filter an sort items in ArmyViewModel
+* Add test to filter and sort items in ArmyViewModel
 * Allow to filter magic items for selectable items
 * Create/Import selectable items in database
   * Character
