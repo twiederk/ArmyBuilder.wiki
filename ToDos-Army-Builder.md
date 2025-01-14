@@ -37,7 +37,8 @@
 * Remove MonsterWeapon and MonsterArmor from table in database
 * None item should be displayed on top of selectabel items list
 * Create ArmyBuilderService which loads main models and adds equipment etc. Replace ArmyViewModel.LoadMainModels with this service.
-
+* How are charaters on mounts handled
+* How are charaters on monsters handled
 
 
 
