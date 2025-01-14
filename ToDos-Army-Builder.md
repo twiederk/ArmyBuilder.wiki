@@ -12,25 +12,16 @@
 
 
 # To-Dos
-* Write down how equipment of Belannaer must be displayed
-  * Sternenmantel: ItemClass: Armor (3), editable = false
-  * Waffe: Klinge von Bel-Korhadris: MeleeWeapon (0), editable = false
-  * Das Buch des Phönix: Misc (4), editable = false
-  * Stab des Cyeos, editable = false
-* Insert Stab des Cyeos into misc table
-* Bug: Crash when equipment of Belannaer, Lehrmeister von Hoeth expands
-  * select * from melee_weapon where id = 6055;
-  * => `id|name|points|description|army_list_id|unique|magic`
-  * => `6055|Stab des Cyeos|25||7|1|1`
-  * `select * from slot where id = 77;`
-  * `id|ItemId|Editable|AllItems|ItemClass`
-  * `77|6055|1|0|4 => Misc`
-  * Updated: `77|46369|6055|1|1|1|0`
-  * Slot of "Stab des Cyeos" enthält ItemClass.Misc, but "Stab des Cyeos" is stored in melee_weapon table
-  * => Why is item not displayed?
 * Bug: None is displayed twice in MeleeWeapon and Armor
+* Don't set selectable items when editable is false
 * Add test to filter an sort items in ArmyViewModel
+* Allow to filter magic items for selectable items
 * Create/Import selectable items in database
+  * Character
+  * Trooper
+  * War Machine
+  * Monster
+* Check equipment of all single models in high elf army
   * Character
   * Trooper
   * War Machine
