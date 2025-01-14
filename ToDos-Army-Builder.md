@@ -29,14 +29,14 @@
 * Refactor ArmyViewModel
   * extract methods in LoadMainModels()
 * Cache SelectableItems
-
+* Remove column slot_profile_id from single_model table
+* Remove column all_item from slot table
 
 
 # Ideas
 * Remove MonsterWeapon and MonsterArmor from table in database
 * None item should be displayed on top of selectabel items list
 * Create ArmyBuilderService which loads main models and adds equipment etc. Replace ArmyViewModel.LoadMainModels with this service.
-* Remove column slot_profile_id from single_model table
 
 
 
