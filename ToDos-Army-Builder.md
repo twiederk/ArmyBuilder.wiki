@@ -39,6 +39,7 @@
 * Create ArmyBuilderService which loads main models and adds equipment etc. Replace ArmyViewModel.LoadMainModels with this service.
 * How are charaters on mounts handled
 * How are charaters on monsters handled
+* Print description of magic items at the end of army
 
 
 
