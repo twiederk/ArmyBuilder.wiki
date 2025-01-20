@@ -83,4 +83,10 @@ SELECT s.id AS slot_id, sm.id, sm.name, i.id, i.name FROM single_model sm LEFT J
 -- display slots with item of high elf spearmen 
 SELECT s.id AS slot_id, sm.id, sm.name, i.id, i.name, ic.name FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id LEFT JOIN item_class ic ON s.item_class_id = ic.id WHERE sm.id = 46814;
 
+-- display non-magic items of high elf army list
+SELECT COUNT(*) FROM melee_weapon WHERE magic = 0 AND (army_list_id = 7 OR army_list_id = -1);
+
+-- display non-magic and magic items of high elf army list
+SELECT COUNT(*) FROM melee_weapon WHERE army_list_id = 7 OR army_list_id = -1;
+
 ```
