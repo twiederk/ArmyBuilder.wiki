@@ -12,9 +12,9 @@
 
 
 # To-Dos
+* Allow to filter magic items for selectable items
 * Bug: None is displayed twice in MeleeWeapon and Armor
 * Add test to filter and sort items in ArmyViewModel
-* Allow to filter magic items for selectable items
 * Create/Import selectable items in database
   * Character
   * Trooper
