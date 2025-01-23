@@ -89,4 +89,7 @@ SELECT COUNT(*) FROM melee_weapon WHERE magic = 0 AND (army_list_id = 7 OR army_
 -- display non-magic and magic items of high elf army list
 SELECT COUNT(*) FROM melee_weapon WHERE army_list_id = 7 OR army_list_id = -1;
 
+-- display id and name of single models carrying item with id 70
+SELECT sm.id, sm.name FROM single_model sm JOIN slot s ON sm.id = s.single_model_id WHERE s.item_id = 70;
+
 ```
