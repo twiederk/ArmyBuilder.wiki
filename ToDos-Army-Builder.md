@@ -39,7 +39,9 @@
 * How are charaters on mounts handled
 * How are charaters on monsters handled
 * Print description of magic items at the end of army
-
+* Rename SQL files
+  * create_database.sql => create.sql
+  * data_army.sql => army.sql
 
 
 # Know-How
