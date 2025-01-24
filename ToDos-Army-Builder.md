@@ -15,6 +15,12 @@
 * Bug: None is displayed twice in Armor
   * Remove MonsterArmor from table in database
 * Add test to filter and sort items in ArmyViewModel
+
+* Refactor ArmyViewModel
+  * extract methods in LoadMainModels()
+  * Refactor selectableItems
+* Remove column slot_profile_id from single_model table
+* Remove column all_item from slot table
 * Create/Import selectable items in database
   * Character
   * Trooper
@@ -25,11 +31,8 @@
   * Trooper
   * War Machine
   * Monster
-* Refactor ArmyViewModel
-  * extract methods in LoadMainModels()
 * Cache SelectableItems
-* Remove column slot_profile_id from single_model table
-* Remove column all_item from slot table
+
 
 
 # Ideas
