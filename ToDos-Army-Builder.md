@@ -13,7 +13,8 @@
 
 # To-Dos
 * Allow to filter magic items for selectable items
-* Bug: None is displayed twice in MeleeWeapon and Armor
+* Bug: None is displayed twice in Armor
+  * Remove MonsterArmor from table in database
 * Add test to filter and sort items in ArmyViewModel
 * Create/Import selectable items in database
   * Character
@@ -33,7 +34,8 @@
 
 
 # Ideas
-* Remove MonsterWeapon and MonsterArmor from table in database
+* Remove unique items from selectable items
+* Translate 'None' to German for RangedWeapon, Shield, Armor, Standard, Instrument and Misc items
 * None item should be displayed on top of selectabel items list
 * Create ArmyBuilderService which loads main models and adds equipment etc. Replace ArmyViewModel.LoadMainModels with this service.
 * How are charaters on mounts handled
