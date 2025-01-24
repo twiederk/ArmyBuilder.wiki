@@ -12,7 +12,6 @@
 
 
 # To-Dos
-* Allow to filter for magical and non-magical items for selectable items
 * Bug: None is displayed twice in Armor
   * Remove MonsterArmor from table in database
 * Add test to filter and sort items in ArmyViewModel
@@ -34,6 +33,7 @@
 
 
 # Ideas
+* In selectable items display non-magical items before magical items
 * Remove unique items from selectable items
 * Translate 'None' to German for RangedWeapon, Shield, Armor, Standard, Instrument and Misc items
 * Translate 'Harness' to German for Armor
