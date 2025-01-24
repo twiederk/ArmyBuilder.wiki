@@ -12,7 +12,7 @@
 
 
 # To-Dos
-* Allow to filter magic items for selectable items
+* Allow to filter for magical and non-magical items for selectable items
 * Bug: None is displayed twice in Armor
   * Remove MonsterArmor from table in database
 * Add test to filter and sort items in ArmyViewModel
