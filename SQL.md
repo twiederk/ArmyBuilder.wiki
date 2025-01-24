@@ -81,7 +81,10 @@ SELECT a.id, a.name AS army_name, u.name AS unit_name, mm.name AS main_model_nam
 SELECT s.id AS slot_id, sm.id, sm.name, i.id, i.name FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id;
 
 -- display slots with item of high elf spearmen 
-SELECT s.id AS slot_id, sm.id, sm.name, i.id, i.name, ic.name FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id LEFT JOIN item_class ic ON s.item_class_id = ic.id WHERE sm.id = 46814;
+SELECT s.id AS slot_id, s.magic, sm.id, sm.name, i.id, i.name, ic.name FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id LEFT JOIN item_class ic ON s.item_class_id = ic.id WHERE sm.id = 46814;
+
+-- display slots with item of high elf general
+SELECT s.id AS slot_id, s.magic, sm.id, sm.name, i.id, i.name, ic.name FROM single_model sm LEFT JOIN slot s ON sm.id = s.single_model_id LEFT JOIN item i ON s.item_id = i.id LEFT JOIN item_class ic ON s.item_class_id = ic.id WHERE sm.id = 46491;
 
 -- display non-magic items of high elf army list
 SELECT COUNT(*) FROM melee_weapon WHERE magic = 0 AND (army_list_id = 7 OR army_list_id = -1);
@@ -91,5 +94,7 @@ SELECT COUNT(*) FROM melee_weapon WHERE army_list_id = 7 OR army_list_id = -1;
 
 -- display id and name of single models carrying item with id 70
 SELECT sm.id, sm.name FROM single_model sm JOIN slot s ON sm.id = s.single_model_id WHERE s.item_id = 70;
+
+
 
 ```
