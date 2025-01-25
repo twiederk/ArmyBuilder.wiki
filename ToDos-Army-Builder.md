@@ -12,7 +12,6 @@
 
 
 # To-Dos
-* Add test to sort items in ArmyViewModel
 * Refactor ArmyViewModel
   * extract methods in LoadMainModels()
   * Refactor selectableItems
