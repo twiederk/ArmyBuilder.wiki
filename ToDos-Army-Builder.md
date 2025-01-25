@@ -6,7 +6,7 @@
 
 
 ## Technical
-* Implement equals and hashCode of entity classes
+* ✅ Implement equals and hashCode of entity classes
 
 
 
@@ -35,6 +35,8 @@
 * How are charaters on mounts handled
 * How are charaters on monsters handled
 * Print description of magic items at the end of army
+* Print equipment of single model
+* Print only equipment when Item.Points > 0
 
 
 # Know-How
