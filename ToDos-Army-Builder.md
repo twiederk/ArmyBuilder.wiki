@@ -1,8 +1,7 @@
 # Requirements
 ## Business
 * ✅ Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
-* Add selectable items to Slots
-* Support mouse wheel to scroll in ArmyTreeView
+* ✅ Add selectable items to slots
 
 
 
@@ -12,9 +11,10 @@
 
 
 # To-Dos
-* Refactor ArmyViewModel
-  * extract methods in LoadMainModels()
-  * Refactor selectableItems
+
+
+
+# Ideas
 * Create/Import selectable items in database
   * Character
   * Trooper
@@ -26,10 +26,7 @@
   * War Machine
   * Monster
 * Cache SelectableItems
-
-
-
-# Ideas
+* Support mouse wheel to scroll in ArmyTreeView
 * In selectable items display non-magical items before magical items
 * Remove unique items from selectable items
 * Translate 'None' to German for RangedWeapon, Shield, Armor, Standard, Instrument and Misc items
