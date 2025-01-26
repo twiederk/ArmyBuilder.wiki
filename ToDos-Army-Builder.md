@@ -7,86 +7,84 @@
 
 
 ## Technical
-* Check equipment slots of all single models in high elf army
-  * Hochelfen|Character|Armeestandarte|Armeestandartenträger
-    * Add, Misc, Editable, Magic
-  * Hochelfen|Character|Held|Held
-    * Add, Misc, Editable, Magic
-* Hochelfen|Character|Champion|Champion
-* Hochelfen|Character|Zauberer|Zauberer
-* Hochelfen|Character|Oberzauberer|Oberzauberer
-* Hochelfen|Character|Großzauberer|Großzauberer
-* Hochelfen|Character|Meisterzauberer|Meisterzauberer
-* Hochelfen|Character|Tyrion, Hochelfenprinz|Malhandir
-* Hochelfen|Character|Tyrion, Hochelfenprinz|Tyrion
-* Hochelfen|Character|Teclis, Hochelfen Meisterzauberer|Teclis
-* Hochelfen|Character|Eltharion der Grimmige, Stadtvorsteher von Tor Yvr|Eltharion
-* Hochelfen|Character|Eltharion der Grimmige, Stadtvorsteher von Tor Yvr|Sturmflügel
-* Hochelfen|Character|Prinz Imrik, Herrscher der Drachen|Prinz Imrik
-* Hochelfen|Character|Alith Anar, der Schattenkönig|Alith Anar
-* Hochelfen|Character|Alarielle, Immerkönigin von Avelorn|Alarielle
-* Hochelfen|Character|Belannaer, Lehrmeister von Hoeth|Belannaer
-* Hochelfen|Character|Korhil, Hauptmann der Weißen Löwen|Korhil
-* Hochelfen|Character|Caradryan, Hauptmann der Phönixgarde|Caradryan
-* Hochelfen|Trooper|Ellyrianische Grenzreiter|Elfenroß
-* Hochelfen|Trooper|Ellyrianische Grenzreiter|Grenzreiter
-* Hochelfen|Trooper|Silberhelme|Elfenroß
-* Hochelfen|Trooper|Silberhelme|Silberhelme
-* Hochelfen|Trooper|Drachenprinzen von Caledor|Drachenprinz
-* Hochelfen|Trooper|Drachenprinzen von Caledor|Elfenroß
-* Hochelfen|Trooper|Schwertmeister von Hoeth|Schwertmeister
-* Hochelfen|Trooper|Phönixgarde|Phönixgarde
-* Hochelfen|Trooper|Weiße Löwen von Chrace|Weißer Löwe
-* Hochelfen|Trooper|Speerträger|Speerträger
-* Hochelfen|Trooper|Seegarde von Lothern|Seegardist
-* Hochelfen|Trooper|Bogenschützen|Bogenschütze
-* Hochelfen|Trooper|Schattenkrieger|Schattenkrieger
-* Hochelfen|Trooper|Jungferngarde der Immerkönigin|Jungferngarde
-* Hochelfen|Trooper|Zwillingskämpfer|Zwillingskämpfer
-* Hochelfen|Trooper|Ellyrianische Grenzreiter Standartenträger|Grenzreiter Standartenträger
-* Hochelfen|Trooper|Silberhelme Standartenträger|Silberhelme Standartenträger
-* Hochelfen|Trooper|Drachenprinzen von Caledor Standartenträger|Drachenprinz Standartenträger
-* Hochelfen|Trooper|Schwertmeister von Hoeth Standartenträger|Schwertmeister Standartenträger
-* Hochelfen|Trooper|Phönixgarde Standartenträger|Phönixgarde Standartenträger
-* Hochelfen|Trooper|Weiße Löwen von Chrace Standartenträger|Weißer Löwe Standartenträger
-* Hochelfen|Trooper|Speerträger Standartenträger|Speerträger Standartenträger
-* Hochelfen|Trooper|Seegarde von Lothern Standartenträger|Seegardist Standartenträger
-* Hochelfen|Trooper|Bogenschützen Standartenträger|Bogenschütze Standartenträger
-* Hochelfen|Trooper|Schattenkrieger Standartenträger|Schattenkrieger Standartenträger
-* Hochelfen|Trooper|Jungferngarde der Immerkönigin Standartenträger|Jungferngarde Standartenträger
-* Hochelfen|Trooper|Zwillingskämpfer Standartenträger|Zwillingskämpfer Standartenträger
-* Hochelfen|Trooper|Ellyrianische Grenzreiter Musiker|Grenzreiter Musiker
-* Hochelfen|Trooper|Silberhelme Musiker|Silberhelme Musiker
-* Hochelfen|Trooper|Drachenprinzen von Caledor Musiker|Drachenprinz Musiker
-* Hochelfen|Trooper|Schwertmeister von Hoeth Musiker|Schwertmeister Musiker
-* Hochelfen|Trooper|Phönixgarde Musiker|Phönixgarde Musiker
-* Hochelfen|Trooper|Weiße Löwen von Chrace Musiker|Weißer Löwe Musiker
-* Hochelfen|Trooper|Speerträger Musiker|Speerträger Musiker
-* Hochelfen|Trooper|Seegarde von Lothern Musiker|Seegardist Musiker
-* Hochelfen|Trooper|Bogenschützen Musiker|Bogenschütze Musiker
-* Hochelfen|Trooper|Schattenkrieger Musiker|Schattenkrieger Musiker
-* Hochelfen|Trooper|Jungferngarde der Immerkönigin Musiker|Jungferngarde Musiker
-* Hochelfen|Trooper|Zwillingskämpfer Musiker|Zwillingskämpfer Musiker
-* Hochelfen|War Machine|Repetier-Speerschleuder|Geschützbedienung
-* Hochelfen|War Machine|Repetier-Speerschleuder|Speerschleuder
-* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|Elfenroß
-* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|Streitwagen
-* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|Streitwagenlenker
-* Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|Elfenroß
-* Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|Streitwagen
-* Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|Streitwagenlenker
-* Hochelfen|Monster|Riesenadler|Riesenadler
-* Hochelfen|Monster|Einhorn|Einhorn
-* Hochelfen|Monster|Pegasus|Pegasus
-* Hochelfen|Monster|Chimäre|Chimäre
-* Hochelfen|Monster|Basilisk|Basilisk
-* Hochelfen|Monster|Manticor|Manticor
-* Hochelfen|Monster|Greif|Greif
-* Hochelfen|Monster|Hippogreif|Hippogreif
-* Hochelfen|Monster|Drache|Drache
-* Hochelfen|Monster|Großer Drache|Großer Drache
-* Hochelfen|Monster|Kaiserdrache|Kaiserdrache
-
+* Hochelfen|Character|Armeestandarte|46492|Armeestandartenträger
+  * Add, Misc, Editable, Magic
+* Hochelfen|Character|Held|46493|Held
+  * Add, Misc, Editable, Magic
+* Hochelfen|Character|Champion|46494|Champion
+* Hochelfen|Character|Zauberer|46495|Zauberer
+* Hochelfen|Character|Oberzauberer|46496|Oberzauberer
+* Hochelfen|Character|Großzauberer|46497|Großzauberer
+* Hochelfen|Character|Meisterzauberer|46498|Meisterzauberer
+* Hochelfen|Character|Tyrion, Hochelfenprinz|46838|Malhandir
+* Hochelfen|Character|Tyrion, Hochelfenprinz|46499|Tyrion
+* Hochelfen|Character|Teclis, Hochelfen Meisterzauberer|46500|Teclis
+* Hochelfen|Character|Eltharion der Grimmige, Stadtvorsteher von Tor Yvr|46501|Eltharion
+* Hochelfen|Character|Eltharion der Grimmige, Stadtvorsteher von Tor Yvr|46839|Sturmflügel
+* Hochelfen|Character|Prinz Imrik, Herrscher der Drachen|46502|Prinz Imrik
+* Hochelfen|Character|Alith Anar, der Schattenkönig|46367|Alith Anar
+* Hochelfen|Character|Alarielle, Immerkönigin von Avelorn|46368|Alarielle
+* Hochelfen|Character|Belannaer, Lehrmeister von Hoeth|46369|Belannaer
+* Hochelfen|Character|Korhil, Hauptmann der Weißen Löwen|46370|Korhil
+* Hochelfen|Character|Caradryan, Hauptmann der Phönixgarde|46371|Caradryan
+* Hochelfen|Trooper|Ellyrianische Grenzreiter|46708|Elfenroß
+* Hochelfen|Trooper|Ellyrianische Grenzreiter|46808|Grenzreiter
+* Hochelfen|Trooper|Silberhelme|46709|Elfenroß
+* Hochelfen|Trooper|Silberhelme|46809|Silberhelme
+* Hochelfen|Trooper|Drachenprinzen von Caledor|46810|Drachenprinz
+* Hochelfen|Trooper|Drachenprinzen von Caledor|46710|Elfenroß
+* Hochelfen|Trooper|Schwertmeister von Hoeth|46811|Schwertmeister
+* Hochelfen|Trooper|Phönixgarde|46812|Phönixgarde
+* Hochelfen|Trooper|Weiße Löwen von Chrace|46813|Weißer Löwe
+* Hochelfen|Trooper|Speerträger|46814|Speerträger
+* Hochelfen|Trooper|Seegarde von Lothern|46815|Seegardist
+* Hochelfen|Trooper|Bogenschützen|46816|Bogenschütze
+* Hochelfen|Trooper|Schattenkrieger|46817|Schattenkrieger
+* Hochelfen|Trooper|Jungferngarde der Immerkönigin|46946|Jungferngarde
+* Hochelfen|Trooper|Zwillingskämpfer|46963|Zwillingskämpfer
+* Hochelfen|Trooper|Ellyrianische Grenzreiter Standartenträger|47435|Grenzreiter Standartenträger
+* Hochelfen|Trooper|Silberhelme Standartenträger|47436|Silberhelme Standartenträger
+* Hochelfen|Trooper|Drachenprinzen von Caledor Standartenträger|47437|Drachenprinz Standartenträger
+* Hochelfen|Trooper|Schwertmeister von Hoeth Standartenträger|47438|Schwertmeister Standartenträger
+* Hochelfen|Trooper|Phönixgarde Standartenträger|47439|Phönixgarde Standartenträger
+* Hochelfen|Trooper|Weiße Löwen von Chrace Standartenträger|47440|Weißer Löwe Standartenträger
+* Hochelfen|Trooper|Speerträger Standartenträger|47441|Speerträger Standartenträger
+* Hochelfen|Trooper|Seegarde von Lothern Standartenträger|47442|Seegardist Standartenträger
+* Hochelfen|Trooper|Bogenschützen Standartenträger|47443|Bogenschütze Standartenträger
+* Hochelfen|Trooper|Schattenkrieger Standartenträger|47444|Schattenkrieger Standartenträger
+* Hochelfen|Trooper|Jungferngarde der Immerkönigin Standartenträger|47489|Jungferngarde Standartenträger
+* Hochelfen|Trooper|Zwillingskämpfer Standartenträger|47504|Zwillingskämpfer Standartenträger
+* Hochelfen|Trooper|Ellyrianische Grenzreiter Musiker|47554|Grenzreiter Musiker
+* Hochelfen|Trooper|Silberhelme Musiker|47555|Silberhelme Musiker
+* Hochelfen|Trooper|Drachenprinzen von Caledor Musiker|47556|Drachenprinz Musiker
+* Hochelfen|Trooper|Schwertmeister von Hoeth Musiker|47557|Schwertmeister Musiker
+* Hochelfen|Trooper|Phönixgarde Musiker|47558|Phönixgarde Musiker
+* Hochelfen|Trooper|Weiße Löwen von Chrace Musiker|47559|Weißer Löwe Musiker
+* Hochelfen|Trooper|Speerträger Musiker|47560|Speerträger Musiker
+* Hochelfen|Trooper|Seegarde von Lothern Musiker|47561|Seegardist Musiker
+* Hochelfen|Trooper|Bogenschützen Musiker|47562|Bogenschütze Musiker
+* Hochelfen|Trooper|Schattenkrieger Musiker|47563|Schattenkrieger Musiker
+* Hochelfen|Trooper|Jungferngarde der Immerkönigin Musiker|47375|Jungferngarde Musiker
+* Hochelfen|Trooper|Zwillingskämpfer Musiker|47390|Zwillingskämpfer Musiker
+* Hochelfen|War Machine|Repetier-Speerschleuder|47014|Geschützbedienung
+* Hochelfen|War Machine|Repetier-Speerschleuder|47116|Speerschleuder
+* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47127|Elfenroß
+* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|46726|Streitwagen
+* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47064|Streitwagenlenker
+* Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47131|Elfenroß
+* Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|46727|Streitwagen
+* Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47069|Streitwagenlenker
+* Hochelfen|Monster|Riesenadler|46729|Riesenadler
+* Hochelfen|Monster|Einhorn|46730|Einhorn
+* Hochelfen|Monster|Pegasus|46734|Pegasus
+* Hochelfen|Monster|Chimäre|47173|Chimäre
+* Hochelfen|Monster|Basilisk|47180|Basilisk
+* Hochelfen|Monster|Manticor|47187|Manticor
+* Hochelfen|Monster|Greif|47206|Greif
+* Hochelfen|Monster|Hippogreif|47215|Hippogreif
+* Hochelfen|Monster|Drache|47223|Drache
+* Hochelfen|Monster|Großer Drache|47321|Großer Drache
+* Hochelfen|Monster|Kaiserdrache|47329|Kaiserdrache
 
 
 # To-Dos
