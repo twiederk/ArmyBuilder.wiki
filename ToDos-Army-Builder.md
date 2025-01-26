@@ -9,9 +9,9 @@
 ## Technical
 * Check equipment slots of all single models in high elf army
   * Hochelfen|Character|Armeestandarte|Armeestandartenträger
-    * Misc
+    * Add, Misc, Editable, Magic
   * Hochelfen|Character|Held|Held
-    * Misc
+    * Add, Misc, Editable, Magic
 * Hochelfen|Character|Champion|Champion
 * Hochelfen|Character|Zauberer|Zauberer
 * Hochelfen|Character|Oberzauberer|Oberzauberer
