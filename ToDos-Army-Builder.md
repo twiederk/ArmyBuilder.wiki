@@ -24,6 +24,6 @@
 
 
 # Know-How
-* [Quest PDF - Getting Started](https://www.questpdf.com/getting-started.html)
+
 
 
