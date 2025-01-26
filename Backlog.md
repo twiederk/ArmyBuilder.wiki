@@ -17,7 +17,7 @@
   * Trooper
   * War Machine
   * Monster
-* Add Armor Roßharnisch only when allowed
+* Add Armor Roßharnisch to selectable items only when allowed
 * None item should be displayed on top of selectabel items list
 * In selectable items display non-magical items before magical items
 * Remove unique items from selectable items
