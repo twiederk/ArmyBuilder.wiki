@@ -61,8 +61,7 @@ SELECT al.name, mm.id, mm.name FROM army_list al, main_model mm WHERE al.id = mm
 
 
 -- display single models of high elf army list
-SELECT al.name, mm.name, sm.name FROM army_list al, main_model mm, single_model sm WHERE al.id = mm.army_list_id AND mm.id = sm.main_model_id AND al.id = 7;
-
+SELECT al.name, mm.name, sm.name FROM army_list al LEFT JOIN main_model mm ON al.id  = mm.army_list_id LEFT JOIN single_model sm ON mm.id = m.main_model_id WHERE al.id = 7;
  
 -- display single models with profile of high elf army list
 SELECT al.name, ac.category, mm.name, mm.points, sm.name, p.movement, p.weapon_skill, p.ballistic_skill, p.strength, p.toughness, p.wounds, p.initiative, p.attacks, p.moral, p.points FROM army_list al, army_category ac, main_model mm, single_model sm, profile p WHERE mm.army_category_id = ac.id AND al.id = mm.army_list_id AND mm.id = sm.main_model_id AND sm.profile_id = p.id AND al.id = 7 ORDER BY ac.category, mm.name;
