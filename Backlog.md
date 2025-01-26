@@ -26,7 +26,6 @@
 * How are charaters on monsters handled
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * Rename Standard to Banner!?
-* Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
 * Bug: Handle exception when temp_army.pdf is already in use
 * Calculate and display save of single model
 * Add 2nd example army based on `Hochelfen_Armee.pdf`
