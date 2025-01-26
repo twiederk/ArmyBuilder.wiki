@@ -1,12 +1,17 @@
 # Requirements
 ## Business
-* ✅ Display label for each slot (Rüstung, Schild, Waffe, Fernwaffe)
-* ✅ Add selectable items to slots
+* Don't display equipment in ArmyTreeNode, when single model has no equipment
+* Print equipment of single model
+* Print only equipment when Item.Points > 0
 
 
 
 ## Technical
-* ✅ Implement equals and hashCode of entity classes
+* Check equipment of all single models in high elf army
+  * Character
+  * Trooper
+  * War Machine
+  * Monster
 
 
 
