@@ -12,11 +12,6 @@
   * Trooper
   * War Machine
   * Monster
-* Check equipment of all single models in high elf army
-  * Character
-  * Trooper
-  * War Machine
-  * Monster
 * Add Armor Roßharnisch to selectable items only when allowed
 * None item should be displayed on top of selectabel items list
 * In selectable items display non-magical items before magical items
@@ -57,7 +52,6 @@
 
 ## ArmyView
 * Translate 'None' to German for RangedWeapon, Shield, Armor, Standard, Instrument and Misc items
-* Don't display equipment in ArmyTreeNode, when single model has no equipment
 * Support mouse wheel to scroll in ArmyTreeView
 * Display total points of equipment
 * Display items in different foreground color
@@ -79,8 +73,6 @@
 
 # ArmyPrint
 * Print description of magic items at the end of army
-* Print equipment of single model
-* Print only equipment when Item.Points > 0
 * Print army category points in a table
 * Print allowed ranges of points for different army categories in percentages or calculated values based on army total points
 
