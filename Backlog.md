@@ -5,7 +5,25 @@
   * Support equipment
 
 
+
 # Domain
+* Create/Import selectable items in database
+  * Character
+  * Trooper
+  * War Machine
+  * Monster
+* Check equipment of all single models in high elf army
+  * Character
+  * Trooper
+  * War Machine
+  * Monster
+* Add Armor Roßharnisch only when allowed
+* None item should be displayed on top of selectabel items list
+* In selectable items display non-magical items before magical items
+* Remove unique items from selectable items
+* Cache SelectableItems
+* How are charaters on mounts handled
+* How are charaters on monsters handled
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * Rename Standard to Banner!?
 * Whats the difference between the StandardBearerSlotProfile and ArmyStandardBearerSlotProfile
@@ -39,6 +57,9 @@
 * Create colored bar to the left containing New icon to create new army
 
 ## ArmyView
+* Translate 'None' to German for RangedWeapon, Shield, Armor, Standard, Instrument and Misc items
+* Don't display equipment in ArmyTreeNode, when single model has no equipment
+* Support mouse wheel to scroll in ArmyTreeView
 * Display total points of equipment
 * Display items in different foreground color
 * Display ArmyCategoryPoints
@@ -58,9 +79,13 @@
 
 
 # ArmyPrint
+* Print description of magic items at the end of army
+* Print equipment of single model
+* Print only equipment when Item.Points > 0
 * Print army category points in a table
 * Print allowed ranges of points for different army categories in percentages or calculated values based on army total points
-* Print equipment
+
+
 
 # Database
 * Save and load equipment or army in database
