@@ -37,6 +37,8 @@
 * Print description of magic items at the end of army
 * Print equipment of single model
 * Print only equipment when Item.Points > 0
+* Don't display equipment in ArmyTreeNode, when single model has no equipment
+* Display Armor Roßharnisch only when allowed
 
 
 # Know-How
