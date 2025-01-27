@@ -16,18 +16,8 @@
 * General characters need as many Misc (editable, magic) slots as the can carry magic items
   * Add number of magic items to single model
   * Import data (number of magic items) from client.accdb
-* Hochelfen|Character|Armeestandarte|46492|Armeestandartenträger
-  * Add, Misc, Editable, Magic
-* Hochelfen|Character|Held|46493|Held
-  * Add, Misc, Editable, Magic
-* Hochelfen|Character|Oberzauberer|46496|Oberzauberer
-  * Add, Misc, Editable, Magic
-* Hochelfen|Character|Großzauberer|46497|Großzauberer
-  * Add, Misc, Editable, Magic (2x)
-* Hochelfen|Character|Meisterzauberer|46498|Meisterzauberer
-  * Add, Misc, Editable, Magic (3x)
-* Hochelfen|Character|Teclis, Hochelfen Meisterzauberer|46500|Teclis
-  * Monstab of Lilathe is not displayed in drop down list
+
+## army list
 * Hochelfen|Trooper|Ellyrianische Grenzreiter|46708|Elfenroß
 * Hochelfen|Trooper|Ellyrianische Grenzreiter|46808|Grenzreiter
 * Hochelfen|Trooper|Silberhelme|46709|Elfenroß
