@@ -12,6 +12,7 @@
 # To-Dos
 * Delete unsused SingleModelPrintCompontent
 * Slots of special characters containing magic item should have editable = false
+* Slots of special characters containing None item should be deleted
 * General characters need as many Misc (editable, magic) slots as the can carry magic items
   * Add number of magic items to single model
   * Import data (number of magic items) from client.accdb
@@ -37,11 +38,19 @@
   * RangedWeapon (long bow) and heavy Armor is not editable
   * Krallenschwert, Helm von Yvresse and Talisman von Hoeth is not editable
 * Hochelfen|Character|Prinz Imrik, Herrscher der Drachen|46502|Prinz Imrik
+  * Remove RangedWeapon, Shield, Misc
 * Hochelfen|Character|Alith Anar, der Schattenkönig|46367|Alith Anar
+  * Remove MeleeWeapon, Misc
+  * Shield, Armor, Mondbogen, Mitternachtsstein, Schattenkrone is not editable
 * Hochelfen|Character|Alarielle, Immerkönigin von Avelorn|46368|Alarielle
-* Hochelfen|Character|Belannaer, Lehrmeister von Hoeth|46369|Belannaer
+  * Remove RangedWeapon, Shield, Armor, Misc
+  * Stern von Avelorn, Stab von Avelorn and Schildstein are not editable
 * Hochelfen|Character|Korhil, Hauptmann der Weißen Löwen|46370|Korhil
+  * Remove RangedWeapon, Shield, Misc
+  * Axt von Chayal and Pelz von Charandis is not editable
 * Hochelfen|Character|Caradryan, Hauptmann der Phönixgarde|46371|Caradryan
+  * Remove RangedWeapon and Misc
+
 * Hochelfen|Trooper|Ellyrianische Grenzreiter|46708|Elfenroß
 * Hochelfen|Trooper|Ellyrianische Grenzreiter|46808|Grenzreiter
 * Hochelfen|Trooper|Silberhelme|46709|Elfenroß
