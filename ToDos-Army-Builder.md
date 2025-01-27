@@ -1,12 +1,15 @@
 # Requirements
 ## Business
 * Don't display equipment in ArmyTreeNode, when single model has no equipment
-* Print equipment of single model
-* Print only equipment when Item.Points > 0
-
+* [DONE] Print equipment of single model
 
 
 ## Technical
+* Check slots of single models in high elf army list
+
+
+
+# To-Dos
 * Hochelfen|Character|Armeestandarte|46492|Armeestandartenträger
   * Add, Misc, Editable, Magic
 * Hochelfen|Character|Held|46493|Held
@@ -85,9 +88,6 @@
 * Hochelfen|Monster|Drache|47223|Drache
 * Hochelfen|Monster|Großer Drache|47321|Großer Drache
 * Hochelfen|Monster|Kaiserdrache|47329|Kaiserdrache
-
-
-# To-Dos
 
 
 
