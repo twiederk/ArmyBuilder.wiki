@@ -10,6 +10,8 @@
 
 
 # To-Dos
+* Slots of special characters containing magic item should have editable = false
+* General characters need as many Misc (editable, magic) slots as the can carry magic items
 * Hochelfen|Character|Armeestandarte|46492|Armeestandartenträger
   * Add, Misc, Editable, Magic
 * Hochelfen|Character|Held|46493|Held
