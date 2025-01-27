@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Don't display equipment in ArmyTreeNode, when single model has no equipment
+* [DONE] Don't display equipment in ArmyTreeNode, when single model has no equipment
 * [DONE] Print equipment of single model
 
 
