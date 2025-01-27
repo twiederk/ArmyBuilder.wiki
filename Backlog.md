@@ -7,6 +7,9 @@
 
 
 # Domain
+* Add army validation rules
+  * Check army points
+  * Check number of magic items per single model
 * Create/Import selectable items in database
   * Character
   * Trooper
