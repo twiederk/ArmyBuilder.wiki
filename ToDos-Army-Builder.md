@@ -14,16 +14,23 @@
   * Add, Misc, Editable, Magic
 * Hochelfen|Character|Held|46493|Held
   * Add, Misc, Editable, Magic
-* Hochelfen|Character|Champion|46494|Champion
-* Hochelfen|Character|Zauberer|46495|Zauberer
 * Hochelfen|Character|Oberzauberer|46496|Oberzauberer
+  * Add, Misc, Editable, Magic
 * Hochelfen|Character|Großzauberer|46497|Großzauberer
+  * Add, Misc, Editable, Magic (2x)
 * Hochelfen|Character|Meisterzauberer|46498|Meisterzauberer
-* Hochelfen|Character|Tyrion, Hochelfenprinz|46838|Malhandir
+  * Add, Misc, Editable, Magic (3x)
 * Hochelfen|Character|Tyrion, Hochelfenprinz|46499|Tyrion
+  * Remove RangedWeapon, Shield, Misc
+  * Sonnenklinge, Drachenrüstung and Herz von Avelorn are not editable
 * Hochelfen|Character|Teclis, Hochelfen Meisterzauberer|46500|Teclis
+  * Remove RangedWeapon, Shield, Misc, Armor
+  * Schwert des Teclis, Kriegskrone, Schriftrolle is not editable
+  * Monstab of Lilathe is not displayed in drop down list
 * Hochelfen|Character|Eltharion der Grimmige, Stadtvorsteher von Tor Yvr|46501|Eltharion
-* Hochelfen|Character|Eltharion der Grimmige, Stadtvorsteher von Tor Yvr|46839|Sturmflügel
+  * Remove Shield, Misc
+  * RangedWeapon (long bow) and heavy Armor is not editable
+  * Krallenschwert, Helm von Yvresse and Talisman von Hoeth is not editable
 * Hochelfen|Character|Prinz Imrik, Herrscher der Drachen|46502|Prinz Imrik
 * Hochelfen|Character|Alith Anar, der Schattenkönig|46367|Alith Anar
 * Hochelfen|Character|Alarielle, Immerkönigin von Avelorn|46368|Alarielle
