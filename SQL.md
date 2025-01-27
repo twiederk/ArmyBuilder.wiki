@@ -101,4 +101,10 @@ SELECT sm.id, sm.name FROM single_model sm JOIN slot s ON sm.id = s.single_model
 SELECT id FROM item WHERE name IN ('None', 'Handwaffe');
 -- 1, 10, 30, 40, 60, 90, 100
 
+-- Display character main models of high elf army
+SELECT sm.id, sm.name FROM single_model sm LEFT JOIN main_model mm ON mm.id = sm.main_model_id WHERE mm.army_list_id = 7 AND mm.army_category_id = 0;
+
+-- Display ids of slots with none item of special characters of high elf amry
+SELECT s.id FROM slot s LEFT JOIN item i ON s.item_id = i.id WHERE i.id IN (1, 10, 30, 40, 60, 90, 100) AND s.single_model_id IN (46367, 46368, 46369, 46370, 46371, 46491, 46499, 46500, 46501, 46502, 46838, 46839);
+
 ```
