@@ -97,6 +97,8 @@ SELECT COUNT(*) FROM melee_weapon WHERE army_list_id = 7 OR army_list_id = -1;
 -- display id and name of single models carrying item with id 70
 SELECT sm.id, sm.name FROM single_model sm JOIN slot s ON sm.id = s.single_model_id WHERE s.item_id = 70;
 
-
+-- display ids of 'None' item
+SELECT id FROM item WHERE name IN ('None', 'Handwaffe');
+-- 1, 10, 30, 40, 60, 90, 100
 
 ```
