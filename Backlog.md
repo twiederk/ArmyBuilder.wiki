@@ -17,8 +17,9 @@
 * In selectable items display non-magical items before magical items
 * Remove unique items from selectable items
 * Cache SelectableItems
-* How are charaters on mounts handled
-* How are charaters on monsters handled
+* How are charaters on mounts/monsters handled
+  * Add them as main models for example (General on Pegasus, General on Horse, Hero on Pegasus, Hero on Horse)
+  * Add Harnisch as armor option like: Harnisch, leicht Rüstung + Harnisch, schwere Rüstung + Harnisch OR add additional Armor slot for Harnisch only for characters like General, Hero or Champion
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * Rename Standard to Banner!?
 * Bug: Handle exception when temp_army.pdf is already in use
@@ -51,6 +52,7 @@
 * Create colored bar to the left containing New icon to create new army
 
 ## ArmyView
+* Add filter to only display main models of army list where real tin models are owned
 * Translate 'None' to German for RangedWeapon, Shield, Armor, Standard, Instrument and Misc items
 * Support mouse wheel to scroll in ArmyTreeView
 * Display total points of equipment
