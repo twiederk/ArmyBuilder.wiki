@@ -59,21 +59,6 @@
 * Hochelfen|Trooper|Jungferngarde der Immerkönigin Musiker|47375|Jungferngarde Musiker
 * Hochelfen|Trooper|Zwillingskämpfer Musiker|47390|Zwillingskämpfer Musiker
 
-### War Machine
-* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47127|Elfenroß
-  * Option: None, Roßharnisch (Armor)
-* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|46726|Streitwagen
-  * Option: None, Sichelräder (MeleeWeapon?)
-* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47064|Streitwagenlenker
-  * Replace Hellebarde with Handwaffe
-  * Option: Handwaffe, Speer
-  * Option: leichte Rüstung, schwere Rüstung (Armor)
-  * Option: None, Schild (Shield)
-  * Option: Bogen, Lanbogen (RangedWeapon)
-* Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47131|Elfenroß
-  * Remove main model from army
-* Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|46727|Streitwagen
-* Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47069|Streitwagenlenker
 
 ### Monster
 * Hochelfen|Monster|Riesenadler|46729|Riesenadler
@@ -91,12 +76,34 @@
 
 
 # Ideas
+* Remove duplicates main models from table, espacially monsters
+* Add high elf General/Held auf Pegasus as main model
+* Add high elf General/Held/Champion auf Elfenroß as main model
+* Add options to high elf army list
+  * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47127|Elfenroß
+    * Option: None, Roßharnisch (Armor)
+    * Beware: Both Elfenrösser need Roßharnisch => 8 Points
+  * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|46726|Streitwagen
+    * Option: None, Sichelräder (MeleeWeapon?)
+  * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47064|Streitwagenlenker
+    * Option: Handwaffe, Speer
+    * Option: leichte Rüstung, schwere Rüstung (Armor)
+    * Option: None, Schild (Shield)
+    * Option: Bogen, Lanbogen (RangedWeapon)
+  * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47131|Elfenroß
+    * Option: None, Roßharnisch (Armor)
+    * Beware: Both Elfenrösser need Roßharnisch => 8 Points
+  * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|46727|Streitwagen
+    * Option: None, Sichelräder (MeleeWeapon?)
+  * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47069|Streitwagenlenker
+    * Option: Handwaffe, Speer
+    * Option: leichte Rüstung, schwere Rüstung (Armor)
+    * Option: None, Schild (Shield)
+    * Option: Bogen, Lanbogen (RangedWeapon)
+    * Beware: Both Streitwagenlenker need Roßharnisch => 8 Points
 
 
 
 # Know-How
-* Remove duplicates main models from table, espacially monsters
-* Add high elf General/Held auf Pegasus as main model
-* Add high elf General/Held/Champion auf Elfenroß as main model
 
 
