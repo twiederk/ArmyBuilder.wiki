@@ -20,13 +20,13 @@
 
 ## army list
 ### Trooper
-* Hochelfen|Trooper|Ellyrianische Grenzreiter|46708|Elfenroß
 * Hochelfen|Trooper|Ellyrianische Grenzreiter|46808|Grenzreiter
   * Option: None, Shield (Shield)
   * Option: None, Bogen (RangedWeapon)
   * Option: Handwaffe, Speer (MeleeWeapon)
 * Hochelfen|Trooper|Ellyrianische Grenzreiter Standartenträger|47435|Grenzreiter Standartenträger
-  * Missing horse and leicht Rüstung
+  * Add horse
+  * Add equipment
   * Option: None, Shield (Shield)
   * Option: None, Bogen (RangedWeapon)
   * Option: Handwaffe, Speer (MeleeWeapon)
@@ -35,87 +35,109 @@
   * Option: None, Shield (Shield)
   * Option: None, Bogen (RangedWeapon)
   * Option: Handwaffe, Speer (MeleeWeapon)
+
 * Hochelfen|Trooper|Silberhelme|46809|Silberhelme
   * Option: None, Schild (Shield)
   * Option: leichte Rüstung, schwere Rüstung (Armor)
 * Hochelfen|Trooper|Silberhelme|46709|Elfenroß
   * Option: None, Roßharnisch
 * Hochelfen|Trooper|Silberhelme Musiker|47555|Silberhelme Musiker
-  * Add Lanze and leichte Rüstung as equipment
+  * Add horse
+  * Add equipment Lanze and leichte Rüstung 
   * Option: None, Schild (Shield)
   * Option: leichte Rüstung, schwere Rüstung (Armor)
-  * Missing horse
 * Hochelfen|Trooper|Silberhelme Standartenträger|47436|Silberhelme Standartenträger
-  * Add Lanze and leichte Rüstung as equipment
+  * Add horse
+  * Add equipment Lanze and leichte Rüstung 
   * Option: None, Schild (Shield)
   * Option: leichte Rüstung, schwere Rüstung (Armor)
-  * Missing horse
-* Hochelfen|Trooper|Drachenprinzen von Caledor|46810|Drachenprinz
+
 * Hochelfen|Trooper|Drachenprinzen von Caledor|46710|Elfenroß
   * Add schwere Rüstung
 * Hochelfen|Trooper|Drachenprinzen von Caledor Musiker|47556|Drachenprinz Musiker
-  * Missing equipment
-  * Missing horse
+  * Add equipment
+  * Add horse
 * Hochelfen|Trooper|Drachenprinzen von Caledor Standartenträger|47437|Drachenprinz Standartenträger
-  * Missing equipment
-  * Missing horse
+  * Add equipment
+  * Add horse
+
 * Hochelfen|Trooper|Schwertmeister von Hoeth|46811|Schwertmeister
   * Option: None, Schild (Shield)
 * Hochelfen|Trooper|Schwertmeister von Hoeth Standartenträger|47438|Schwertmeister Standartenträger
-  * Missing equipment and option
+  * Add equipment
+  * Option: None, Schild (Shield)
 * Hochelfen|Trooper|Schwertmeister von Hoeth Musiker|47557|Schwertmeister Musiker
-  * Missing equipment and option
+  * Add equipment
+  * Option: None, Schild (Shield)
+
 * Hochelfen|Trooper|Phönixgarde|46812|Phönixgarde
   * Option: leichte Rüstung, schwere Rüstung
 * Hochelfen|Trooper|Phönixgarde Standartenträger|47439|Phönixgarde Standartenträger
-  * Missing equipment and option
+  * Add equipment
+  * Option: leichte Rüstung, schwere Rüstung
 * Hochelfen|Trooper|Phönixgarde Musiker|47558|Phönixgarde Musiker
-  * Missing equipment and option
+  * Add equipment
+  * Option: leichte Rüstung, schwere Rüstung
 
 * Hochelfen|Trooper|Weiße Löwen von Chrace|46813|Weißer Löwe
   * Option: None, Schild (Shield)
 * Hochelfen|Trooper|Weiße Löwen von Chrace Standartenträger|47440|Weißer Löwe Standartenträger
-  * Missing equipment and option
+  * Add equipment
+  * Option: None, Schild (Shield)
 * Hochelfen|Trooper|Weiße Löwen von Chrace Musiker|47559|Weißer Löwe Musiker
-  * Missing equipment and option
+  * Add equipment
+  * Option: None, Schild (Shield)
 
 * Hochelfen|Trooper|Speerträger|46814|Speerträger
   * Option: leichte Rüstung, schwere Rüstung
 * Hochelfen|Trooper|Speerträger Standartenträger|47441|Speerträger Standartenträger
-    * Missing equipment and option
+  * Add equipment
+  * Option: leichte Rüstung, schwere Rüstung
 * Hochelfen|Trooper|Speerträger Musiker|47560|Speerträger Musiker
-  * Missing equipment and option
+  * Add equipment
+  * Option: leichte Rüstung, schwere Rüstung
 
 * Hochelfen|Trooper|Seegarde von Lothern|46815|Seegardist
   * Option: leicht Rüstung, schwere Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
 * Hochelfen|Trooper|Seegarde von Lothern Standartenträger|47442|Seegardist Standartenträger
-    * Missing equipment and option
+  * Add equipment
+  * Option: leicht Rüstung, schwere Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
 * Hochelfen|Trooper|Seegarde von Lothern Musiker|47561|Seegardist Musiker
-  * Missing equipment and option
+  * Add equipment
+  * Option: leicht Rüstung, schwere Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
 
 * Hochelfen|Trooper|Bogenschützen|46816|Bogenschütze
   * Option: None, leichte Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
 * Hochelfen|Trooper|Bogenschützen Standartenträger|47443|Bogenschütze Standartenträger
-    * Missing equipment and option
+  * Add equipment
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
 * Hochelfen|Trooper|Bogenschützen Musiker|47562|Bogenschütze Musiker
-  * Missing equipment and option
+  * Add equipment
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
 
 * Hochelfen|Trooper|Schattenkrieger|46817|Schattenkrieger
   * Option: None, leichte Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
 * Hochelfen|Trooper|Schattenkrieger Standartenträger|47444|Schattenkrieger Standartenträger
-  * Missing equipment and option
+  * Add equipment
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
 * Hochelfen|Trooper|Schattenkrieger Musiker|47563|Schattenkrieger Musiker
-  * Missing equipment and option
+  * Add equipment
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
 
-* Hochelfen|Trooper|Jungferngarde der Immerkönigin|46946|Jungferngarde
 * Hochelfen|Trooper|Jungferngarde der Immerkönigin Standartenträger|47489|Jungferngarde Standartenträger
-  * Missing equipment
+  * Add equipment
   * Add Banner von Avelorn, magical, not editable
 * Hochelfen|Trooper|Jungferngarde der Immerkönigin Musiker|47375|Jungferngarde Musiker
-  * Missing equipment
+  * Add equipment
   * Add Horn von Isha, magical, not editable
 
 * Hochelfen|Trooper|Zwillingskämpfer|46963|Zwillingskämpfer
