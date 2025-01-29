@@ -61,22 +61,9 @@
 * Hochelfen|Trooper|Zwillingskämpfer Musiker|47390|Zwillingskämpfer Musiker
 
 
-### Monster
-* Hochelfen|Monster|Riesenadler|46729|Riesenadler
-* Hochelfen|Monster|Einhorn|46730|Einhorn
-* Hochelfen|Monster|Pegasus|46734|Pegasus
-* Hochelfen|Monster|Chimäre|47173|Chimäre
-* Hochelfen|Monster|Basilisk|47180|Basilisk
-* Hochelfen|Monster|Manticor|47187|Manticor
-* Hochelfen|Monster|Greif|47206|Greif
-* Hochelfen|Monster|Hippogreif|47215|Hippogreif
-* Hochelfen|Monster|Drache|47223|Drache
-* Hochelfen|Monster|Großer Drache|47321|Großer Drache
-* Hochelfen|Monster|Kaiserdrache|47329|Kaiserdrache
-
-
 
 # Ideas
+* How to handle the save of a monster? Should save be part of the profile or should it be an armor?
 * Remove duplicates main models from table, espacially monsters
 * Add high elf General/Held auf Pegasus as main model
 * Add high elf General/Held/Champion auf Elfenroß as main model
