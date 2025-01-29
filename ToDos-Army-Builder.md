@@ -18,6 +18,7 @@
   * Import data (number of magic items) from client.accdb
 
 ## army list
+### Trooper
 * Hochelfen|Trooper|Ellyrianische Grenzreiter|46708|Elfenroß
 * Hochelfen|Trooper|Ellyrianische Grenzreiter|46808|Grenzreiter
 * Hochelfen|Trooper|Silberhelme|46709|Elfenroß
@@ -57,6 +58,8 @@
 * Hochelfen|Trooper|Schattenkrieger Musiker|47563|Schattenkrieger Musiker
 * Hochelfen|Trooper|Jungferngarde der Immerkönigin Musiker|47375|Jungferngarde Musiker
 * Hochelfen|Trooper|Zwillingskämpfer Musiker|47390|Zwillingskämpfer Musiker
+
+### War Machine
 * Hochelfen|War Machine|Repetier-Speerschleuder|47014|Geschützbedienung
 * Hochelfen|War Machine|Repetier-Speerschleuder|47116|Speerschleuder
 * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47127|Elfenroß
@@ -65,6 +68,8 @@
 * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47131|Elfenroß
 * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|46727|Streitwagen
 * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47069|Streitwagenlenker
+
+### Monster
 * Hochelfen|Monster|Riesenadler|46729|Riesenadler
 * Hochelfen|Monster|Einhorn|46730|Einhorn
 * Hochelfen|Monster|Pegasus|46734|Pegasus
