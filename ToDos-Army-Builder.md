@@ -60,12 +60,18 @@
 * Hochelfen|Trooper|Zwillingskämpfer Musiker|47390|Zwillingskämpfer Musiker
 
 ### War Machine
-* Hochelfen|War Machine|Repetier-Speerschleuder|47014|Geschützbedienung
-* Hochelfen|War Machine|Repetier-Speerschleuder|47116|Speerschleuder
 * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47127|Elfenroß
+  * Option: None, Roßharnisch (Armor)
 * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|46726|Streitwagen
+  * Option: None, Sichelräder (MeleeWeapon?)
 * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47064|Streitwagenlenker
+  * Replace Hellebarde with Handwaffe
+  * Option: Handwaffe, Speer
+  * Option: leichte Rüstung, schwere Rüstung (Armor)
+  * Option: None, Schild (Shield)
+  * Option: Bogen, Lanbogen (RangedWeapon)
 * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47131|Elfenroß
+  * Remove main model from army
 * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|46727|Streitwagen
 * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47069|Streitwagenlenker
 
