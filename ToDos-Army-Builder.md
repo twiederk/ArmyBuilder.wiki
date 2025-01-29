@@ -84,6 +84,8 @@
 
 
 # Know-How
-
+* Remove duplicates main models from table, espacially monsters
+* Add high elf General/Held auf Pegasus as main model
+* Add high elf General/Held/Champion auf Elfenroß as main model
 
 
