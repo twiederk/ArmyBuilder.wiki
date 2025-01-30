@@ -184,7 +184,7 @@
     * Option: None, Schild (Shield)
     * Option: Bogen, Lanbogen (RangedWeapon)
     * Beware: Both Streitwagenlenker need Roßharnisch => 8 Points
-
+* Two profiles for Elfenroß exist 12024 and 12036. The profile with id 12036 has only movement 8
 
 
 # Know-How
