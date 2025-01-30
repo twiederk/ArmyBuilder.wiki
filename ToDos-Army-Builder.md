@@ -20,133 +20,133 @@
 
 ## army list
 ### Trooper
-* Hochelfen|Trooper|Ellyrianische Grenzreiter|46808|Grenzreiter
+* Hochelfen|Trooper|11898|Ellyrianische Grenzreiter|46808|Grenzreiter
   * Option: None, Shield (Shield)
   * Option: None, Bogen (RangedWeapon)
   * Option: Handwaffe, Speer (MeleeWeapon)
-* Hochelfen|Trooper|Ellyrianische Grenzreiter Standartenträger|47435|Grenzreiter Standartenträger
+* Hochelfen|Trooper|12464|Ellyrianische Grenzreiter Standartenträger|47435|Grenzreiter Standartenträger
   * Add horse
   * Add equipment
   * Option: None, Shield (Shield)
   * Option: None, Bogen (RangedWeapon)
   * Option: Handwaffe, Speer (MeleeWeapon)
-* Hochelfen|Trooper|Ellyrianische Grenzreiter Musiker|47554|Grenzreiter Musiker
+* Hochelfen|Trooper|12583|Ellyrianische Grenzreiter Musiker|47554|Grenzreiter Musiker
   * Missing horse and leicht Rüstung
   * Option: None, Shield (Shield)
   * Option: None, Bogen (RangedWeapon)
   * Option: Handwaffe, Speer (MeleeWeapon)
 
-* Hochelfen|Trooper|Silberhelme|46809|Silberhelme
+* Hochelfen|Trooper|11899|Silberhelme|46809|Silberhelme
   * Option: None, Schild (Shield)
   * Option: leichte Rüstung, schwere Rüstung (Armor)
 * Hochelfen|Trooper|Silberhelme|46709|Elfenroß
   * Option: None, Roßharnisch
-* Hochelfen|Trooper|Silberhelme Musiker|47555|Silberhelme Musiker
+* Hochelfen|Trooper|12584|Silberhelme Musiker|47555|Silberhelme Musiker
   * Add horse
   * Add equipment Lanze and leichte Rüstung 
   * Option: None, Schild (Shield)
   * Option: leichte Rüstung, schwere Rüstung (Armor)
-* Hochelfen|Trooper|Silberhelme Standartenträger|47436|Silberhelme Standartenträger
+* Hochelfen|Trooper|12465|Silberhelme Standartenträger|47436|Silberhelme Standartenträger
   * Add horse
   * Add equipment Lanze and leichte Rüstung 
   * Option: None, Schild (Shield)
   * Option: leichte Rüstung, schwere Rüstung (Armor)
 
-* Hochelfen|Trooper|Drachenprinzen von Caledor|46710|Elfenroß
+* Hochelfen|Trooper|11900|Drachenprinzen von Caledor|46710|Elfenroß
   * Add schwere Rüstung
-* Hochelfen|Trooper|Drachenprinzen von Caledor Musiker|47556|Drachenprinz Musiker
+* Hochelfen|Trooper|12585|Drachenprinzen von Caledor Musiker|47556|Drachenprinz Musiker
   * Add equipment
   * Add horse
-* Hochelfen|Trooper|Drachenprinzen von Caledor Standartenträger|47437|Drachenprinz Standartenträger
+* Hochelfen|Trooper|12466|Drachenprinzen von Caledor Standartenträger|47437|Drachenprinz Standartenträger
   * Add equipment
   * Add horse
 
 * Hochelfen|Trooper|Schwertmeister von Hoeth|46811|Schwertmeister
   * Option: None, Schild (Shield)
-* Hochelfen|Trooper|Schwertmeister von Hoeth Standartenträger|47438|Schwertmeister Standartenträger
+* Hochelfen|Trooper|12467|Schwertmeister von Hoeth Standartenträger|47438|Schwertmeister Standartenträger
   * Add equipment
   * Option: None, Schild (Shield)
-* Hochelfen|Trooper|Schwertmeister von Hoeth Musiker|47557|Schwertmeister Musiker
-  * Add equipment
-  * Option: None, Schild (Shield)
-
-* Hochelfen|Trooper|Phönixgarde|46812|Phönixgarde
-  * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|Phönixgarde Standartenträger|47439|Phönixgarde Standartenträger
-  * Add equipment
-  * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|Phönixgarde Musiker|47558|Phönixgarde Musiker
-  * Add equipment
-  * Option: leichte Rüstung, schwere Rüstung
-
-* Hochelfen|Trooper|Weiße Löwen von Chrace|46813|Weißer Löwe
-  * Option: None, Schild (Shield)
-* Hochelfen|Trooper|Weiße Löwen von Chrace Standartenträger|47440|Weißer Löwe Standartenträger
-  * Add equipment
-  * Option: None, Schild (Shield)
-* Hochelfen|Trooper|Weiße Löwen von Chrace Musiker|47559|Weißer Löwe Musiker
+* Hochelfen|Trooper|12586|Schwertmeister von Hoeth Musiker|47557|Schwertmeister Musiker
   * Add equipment
   * Option: None, Schild (Shield)
 
-* Hochelfen|Trooper|Speerträger|46814|Speerträger
+* Hochelfen|Trooper|11902|Phönixgarde|46812|Phönixgarde
   * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|Speerträger Standartenträger|47441|Speerträger Standartenträger
+* Hochelfen|Trooper|12468|Phönixgarde Standartenträger|47439|Phönixgarde Standartenträger
   * Add equipment
   * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|Speerträger Musiker|47560|Speerträger Musiker
+* Hochelfen|Trooper|12587|Phönixgarde Musiker|47558|Phönixgarde Musiker
   * Add equipment
   * Option: leichte Rüstung, schwere Rüstung
 
-* Hochelfen|Trooper|Seegarde von Lothern|46815|Seegardist
+* Hochelfen|Trooper|11903|Weiße Löwen von Chrace|46813|Weißer Löwe
+  * Option: None, Schild (Shield)
+* Hochelfen|Trooper|12469|Weiße Löwen von Chrace Standartenträger|47440|Weißer Löwe Standartenträger
+  * Add equipment
+  * Option: None, Schild (Shield)
+* Hochelfen|Trooper|12588|Weiße Löwen von Chrace Musiker|47559|Weißer Löwe Musiker
+  * Add equipment
+  * Option: None, Schild (Shield)
+
+* Hochelfen|Trooper|11904|Speerträger|46814|Speerträger
+  * Option: leichte Rüstung, schwere Rüstung
+* Hochelfen|Trooper|12470|Speerträger Standartenträger|47441|Speerträger Standartenträger
+  * Add equipment
+  * Option: leichte Rüstung, schwere Rüstung
+* Hochelfen|Trooper|12589|Speerträger Musiker|47560|Speerträger Musiker
+  * Add equipment
+  * Option: leichte Rüstung, schwere Rüstung
+
+* Hochelfen|Trooper|11905|Seegarde von Lothern|46815|Seegardist
   * Option: leicht Rüstung, schwere Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|Seegarde von Lothern Standartenträger|47442|Seegardist Standartenträger
-  * Add equipment
-  * Option: leicht Rüstung, schwere Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|Seegarde von Lothern Musiker|47561|Seegardist Musiker
+* Hochelfen|Trooper|12471|Seegarde von Lothern Standartenträger|47442|Seegardist Standartenträger
   * Add equipment
   * Option: leicht Rüstung, schwere Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
-
-* Hochelfen|Trooper|Bogenschützen|46816|Bogenschütze
-  * Option: None, leichte Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|Bogenschützen Standartenträger|47443|Bogenschütze Standartenträger
+* Hochelfen|Trooper|12590|Seegarde von Lothern Musiker|47561|Seegardist Musiker
   * Add equipment
-  * Option: None, leichte Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|Bogenschützen Musiker|47562|Bogenschütze Musiker
-  * Add equipment
-  * Option: None, leichte Rüstung (Armor)
+  * Option: leicht Rüstung, schwere Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
 
-* Hochelfen|Trooper|Schattenkrieger|46817|Schattenkrieger
+* Hochelfen|Trooper|11906|Bogenschützen|46816|Bogenschütze
   * Option: None, leichte Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|Schattenkrieger Standartenträger|47444|Schattenkrieger Standartenträger
+* Hochelfen|Trooper|12472|Bogenschützen Standartenträger|47443|Bogenschütze Standartenträger
   * Add equipment
   * Option: None, leichte Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|Schattenkrieger Musiker|47563|Schattenkrieger Musiker
+* Hochelfen|Trooper|12591|Bogenschützen Musiker|47562|Bogenschütze Musiker
   * Add equipment
   * Option: None, leichte Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
 
-* Hochelfen|Trooper|Jungferngarde der Immerkönigin Standartenträger|47489|Jungferngarde Standartenträger
+* Hochelfen|Trooper|11907|Schattenkrieger|46817|Schattenkrieger
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+* Hochelfen|Trooper|12473|Schattenkrieger Standartenträger|47444|Schattenkrieger Standartenträger
+  * Add equipment
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+* Hochelfen|Trooper|12592|Schattenkrieger Musiker|47563|Schattenkrieger Musiker
+  * Add equipment
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+
+* Hochelfen|Trooper|12518|Jungferngarde der Immerkönigin Standartenträger|47489|Jungferngarde Standartenträger
   * Add equipment
   * Add Banner von Avelorn, magical, not editable
-* Hochelfen|Trooper|Jungferngarde der Immerkönigin Musiker|47375|Jungferngarde Musiker
+* Hochelfen|Trooper|12637|Jungferngarde der Immerkönigin Musiker|47375|Jungferngarde Musiker
   * Add equipment
   * Add Horn von Isha, magical, not editable
 
-* Hochelfen|Trooper|Zwillingskämpfer|46963|Zwillingskämpfer
+* Hochelfen|Trooper|11997|Zwillingskämpfer|46963|Zwillingskämpfer
   * Add Zweite Handwaffe
   * Add leichte Rüstung
-* Hochelfen|Trooper|Zwillingskämpfer Standartenträger|47504|Zwillingskämpfer Standartenträger
+* Hochelfen|Trooper|12533|Zwillingskämpfer Standartenträger|47504|Zwillingskämpfer Standartenträger
   * Add Zweite Handwaffe
   * Add leichte Rüstung
-* Hochelfen|Trooper|Zwillingskämpfer Musiker|47390|Zwillingskämpfer Musiker
+* Hochelfen|Trooper|12652|Zwillingskämpfer Musiker|47390|Zwillingskämpfer Musiker
   * Add Zweite Handwaffe
   * Add leichte Rüstung
 
