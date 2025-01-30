@@ -21,68 +21,12 @@
 ## army list
 ### Trooper
 
-
-
-* Hochelfen|Trooper|11903|Weiße Löwen von Chrace|46813|Weißer Löwe
-  * Option: None, Schild (Shield)
-* Hochelfen|Trooper|12469|Weiße Löwen von Chrace Standartenträger|47440|Weißer Löwe Standartenträger
-  * Add equipment
-  * Option: None, Schild (Shield)
-* Hochelfen|Trooper|12588|Weiße Löwen von Chrace Musiker|47559|Weißer Löwe Musiker
-  * Add equipment
-  * Option: None, Schild (Shield)
-
-* Hochelfen|Trooper|11904|Speerträger|46814|Speerträger
-  * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|12470|Speerträger Standartenträger|47441|Speerträger Standartenträger
-  * Add equipment
-  * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|12589|Speerträger Musiker|47560|Speerträger Musiker
-  * Add equipment
-  * Option: leichte Rüstung, schwere Rüstung
-
-* Hochelfen|Trooper|11905|Seegarde von Lothern|46815|Seegardist
-  * Option: leicht Rüstung, schwere Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12471|Seegarde von Lothern Standartenträger|47442|Seegardist Standartenträger
-  * Add equipment
-  * Option: leicht Rüstung, schwere Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12590|Seegarde von Lothern Musiker|47561|Seegardist Musiker
-  * Add equipment
-  * Option: leicht Rüstung, schwere Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-
-* Hochelfen|Trooper|11906|Bogenschützen|46816|Bogenschütze
-  * Option: None, leichte Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12472|Bogenschützen Standartenträger|47443|Bogenschütze Standartenträger
-  * Add equipment
-  * Option: None, leichte Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12591|Bogenschützen Musiker|47562|Bogenschütze Musiker
-  * Add equipment
-  * Option: None, leichte Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-
-* Hochelfen|Trooper|11907|Schattenkrieger|46817|Schattenkrieger
-  * Option: None, leichte Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12473|Schattenkrieger Standartenträger|47444|Schattenkrieger Standartenträger
-  * Add equipment
-  * Option: None, leichte Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12592|Schattenkrieger Musiker|47563|Schattenkrieger Musiker
-  * Add equipment
-  * Option: None, leichte Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-
 * Hochelfen|Trooper|12518|Jungferngarde der Immerkönigin Standartenträger|47489|Jungferngarde Standartenträger
-  * Add equipment
   * Add Banner von Avelorn, magical, not editable
 * Hochelfen|Trooper|12637|Jungferngarde der Immerkönigin Musiker|47375|Jungferngarde Musiker
-  * Add equipment
   * Add Horn von Isha, magical, not editable
+
+
 
 * Hochelfen|Trooper|11997|Zwillingskämpfer|46963|Zwillingskämpfer
   * Add Zweite Handwaffe
@@ -164,6 +108,50 @@
   * Option: leichte Rüstung, schwere Rüstung
 * Hochelfen|Trooper|12587|Phönixgarde Musiker|47558|Phönixgarde Musiker
   * Option: leichte Rüstung, schwere Rüstung
+* Hochelfen|Trooper|11903|Weiße Löwen von Chrace|46813|Weißer Löwe
+  * Option: None, Schild (Shield)
+* Hochelfen|Trooper|12469|Weiße Löwen von Chrace Standartenträger|47440|Weißer Löwe Standartenträger
+  * Option: None, Schild (Shield)
+* Hochelfen|Trooper|12588|Weiße Löwen von Chrace Musiker|47559|Weißer Löwe Musiker
+  * Option: None, Schild (Shield)
+
+* Hochelfen|Trooper|11904|Speerträger|46814|Speerträger
+  * Option: leichte Rüstung, schwere Rüstung
+* Hochelfen|Trooper|12470|Speerträger Standartenträger|47441|Speerträger Standartenträger
+  * Option: leichte Rüstung, schwere Rüstung
+* Hochelfen|Trooper|12589|Speerträger Musiker|47560|Speerträger Musiker
+  * Option: leichte Rüstung, schwere Rüstung
+
+* Hochelfen|Trooper|11905|Seegarde von Lothern|46815|Seegardist
+  * Option: leicht Rüstung, schwere Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+* Hochelfen|Trooper|12471|Seegarde von Lothern Standartenträger|47442|Seegardist Standartenträger
+  * Option: leicht Rüstung, schwere Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+* Hochelfen|Trooper|12590|Seegarde von Lothern Musiker|47561|Seegardist Musiker
+  * Option: leicht Rüstung, schwere Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+
+* Hochelfen|Trooper|11906|Bogenschützen|46816|Bogenschütze
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+* Hochelfen|Trooper|12472|Bogenschützen Standartenträger|47443|Bogenschütze Standartenträger
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+* Hochelfen|Trooper|12591|Bogenschützen Musiker|47562|Bogenschütze Musiker
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+
+* Hochelfen|Trooper|11907|Schattenkrieger|46817|Schattenkrieger
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+* Hochelfen|Trooper|12473|Schattenkrieger Standartenträger|47444|Schattenkrieger Standartenträger
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+* Hochelfen|Trooper|12592|Schattenkrieger Musiker|47563|Schattenkrieger Musiker
+  * Option: None, leichte Rüstung (Armor)
+  * Option: Bogen, Langbogen (RangedWeapon)
+
 * Two profiles for Elfenroß exist 12024 and 12036. The profile with id 12036 has only movement 8
 
 
