@@ -107,4 +107,7 @@ SELECT sm.id, sm.name FROM single_model sm LEFT JOIN main_model mm ON mm.id = sm
 -- Display ids of slots with none item of special characters of high elf amry
 SELECT s.id FROM slot s LEFT JOIN item i ON s.item_id = i.id WHERE i.id IN (1, 10, 30, 40, 60, 90, 100) AND s.single_model_id IN (46367, 46368, 46369, 46370, 46371, 46491, 46499, 46500, 46501, 46502, 46838, 46839);
 
+-- Display main models and single models orderd by army category of high elf army
+SELECT al.name, ac.category, mm.id, mm.name, sm.id, sm.name FROM main_model mm LEFT JOIN army_list al ON mm.army_list_id = al.id LEFT JOIN army_category ac ON mm.army_category_id = ac.id LEFT JOIN single_model sm ON mm.id = sm.main_model_id WHERE mm.army_list_id = 7 ORDER BY ac.id, sm.name;
+
 ```
