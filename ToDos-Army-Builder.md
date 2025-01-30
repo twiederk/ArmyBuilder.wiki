@@ -17,6 +17,8 @@
     * Add number of magic items to single model
   * Import data (number of magic items) from client.accdb
   * Standard bearer and musician are missing equipment and mount
+* Armor Slot of spearmen should not be editable
+
 
 ## army list
 ### Trooper
