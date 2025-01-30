@@ -22,23 +22,6 @@
 ### Trooper
 
 
-* Hochelfen|Trooper|Schwertmeister von Hoeth|46811|Schwertmeister
-  * Option: None, Schild (Shield)
-* Hochelfen|Trooper|12467|Schwertmeister von Hoeth Standartenträger|47438|Schwertmeister Standartenträger
-  * Add equipment
-  * Option: None, Schild (Shield)
-* Hochelfen|Trooper|12586|Schwertmeister von Hoeth Musiker|47557|Schwertmeister Musiker
-  * Add equipment
-  * Option: None, Schild (Shield)
-
-* Hochelfen|Trooper|11902|Phönixgarde|46812|Phönixgarde
-  * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|12468|Phönixgarde Standartenträger|47439|Phönixgarde Standartenträger
-  * Add equipment
-  * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|12587|Phönixgarde Musiker|47558|Phönixgarde Musiker
-  * Add equipment
-  * Option: leichte Rüstung, schwere Rüstung
 
 * Hochelfen|Trooper|11903|Weiße Löwen von Chrace|46813|Weißer Löwe
   * Option: None, Schild (Shield)
@@ -168,6 +151,19 @@
 * Hochelfen|Trooper|12465|Silberhelme Standartenträger|47436|Silberhelme Standartenträger
   * Option: None, Schild (Shield)
   * Option: leichte Rüstung, schwere Rüstung (Armor)
+* Hochelfen|Trooper|Schwertmeister von Hoeth|46811|Schwertmeister
+  * Option: None, Schild (Shield)
+* Hochelfen|Trooper|12467|Schwertmeister von Hoeth Standartenträger|47438|Schwertmeister Standartenträger
+  * Option: None, Schild (Shield)
+* Hochelfen|Trooper|12586|Schwertmeister von Hoeth Musiker|47557|Schwertmeister Musiker
+  * Option: None, Schild (Shield)
+
+* Hochelfen|Trooper|11902|Phönixgarde|46812|Phönixgarde
+  * Option: leichte Rüstung, schwere Rüstung
+* Hochelfen|Trooper|12468|Phönixgarde Standartenträger|47439|Phönixgarde Standartenträger
+  * Option: leichte Rüstung, schwere Rüstung
+* Hochelfen|Trooper|12587|Phönixgarde Musiker|47558|Phönixgarde Musiker
+  * Option: leichte Rüstung, schwere Rüstung
 * Two profiles for Elfenroß exist 12024 and 12036. The profile with id 12036 has only movement 8
 
 
