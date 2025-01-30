@@ -27,7 +27,7 @@
   * Add Horn von Isha, magical, not editable
 
 
-
+* leichte Rüstung id: 41
 * Hochelfen|Trooper|11997|Zwillingskämpfer|46963|Zwillingskämpfer
   * Add Zweite Handwaffe
   * Add leichte Rüstung
