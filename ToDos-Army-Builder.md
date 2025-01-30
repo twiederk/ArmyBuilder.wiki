@@ -25,13 +25,12 @@
   * Option: None, Bogen (RangedWeapon)
   * Option: Handwaffe, Speer (MeleeWeapon)
 * Hochelfen|Trooper|12464|Ellyrianische Grenzreiter Standartenträger|47435|Grenzreiter Standartenträger
-  * Add horse
   * Add equipment
   * Option: None, Shield (Shield)
   * Option: None, Bogen (RangedWeapon)
   * Option: Handwaffe, Speer (MeleeWeapon)
 * Hochelfen|Trooper|12583|Ellyrianische Grenzreiter Musiker|47554|Grenzreiter Musiker
-  * Missing horse and leicht Rüstung
+  * Add equipment
   * Option: None, Shield (Shield)
   * Option: None, Bogen (RangedWeapon)
   * Option: Handwaffe, Speer (MeleeWeapon)
@@ -42,12 +41,10 @@
 * Hochelfen|Trooper|Silberhelme|46709|Elfenroß
   * Option: None, Roßharnisch
 * Hochelfen|Trooper|12584|Silberhelme Musiker|47555|Silberhelme Musiker
-  * Add horse
   * Add equipment Lanze and leichte Rüstung 
   * Option: None, Schild (Shield)
   * Option: leichte Rüstung, schwere Rüstung (Armor)
 * Hochelfen|Trooper|12465|Silberhelme Standartenträger|47436|Silberhelme Standartenträger
-  * Add horse
   * Add equipment Lanze and leichte Rüstung 
   * Option: None, Schild (Shield)
   * Option: leichte Rüstung, schwere Rüstung (Armor)
@@ -56,10 +53,8 @@
   * Add schwere Rüstung
 * Hochelfen|Trooper|12585|Drachenprinzen von Caledor Musiker|47556|Drachenprinz Musiker
   * Add equipment
-  * Add horse
 * Hochelfen|Trooper|12466|Drachenprinzen von Caledor Standartenträger|47437|Drachenprinz Standartenträger
   * Add equipment
-  * Add horse
 
 * Hochelfen|Trooper|Schwertmeister von Hoeth|46811|Schwertmeister
   * Option: None, Schild (Shield)
