@@ -12,9 +12,9 @@
 * Create empty database: `sqlite3 armybuilder.db`
 * Create schema and import data
 ```
-.read create_database_sqlite.sql
+.read create.sql
 .read data.sql
-.read data_army.sql 
+.read army.sql 
 ```
 
 ### Verification
