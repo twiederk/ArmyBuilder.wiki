@@ -5,11 +5,15 @@
 
 
 ## Technical
-* Check slots of single models in high elf army list
+* ✅ Add equipment to high elf army
 
 
 
 # To-Dos
+* DoD
+
+
+# Ideas
 * Rules of cleaning up slots
   * Slots of special characters containing items should have editable = false
   * Slots of special characters containing None item should be deleted
@@ -17,11 +21,6 @@
     * Add number of magic items to single model
     * Import data (number of magic items) from client.accdb
   * Standard bearer and musician are missing equipment and mount
-* Armor Slot of spearmen should not be editable
-
-
-
-# Ideas
 * Mounted models
   * Save is improved by 1
   * Mount can equip harnish, which improves save again by 1
