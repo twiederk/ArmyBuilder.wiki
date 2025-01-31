@@ -23,12 +23,6 @@
 ## army list
 ### Trooper
 
-* Hochelfen|Trooper|12518|Jungferngarde der Immerkönigin Standartenträger|47489|Jungferngarde Standartenträger
-  * Add Banner von Avelorn, magical, not editable
-* Hochelfen|Trooper|12637|Jungferngarde der Immerkönigin Musiker|47375|Jungferngarde Musiker
-  * Add Horn von Isha, magical, not editable
-
-
 * leichte Rüstung id: 41
 * Hochelfen|Trooper|11997|Zwillingskämpfer|46963|Zwillingskämpfer
   * Add Zweite Handwaffe
