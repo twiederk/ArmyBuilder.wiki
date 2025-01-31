@@ -20,21 +20,6 @@
 * Armor Slot of spearmen should not be editable
 
 
-## army list
-### Trooper
-
-* leichte Rüstung id: 41
-* Hochelfen|Trooper|11997|Zwillingskämpfer|46963|Zwillingskämpfer
-  * Add Zweite Handwaffe
-  * Add leichte Rüstung
-* Hochelfen|Trooper|12533|Zwillingskämpfer Standartenträger|47504|Zwillingskämpfer Standartenträger
-  * Add Zweite Handwaffe
-  * Add leichte Rüstung
-* Hochelfen|Trooper|12652|Zwillingskämpfer Musiker|47390|Zwillingskämpfer Musiker
-  * Add Zweite Handwaffe
-  * Add leichte Rüstung
-
-
 
 # Ideas
 * Mounted models
