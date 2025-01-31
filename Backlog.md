@@ -4,15 +4,18 @@
   * ✅ Print army on PDF
   * Support equipment
 
-
-
-# Domain
+* Calculate and display save of single model
+* Remove unique items from selectable items
 * Mounted models
   * Save is improved by 1
   * Mount can equip harnish, which improves save again by 1
   * Points of equipment is doubled
   * Movement of mount/horse is decreased by carried armor
 * How to handle the save of a monster? Should save be part of the profile or should it be an armor?
+* Translate None items to German
+
+
+# Domain
 * Add army validation rules
   * Check army points
   * Check number of magic items per single model
@@ -24,13 +27,11 @@
 * Add Armor Roßharnisch to selectable items only when allowed
 * None item should be displayed on top of selectabel items list
 * In selectable items display non-magical items before magical items
-* Remove unique items from selectable items
 * Cache SelectableItems
 * How are charaters on mounts/monsters handled?
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * Rename Standard to Banner!?
 * Bug: Handle exception when temp_army.pdf is already in use
-* Calculate and display save of single model
 * Add 2nd example army based on `Hochelfen_Armee.pdf`
 * Fix names: armybuilder.db and ArmyBuilderTest.db
 * Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
