@@ -29,7 +29,7 @@ SELECT count(*) FROM profile;
 SELECT count(*) FROM main_model;
 -- => 1093
 SELECT count(*) FROM single_model;
--- => 1242
+-- => 1248
 SELECT count(*) FROM melee_weapon;
 -- => 200
 SELECT count(*) FROM ranged_weapon;
