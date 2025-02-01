@@ -14,11 +14,21 @@
 
 
 # To-Dos
-
-
+* Add column save to profile. Default value is 7.
+* Add method save() => int to single model.
+  * Read save form profile
+  * Get all armor forum equipment
+  * Sum up saves of armor
+  * Subtract sum from profile save value
+* Add save property to SingleModelNode
+  * The save property calls method which converts SingleModel.save() to string
+    * >7: "-"
+    * 6: "6"
+    * <6: $"{value}+"
+* Does the column mount exist? Can it be used to calculate save of rider?
+* How to handle character models with mount?
 
 # Ideas
-* How to handle the save of a monster? Should save be part of the profile or should it be an armor?
 
 
 
