@@ -4,16 +4,6 @@
   * ✅ Print army on PDF
   * Support equipment
 
-* Calculate and display save of single model
-* Remove unique items from selectable items
-* Mounted models
-  * Save is improved by 1
-  * Mount can equip harnish, which improves save again by 1
-  * Points of equipment is doubled
-  * Movement of mount/horse is decreased by carried armor
-* How to handle the save of a monster? Should save be part of the profile or should it be an armor?
-* Translate None items to German
-
 
 # Domain
 * Add army validation rules
