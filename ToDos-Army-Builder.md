@@ -15,12 +15,11 @@
 
 # To-Dos
 * Check why save is displayed with a gap in ArmyTree
-* Add method save() => int to single model.
-  * Sum up saves of armor
-  * Subtract sum from profile save value
+* When item is changed save needs to be updated
 * Does the column mount exist? Can it be used to calculate save of rider?
 * How to handle character models with mount?
 * Check save of monsters and set profile.save accordingly
+
 
 # Ideas
 
