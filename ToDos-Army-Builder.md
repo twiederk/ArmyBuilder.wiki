@@ -15,8 +15,6 @@
 
 # To-Dos
 * Add method save() => int to single model.
-  * Read save form profile
-  * Get all armor forum equipment
   * Sum up saves of armor
   * Subtract sum from profile save value
 * Add save property to SingleModelNode
