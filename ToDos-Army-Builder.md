@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Display save in army list, army tree and print
 * Add method save() => int to single model.
   * Read save form profile
   * Get all armor forum equipment
