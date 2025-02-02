@@ -15,6 +15,10 @@
 
 # To-Dos
 * When item is changed save needs to be updated
+  * The SlotViewModels knows his EquipmentTreeNode as parent
+    * The EquipmentTreeNode knows his SingleModel as parent
+      * The SingleModel updates its save
+* In ArmyTreeControl the ArmyViewModel is called to update the item of the slot using the _repository
 * Does the column mount exist? Can it be used to calculate save of rider?
 * How to handle character models with mount?
 * Check save of monsters and set profile.save accordingly
