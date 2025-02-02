@@ -14,6 +14,7 @@
 
 
 # To-Dos
+* "Rollback" the last commit
 * When item is changed save needs to be updated
   * The SlotViewModels knows his EquipmentTreeNode as parent
     * The EquipmentTreeNode knows his SingleModel as parent
