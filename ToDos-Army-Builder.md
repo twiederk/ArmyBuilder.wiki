@@ -17,11 +17,6 @@
 * Add method save() => int to single model.
   * Sum up saves of armor
   * Subtract sum from profile save value
-* Add save property to SingleModelNode
-  * The save property calls method which converts SingleModel.save() to string
-    * 7 or more: "-"
-    * 6: "6"
-    * <6: $"{value}+"
 * Does the column mount exist? Can it be used to calculate save of rider?
 * How to handle character models with mount?
 * Check save of monsters and set profile.save accordingly
