@@ -14,6 +14,7 @@
 
 
 # To-Dos
+* Check why save is displayed with a gap in ArmyTree
 * Add method save() => int to single model.
   * Sum up saves of armor
   * Subtract sum from profile save value
