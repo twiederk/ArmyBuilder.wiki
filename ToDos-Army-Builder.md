@@ -14,7 +14,7 @@
 
 
 # To-Dos
-* Add column save to profile. Default value is 7.
+* Display save in army list, army tree and print
 * Add method save() => int to single model.
   * Read save form profile
   * Get all armor forum equipment
