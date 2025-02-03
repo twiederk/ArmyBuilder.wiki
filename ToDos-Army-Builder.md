@@ -1,13 +1,14 @@
 # Requirements
 ## Business
 * ✅ Calculate and display save of single model
-* Check save of monsters and set profile.save accordingly
+* ✅ Check save of monsters and set profile.save accordingly
 * Calculate save of mounted models
   * Save is improved by 1
   * Mount can equip harnish, which improves save again by 1
   * Points of equipment is doubled
   * Movement of mount/horse is decreased by carried armor
-* Translate None items to German
+* Translate None items into German
+
 
 ## Technical
 
