@@ -16,7 +16,7 @@
 
 
 # To-Dos
-* Does the column mount exist? Can it be used to calculate save of rider?
+* Fill property SingleModel.MountStatus from database
 * How to handle character models with mount?
 
 
