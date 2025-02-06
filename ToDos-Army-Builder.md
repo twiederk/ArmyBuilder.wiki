@@ -16,7 +16,10 @@
 
 
 # To-Dos
-* Fill property SingleModel.MountStatus from database
+* Remove armor slot from mount of Drachenprinz, Standard and Musiker
+* Set armor to sch.Rüstung and Harnish => 2+ for Drachenprinz, Standard and Musiker
+* Silberhelm: leichte Rüstung + beritten: Save => 5+
+* Grenzreiter: leichte Rüstung + beritten: Save => 5+
 * How to handle character models with mount?
 
 
