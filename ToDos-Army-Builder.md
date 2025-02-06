@@ -16,7 +16,6 @@
 
 
 # To-Dos
-* Remove armor slot from mount of Drachenprinz, Standard and Musiker
 * Set armor to sch.Rüstung and Harnish => 2+ for Drachenprinz, Standard and Musiker
 * How to handle character models with mount?
 
