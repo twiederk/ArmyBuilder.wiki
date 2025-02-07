@@ -24,6 +24,10 @@ SELECT count(*) FROM army_list;
 -- => 15
 SELECT count(*) FROM army_category;
 -- => 4
+SELECT COUNT(*) FROM item_class;
+-- => 7
+SELECT COUNT(*) FROM mount_status;
+-- => 3
 SELECT count(*) FROM profile;
 -- => 867
 SELECT count(*) FROM main_model;
