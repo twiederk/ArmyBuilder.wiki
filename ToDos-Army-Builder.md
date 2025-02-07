@@ -24,6 +24,7 @@
 
 
 # To-Dos
+* Tables containing data of armies must start with army_ in name. 
 
 
 
