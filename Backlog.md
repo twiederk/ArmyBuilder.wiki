@@ -5,7 +5,14 @@
   * Support equipment
 
 
+
 # Domain
+* Special rules for mounted models
+  * Points of equipment is doubled
+  * Movement of mount/horse is decreased by carried armor
+* Remove unique items from selectable items
+* Filter armor by MountStatus
+* How are charaters on mounts/monsters handled?
 * Add army validation rules
   * Check army points
   * Check number of magic items per single model
@@ -18,22 +25,9 @@
 * None item should be displayed on top of selectabel items list
 * In selectable items display non-magical items before magical items
 * Cache SelectableItems
-* How are charaters on mounts/monsters handled?
-* Add ArmyList enum to simplify SQL statements and ORM mapping
-* Rename Standard to Banner!?
 * Bug: Handle exception when temp_army.pdf is already in use
-* Add 2nd example army based on `Hochelfen_Armee.pdf`
-* Fix names: armybuilder.db and ArmyBuilderTest.db
 * Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
 * Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
-* Add to ArmyExample1
-  * Monster with Save
-  * ArmyStandardBearer
-  * StandardBearer
-  * Musician
-  * Wizard
-  * Unit with horses including character on horse
-  * Special character
 * Army should contain `date of creation`, `date of last update` and `number of battles won and lost`
 * MainModel should calculate points based on SingleModels
 * SingleModel should calculate points based on Profile, Equipment and abilities
@@ -51,7 +45,6 @@
 
 ## ArmyView
 * Add filter to only display main models of army list where real tin models are owned
-* Translate 'None' to German for RangedWeapon, Shield, Armor, Standard, Instrument and Misc items
 * Support mouse wheel to scroll in ArmyTreeView
 * Display total points of equipment
 * Display items in different foreground color
@@ -81,11 +74,8 @@
 # Database
 * Two profiles for Elfenroß exist 12024 and 12036. The profile with id 12036 has only movement 8
 * Remove duplicates main models from table, espacially monsters
-* Save and load equipment or army in database
 * Load all selectable items from database
 * Display info while cloud database is sleeping and needs time to wake up
-* remove `base_width` and `base_height` from table `main_model`
-* remove `base_width` and `base_height` from table `profile`
 * Create 2nd database user with ready only access
 * Create separate schema for Zoo Manager (zoo) and Army Builder (army)
 
