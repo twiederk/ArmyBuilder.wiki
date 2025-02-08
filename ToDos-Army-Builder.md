@@ -15,19 +15,20 @@
 
 
 # To-Dos
-* Rename table: unit => army_unit
+* Rename table: `unit` => `army_unit`
 * Craete table:
-  * main_model => army_main_model
-  * single_model => army_single_model
+  * `main_model` => `army_main_model`
+    * replace `army_list_id` with `unit_id`
+    * remove `base_width` and `base_height`
+  * `single_model` => `army_single_model`
+    * replace `main_model_id` with `army_main_model_id`
   * slot => army_slot
 * Delete table: unit_main_model
 
-* Reorganize tables of army
-  * all tables start with army_ prefix
-    * army_unit
-    * army_main_model
-    * army_single_model
-    * army_slot
+* Rename states of MountStatus
+  * Infantry
+  * Cavalry
+  * Mount
 * Separate Repositories for ArmyList and Army
 
 
