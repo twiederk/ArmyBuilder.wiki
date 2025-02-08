@@ -24,7 +24,13 @@
 
 
 # To-Dos
-* Tables containing data of armies must start with army_ in name. 
+* Reorganize tables of army
+  * all tables start with army_ prefix
+    * army_unit
+    * army_main_model
+    * army_single_model
+    * army_slot
+* Separate Repositories for ArmyList and Army
 
 
 
