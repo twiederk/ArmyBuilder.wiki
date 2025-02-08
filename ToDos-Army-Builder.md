@@ -24,6 +24,13 @@
 
 
 # To-Dos
+* Rename table: unit => army_unit
+* Craete table:
+  * main_model => army_main_model
+  * slot => army_slot
+  * single_model => army_single_model
+* Delete table: unit_main_model
+
 * Reorganize tables of army
   * all tables start with army_ prefix
     * army_unit
