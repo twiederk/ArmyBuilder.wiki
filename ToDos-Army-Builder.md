@@ -1,15 +1,6 @@
 # Requirements
 ## Business
 * Save and load equipment of army
-* Add to ArmyExample1
-  * Monster with Save
-  * ArmyStandardBearer
-  * StandardBearer
-  * Musician
-  * Wizard
-  * Unit with horses including character on horse
-  * Special character
-* Add 2nd example army based on `Hochelfen_Armee.pdf`
 
 
 
@@ -42,6 +33,15 @@
 
 
 # Ideas
+* Add to ArmyExample1
+  * Monster with Save
+  * ArmyStandardBearer
+  * StandardBearer
+  * Musician
+  * Wizard
+  * Unit with horses including character on horse
+  * Special character
+* Add 2nd example army based on `Hochelfen_Armee.pdf`
 
 
 
