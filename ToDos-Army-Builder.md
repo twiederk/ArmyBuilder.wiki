@@ -16,13 +16,14 @@
 
 # To-Dos
 * Rename table: `unit` => `army_unit`
-* Craete table:
+* Create table:
   * `main_model` => `army_main_model`
     * replace `army_list_id` with `unit_id`
     * remove `base_width` and `base_height`
   * `single_model` => `army_single_model`
     * replace `main_model_id` with `army_main_model_id`
-  * slot => army_slot
+  * `slot` => `army_slot`
+    * replace `single_model_id` with `army_single_model_id`
 * Delete table: unit_main_model
 
 * Rename states of MountStatus
