@@ -15,7 +15,6 @@
 
 
 # To-Dos
-* Rename table: `unit` => `army_unit`
 * Create table:
   * `main_model` => `army_main_model`
     * replace `army_list_id` with `unit_id`
