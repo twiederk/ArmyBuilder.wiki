@@ -15,7 +15,11 @@
 
 
 # To-Dos
+
 * Use tables `army_main_model`, `army_single_model` and `army_slot` in ArmyBuilderRepositorySqlite:
+  * Fix failing tests
+  * AddMainModel must insert data in `army_single_model` and `army_slot`
+  * Delete methods must delete `army_single_model` and `army_slot`
   * CreateArmy(Army army)
   * CreateUnit(int armyId, Unit unit)
     * uses table `army_unit`
@@ -28,8 +32,7 @@
   * DeleteUnit(int unitId)
   * DeleteMainModelFromUnit(int unitId, int mainModelId)
   * DeleteArmy(int id)
-    * uses table `army_unit` TWICE
-* Delete table: unit_main_model
+
 
 * Reloace MountStatus by
   * Movement type: ON_FOOT, ON_MOUNT
