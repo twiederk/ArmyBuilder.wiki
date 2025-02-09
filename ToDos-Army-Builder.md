@@ -16,14 +16,19 @@
 
 # To-Dos
 * Use tables `army_main_model`, `army_single_model` and `army_slot` in ArmyBuilderRepositorySqlite:
-  * public Army Army(int id)
-  * ✅ public Army CreateArmy(Army army)
-  * ✅ public Unit CreateUnit(int armyId, Unit unit)
-  * public void AddMainModel(int unitId, MainModel mainModel)
-  * public void UpdateMainModelCount(int unitId, int mainModelId, int count)
-  * public Army UpdateArmy(Army army)
-  * public void DeleteUnit(int unitId)
-  * public void DeleteMainModelFromUnit(int unitId, int mainModelId)
+  * CreateArmy(Army army)
+  * CreateUnit(int armyId, Unit unit)
+    * uses table `army_unit`
+  * Army(int id)
+    * uses table `army_unit`
+  * AddMainModel(int unitId, MainModel mainModel)
+    * uses table `army_unit`
+  * UpdateMainModelCount(int unitId, int mainModelId, int count)
+  * UpdateArmy(Army army)
+  * DeleteUnit(int unitId)
+  * DeleteMainModelFromUnit(int unitId, int mainModelId)
+  * DeleteArmy(int id)
+    * uses table `army_unit` TWICE
 * Delete table: unit_main_model
 
 * Reloace MountStatus by
