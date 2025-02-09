@@ -26,11 +26,11 @@
     * replace `single_model_id` with `army_single_model_id`
 * Delete table: unit_main_model
 
-* Rename states of MountStatus
-  * Infantry
-  * Cavalry
-  * Mount
+* Reloace MountStatus by
+  * Movement type: ON_FOOT, ON_MOUNT
+  * Mount: true, false
 * Separate Repositories for ArmyList and Army
+
 
 
 
