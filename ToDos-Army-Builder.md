@@ -15,16 +15,20 @@
 
 
 # To-Dos
-* Create table:
-  * `main_model` => `army_main_model`
-  * `single_model` => `army_single_model`
-  * `slot` => `army_slot`
+* Use tables `army_main_model`, `army_single_model` and `army_slot` in ArmyBuilderRepositorySqlite:
+  * public Army Army(int id)
+  * public Army CreateArmy(Army army)
+  * public Unit CreateUnit(int armyId, Unit unit)
+  * public void UpdateMainModelCount(int unitId, int mainModelId, int count)
+  * public Army UpdateArmy(Army army)
+  * public void DeleteUnit(int unitId)
+  * public void DeleteMainModelFromUnit(int unitId, int mainModelId)
 * Delete table: unit_main_model
 
 * Reloace MountStatus by
   * Movement type: ON_FOOT, ON_MOUNT
   * Mount: true, false
-* Separate Repositories for ArmyList and Army
+* Separate Repositories for ArmyList, Army and Equipment
 
 
 
