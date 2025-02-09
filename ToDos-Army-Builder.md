@@ -19,6 +19,7 @@
   * public Army Army(int id)
   * ✅ public Army CreateArmy(Army army)
   * ✅ public Unit CreateUnit(int armyId, Unit unit)
+  * public void AddMainModel(int unitId, MainModel mainModel)
   * public void UpdateMainModelCount(int unitId, int mainModelId, int count)
   * public Army UpdateArmy(Army army)
   * public void DeleteUnit(int unitId)
