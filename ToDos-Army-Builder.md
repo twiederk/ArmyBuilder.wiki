@@ -18,7 +18,7 @@
 * Use tables `army_main_model`, `army_single_model` and `army_slot` in ArmyBuilderRepositorySqlite:
   * public Army Army(int id)
   * ✅ public Army CreateArmy(Army army)
-  * public Unit CreateUnit(int armyId, Unit unit)
+  * ✅ public Unit CreateUnit(int armyId, Unit unit)
   * public void UpdateMainModelCount(int unitId, int mainModelId, int count)
   * public Army UpdateArmy(Army army)
   * public void DeleteUnit(int unitId)
