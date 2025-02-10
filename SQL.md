@@ -74,6 +74,9 @@ SELECT al.name, ac.category, mm.name, sm.name FROM army_list al LEFT JOIN main_m
 SELECT al.name, ac.category, mm.name, mm.points, sm.name, p.movement, p.weapon_skill, p.ballistic_skill, p.strength, p.toughness, p.wounds, p.initiative, p.attacks, p.moral, p.points FROM army_list al, army_category ac, main_model mm, single_model sm, profile p WHERE mm.army_category_id = ac.id AND al.id = mm.army_list_id AND mm.id = sm.main_model_id AND sm.profile_id = p.id AND al.id = 7 ORDER BY ac.category, mm.name;
 
 
+-- display all army_* tables
+SELECT * FROM army; SELECT * FROM army_unit; SELECT * FROM army_main_model; SELECT * FROM army_single_model; SELECT * FROM army_slot;
+
 -- display all armies
 SELECT * FROM army;
 
