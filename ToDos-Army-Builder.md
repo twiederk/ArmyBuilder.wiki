@@ -21,11 +21,13 @@
   * Delete methods must delete `army_single_model` and `army_slot`
     * DeleteArmy, DeleteUnit, DeleteMainModelFromUnit
     * Remove duplicate code (sql statements)
+* Implement ArmyListEquipment
 
 * Replace MountStatus by
   * Movement type: ON_FOOT, ON_MOUNT
   * Mount: true, false
 * Separate Repositories for ArmyList, Army and Equipment
+
 
 
 
