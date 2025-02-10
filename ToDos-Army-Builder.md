@@ -19,9 +19,10 @@
 * Use tables `army_main_model`, `army_single_model` and `army_slot` in ArmyBuilderRepositorySqlite:
   * AddMainModel must insert data in `army_single_model` and `army_slot`
   * Delete methods must delete `army_single_model` and `army_slot`
+    * DeleteArmy, DeleteUnit, DeleteMainModelFromUnit
+    * Remove duplicate code (sql statements)
 
-
-* Reloace MountStatus by
+* Replace MountStatus by
   * Movement type: ON_FOOT, ON_MOUNT
   * Mount: true, false
 * Separate Repositories for ArmyList, Army and Equipment
