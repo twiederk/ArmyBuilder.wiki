@@ -44,8 +44,6 @@
 * Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
 * Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 * Army should contain `date of creation`, `date of last update` and `number of battles won and lost`
-* MainModel should calculate points based on SingleModels
-* SingleModel should calculate points based on Profile, Equipment and abilities
 
 
 # GUI
@@ -87,6 +85,8 @@
 
 
 # Database
+* Check and fix equipment of all armies
+* Check and fix options of all armies
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * remove `base_width` and `base_height` from table `main_model`
 * remove `base_width` and `base_height` from table `profile`
