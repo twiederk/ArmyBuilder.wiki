@@ -1,22 +1,21 @@
 # Requirements
 ## Business
-* Save and load equipment of army
+* ✅ Save and load equipment of army
 
 
 
 ## Technical
-* Add ArmyList enum to simplify SQL statements and ORM mapping
-* remove `base_width` and `base_height` from table `main_model`
-* remove `base_width` and `base_height` from table `profile`
 
 
 
 # To-Dos
-* Rename ArmyListLoader.LoadMainModels to LoadArmyList
 * Add proper equipment to general
 
 
 # Ideas
+* Add ArmyList enum to simplify SQL statements and ORM mapping
+* remove `base_width` and `base_height` from table `main_model`
+* remove `base_width` and `base_height` from table `profile`
 * Create class ArmyList to wrap List<MainModel>
 * Separate ArmyLoader from ArmyListLoader. Use inheritance to reuse shared code.
 * Replace MountStatus by
