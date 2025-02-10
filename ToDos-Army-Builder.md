@@ -15,8 +15,6 @@
 
 
 # To-Dos
-* Implement ArmyListEquipment to load existing army
-  * Fix slot ids in assert block
 * Implement loading of army and equipment
 * Store items of single models in database
   * In `ArmyTreeControl.xaml.cs ComboBox_SelectionChanged` use the ArmyViewModel to store the item of the slot using the _repository
