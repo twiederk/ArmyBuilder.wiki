@@ -16,11 +16,7 @@
 
 # To-Dos
 
-* Use tables `army_main_model`, `army_single_model` and `army_slot` in ArmyBuilderRepositorySqlite:
-  * Delete methods must delete `army_single_model` and `army_slot`
-    * DeleteArmy, DeleteUnit, DeleteMainModelFromUnit
-    * Remove duplicate code (sql statements)
-* Implement ArmyListEquipment
+* Implement ArmyListEquipment to load existing army
 * Add assert to `should_add_main_model_to_unit` test
 ```
 _repository.ArmyListEquipment(army.Id);
