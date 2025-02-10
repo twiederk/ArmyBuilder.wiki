@@ -15,7 +15,7 @@
 
 
 # To-Dos
-* Implement loading of army and equipment
+* Rename ArmyListLoader.LoadMainModels to LoadArmyList
 * Store items of single models in database
   * In `ArmyTreeControl.xaml.cs ComboBox_SelectionChanged` use the ArmyViewModel to store the item of the slot using the _repository
   * `var armyViewModel = DataContext as ArmyViewModel;`
@@ -23,6 +23,8 @@
 
 
 # Ideas
+* Create class ArmyList to wrap List<MainModel>
+* Separate ArmyLoader from ArmyListLoader. Use inheritance to reuse shared code.
 * Replace MountStatus by
   * Movement type: ON_FOOT, ON_MOUNT
   * Mount: true, false
