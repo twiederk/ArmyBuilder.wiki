@@ -5,9 +5,6 @@
 
 
 ## Technical
-* Store items of single models in database
-  * In `ArmyTreeControl.xaml.cs ComboBox_SelectionChanged` use the ArmyViewModel to store the item of the slot using the _repository
-  * `var armyViewModel = DataContext as ArmyViewModel;`
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * remove `base_width` and `base_height` from table `main_model`
 * remove `base_width` and `base_height` from table `profile`
@@ -16,9 +13,6 @@
 
 # To-Dos
 * Rename ArmyListLoader.LoadMainModels to LoadArmyList
-* Store items of single models in database
-  * In `ArmyTreeControl.xaml.cs ComboBox_SelectionChanged` use the ArmyViewModel to store the item of the slot using the _repository
-  * `var armyViewModel = DataContext as ArmyViewModel;`
 * Add proper equipment to general
 
 
