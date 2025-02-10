@@ -17,11 +17,16 @@
 # To-Dos
 
 * Use tables `army_main_model`, `army_single_model` and `army_slot` in ArmyBuilderRepositorySqlite:
-  * AddMainModel must insert data in `army_single_model` and `army_slot`
   * Delete methods must delete `army_single_model` and `army_slot`
     * DeleteArmy, DeleteUnit, DeleteMainModelFromUnit
     * Remove duplicate code (sql statements)
 * Implement ArmyListEquipment
+* Add assert to `should_add_main_model_to_unit` test
+```
+_repository.ArmyListEquipment(army.Id);
+testEquipment.Slots.Should().HaveCount(2);
+```
+
 
 * Replace MountStatus by
   * Movement type: ON_FOOT, ON_MOUNT
