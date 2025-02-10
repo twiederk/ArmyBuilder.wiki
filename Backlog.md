@@ -27,7 +27,7 @@
   * Movement of mount/horse is decreased by carried armor
 * Remove unique items from selectable items
 * Filter armor by MountStatus
-* How are charaters on mounts/monsters handled?
+* Allow characters to select mount/monster to ride on
 * Add army validation rules
   * Check army points
   * Check number of magic items per single model
