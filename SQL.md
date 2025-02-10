@@ -117,4 +117,7 @@ SELECT s.id FROM slot s LEFT JOIN item i ON s.item_id = i.id WHERE i.id IN (1, 1
 -- Display main models and single models orderd by army category of high elf army
 SELECT al.name, ac.category, mm.id, mm.name, sm.id, sm.name FROM main_model mm LEFT JOIN army_list al ON mm.army_list_id = al.id LEFT JOIN army_category ac ON mm.army_category_id = ac.id LEFT JOIN single_model sm ON mm.id = sm.main_model_id WHERE mm.army_list_id = 7 ORDER BY ac.id, sm.name;
 
+-- Display complete army with units, main models, single models, slots and items
+SELECT a.id AS army_id, a.name AS army_name, au.id AS army_unit_id, au.name AS unit_name, amm.id AS army_main_model_id, amm.name AS main_model_name, asm.id AS army_single_model_id, asm.name AS single_model_name, army_slot.id AS army_slot_id, ic.id, ic.name, i.id, i.name FROM army a LEFT JOIN army_unit au ON au.army_id = a.id LEFT JOIN army_main_model amm ON amm.army_unit_id = au.id LEFT JOIN army_single_model asm ON asm.army_main_model_id = amm.id LEFT JOIN army_slot ON army_slot.army_single_model_id = asm.id LEFT JOIN item_class ic ON ic.id = army_slot.item_class_id LEFT JOIN item i ON i.id = army_slot.item_id WHERE army_id = 1;
+
 ```
