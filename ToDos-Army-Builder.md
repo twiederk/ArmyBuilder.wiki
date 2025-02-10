@@ -25,6 +25,12 @@ LEFT JOIN army_main_model amm ON amm.id = asm.army_main_model_id
 LEFT JOIN army_unit au ON au.id = amm.army_unit_id
 LEFT JOIN army a ON a.id = au. army_id
 WHERE army_id = 1;
+
+
+SELECT a.id AS army_id, au.id AS army_unit_id, au.name AS unit_name
+FROM army_unit au
+LEFT JOIN army a ON a.id = au. army_id
+WHERE army_id = 1;
 ```
 * Implement ArmyListEquipment to load existing army
 * Add assert to `should_add_main_model_to_unit` test
