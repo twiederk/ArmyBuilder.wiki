@@ -16,13 +16,16 @@
 
 # To-Dos
 * Implement ArmyListEquipment to load existing army
+  * Fix slot ids in assert block
 * Add assert to `should_add_main_model_to_unit` test
 ```
 _repository.ArmyListEquipment(army.Id);
 testEquipment.Slots.Should().HaveCount(2);
 ```
+* Store items of single models in database
+  * In `ArmyTreeControl.xaml.cs ComboBox_SelectionChanged` use the ArmyViewModel to store the item of the slot using the _repository
+  * `var armyViewModel = DataContext as ArmyViewModel;`
 * Add proper equipment to general
-
 * Replace MountStatus by
   * Movement type: ON_FOOT, ON_MOUNT
   * Mount: true, false
