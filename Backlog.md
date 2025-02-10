@@ -2,11 +2,26 @@
 * Build Windows desktop application using C# and TDD
   * ✅ Create, read, update and delete army
   * ✅ Print army on PDF
-  * Support equipment
-
+  * ✅ Support equipment
+  * Support equipment options
 
 
 # Domain
+* Create class ArmyList to wrap List<MainModel>
+* Separate ArmyLoader from ArmyListLoader. Use inheritance to reuse shared code.
+* Replace MountStatus by
+  * Movement type: ON_FOOT, ON_MOUNT
+  * Mount: true, false
+* Separate Repositories for ArmyList, Army and Equipment
+* Add to ArmyExample1
+  * Monster with Save
+  * ArmyStandardBearer
+  * StandardBearer
+  * Musician
+  * Wizard
+  * Unit with horses including character on horse
+  * Special character
+* Add 2nd example army based on `Hochelfen_Armee.pdf`
 * Special rules for mounted models
   * Points of equipment is doubled
   * Movement of mount/horse is decreased by carried armor
@@ -72,6 +87,9 @@
 
 
 # Database
+* Add ArmyList enum to simplify SQL statements and ORM mapping
+* remove `base_width` and `base_height` from table `main_model`
+* remove `base_width` and `base_height` from table `profile`
 * Two profiles for Elfenroß exist 12024 and 12036. The profile with id 12036 has only movement 8
 * Remove duplicates main models from table, espacially monsters
 * Load all selectable items from database
