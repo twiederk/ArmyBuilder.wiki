@@ -9,7 +9,7 @@
 
 
 # To-Dos
-* Add proper equipment to general
+
 
 
 # Ideas
