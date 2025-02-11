@@ -10,9 +10,6 @@
 
 
 # To-Dos
-* Add tests to SingleModel to test TotalPoints
-* Add Points to Profile
-* Add TotalPoints to SingleModel
 * Use SingleModel.TotalPoints in MainModel.TotalPoints
 * Column points to profile table
 * Update INSERT statements to fill column point in profile table
