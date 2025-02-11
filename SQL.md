@@ -123,4 +123,7 @@ SELECT a.id AS army_id, a.name AS army_name, au.id AS army_unit_id, au.name AS u
 -- Display profile id of single model with name Schwertmeister
 SELECT p.id AS profile_id FROM single_model sm LEFT JOIN profile p ON sm.profile_id = p.id WHERE sm.name = 'Schwertmeister';
 
+-- Display army list, main model, single model and profile of high elf army list
+SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id, mm.name as main_model_name, sm.id as single_model_id, sm.name as single_model_name, p.id as profile_id, p.points as profile_points FROM army_list al LEFT JOIN main_model mm ON mm.army_list_id = al.id LEFT JOIN single_model sm ON sm.main_model_id = mm.id LEFT JOIN profile p ON sm.profile_id = p.id WHERE al.id = 7;
+
 ```
