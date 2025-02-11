@@ -58,12 +58,11 @@
   * Lockere Formation, Zusätzlich Marschbewegung, Vorzügliche Reiter, Schießen und Fliehen
 * Silberhelme (31) ⛔
   * Elite profil (10) + Lanze (2) + leichte Rüstung (2) + Elfenroß (3) = 18
-* Drachenprinzen 43
-  * Elite profil (10) + Lanze (2) + schwere Rüstung (3), Schild (1), Roßharnisch (4) = 19
+* Drachenprinzen 43 ⛔
+  * Elite profil (10) + Lanze (2) + schwere Rüstung (3) + Schild (1) + Roßharnisch (4) + Elfenroß = 19
   * Banner von Caledor
-
-
-* Fix points of profile for high elf army
+* What about Standard Bearer and Musician?
+## Fix points of profile for high elf army
   * Eltharion: 467, 151
   * Tyrion: 425, 250
   * Drachenprinz: 43, 10
