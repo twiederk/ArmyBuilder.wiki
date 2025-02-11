@@ -19,7 +19,7 @@
 
 # Ideas
 * Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
-* After all profiles have correct points delete column main_model.points and property MainModel.Points
+* When all profiles have correct points delete column main_model.points and property MainModel.Points
 
 # Know-How
 
