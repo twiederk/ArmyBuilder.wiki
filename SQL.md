@@ -120,4 +120,7 @@ SELECT al.name, ac.category, mm.id, mm.name, sm.id, sm.name FROM main_model mm L
 -- Display complete army with units, main models, single models, slots and items
 SELECT a.id AS army_id, a.name AS army_name, au.id AS army_unit_id, au.name AS unit_name, amm.id AS army_main_model_id, amm.name AS main_model_name, asm.id AS army_single_model_id, asm.name AS single_model_name, army_slot.id AS army_slot_id, ic.id, ic.name, i.id, i.name FROM army a LEFT JOIN army_unit au ON au.army_id = a.id LEFT JOIN army_main_model amm ON amm.army_unit_id = au.id LEFT JOIN army_single_model asm ON asm.army_main_model_id = amm.id LEFT JOIN army_slot ON army_slot.army_single_model_id = asm.id LEFT JOIN item_class ic ON ic.id = army_slot.item_class_id LEFT JOIN item i ON i.id = army_slot.item_id WHERE army_id = 1;
 
+-- Display profile id of single model with name Schwertmeister
+SELECT p.id AS profile_id FROM single_model sm LEFT JOIN profile p ON sm.profile_id = p.id WHERE sm.name = 'Schwertmeister';
+
 ```
