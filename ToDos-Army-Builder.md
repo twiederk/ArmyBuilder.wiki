@@ -11,6 +11,7 @@
 
 # To-Dos
 * Update MainModel.TotalPoints() when equipment changes in ArmyTree
+* Display MainModel.TotalPoints() and MainModel.OldPoints() in detail view of army list
 * Check and fix points of profile for high elf army
 
 
