@@ -132,6 +132,6 @@ SELECT single_model_id, SUM(i.points) FROM slot s LEFT JOIN item i ON s.item_id 
 -- Display main_models with exactly one single model of high elf army
 SELECT mm.id as main_model_id, mm.name as main_model_name, sm.id as single_model_id, sm.name as single_model_name, count(sm.id) as num FROM single_model sm LEFT JOIN main_model mm ON sm.main_model_id = mm.id WHERE mm.army_list_id = 7 GROUP BY mm.id HAVING num = 1;
 
--- Display main_model_points and single_model_points of high elf army list
-SELECT mm.id AS main_model_id, mm.name AS main_model_name, sm.id AS single_model_id, sm.name AS single_model_name, count(sm.id) AS num , single_model_points, mm.points AS main_model_points FROM single_model sm LEFT JOIN main_model mm ON sm.main_model_id = mm.id LEFT JOIN (SELECT single_model_id, SUM(i.points) AS single_model_points FROM slot s LEFT JOIN item i ON s.item_id = i.id GROUP BY single_model_id) eq ON sm.id = eq.single_model_id WHERE mm.army_list_id = 7 GROUP BY mm.id HAVING num = 1;
+-- Display main_model_points, single_model_points and profile of high elf army list
+SELECT mm.id AS main_model_id, mm.name AS main_model_name, sm.id AS single_model_id, sm.name AS single_model_name, count(sm.id) AS num , p.id AS profile_id, single_model_points, mm.points AS main_model_points FROM single_model sm LEFT JOIN main_model mm ON sm.main_model_id = mm.id LEFT JOIN (SELECT single_model_id, SUM(i.points) AS single_model_points FROM slot s LEFT JOIN item i ON s.item_id = i.id GROUP BY single_model_id) eq ON sm.id = eq.single_model_id LEFT JOIN profile p ON sm.profile_id = p.id WHERE mm.army_list_id = 7 GROUP BY mm.id HAVING num = 1;
 ```
