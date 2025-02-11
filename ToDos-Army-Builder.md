@@ -10,7 +10,7 @@
 
 
 # To-Dos
-* Create sql statement to compare main_model points with single_model.total_points
+* Update MainModel.TotalPoints() when equipment changes in ArmyTree
 * Check and fix points of profile for high elf army
 
 
