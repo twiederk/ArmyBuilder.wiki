@@ -10,6 +10,29 @@
 
 
 # To-Dos
+* Profile
+  * Base 8
+  * Elite 10
+  * Champion 48
+  * Hero 98
+  * General 160
+  * Elfenroß 3
+* Waffen
+  * Speer 1
+  * Lanze 2
+  * Hellebarde 2
+  * Zweihändige Waffe 2
+  * Bogen 2
+  * Langbogen 2
+* Rüstung
+  * Schild 1
+  * leichte Rüstung 2
+  * schwere Rüstung 3
+  * Roßharnisch 4
+* Equipment of riders is doubled
+* Standard bearer and musician is doubled
+
+
 * Fix points of profile for high elf army
   * Eltharion: 467, 151
   * Tyrion: 425, 250
