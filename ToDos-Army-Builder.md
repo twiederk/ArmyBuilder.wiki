@@ -10,6 +10,7 @@
 
 
 # To-Dos
+## Costs
 * Profile
   * Base 8
   * Elite 10
@@ -29,8 +30,37 @@
   * leichte Rüstung 2
   * schwere Rüstung 3
   * Roßharnisch 4
-* Equipment of riders is doubled
-* Standard bearer and musician is doubled
+
+## Trooper
+* Bogenschütze (10) ✅
+  * Base profil (8) + Bogen (2) = 10
+  * Bürgermiliz
+* Schattenkrieger (12) ⛔
+  * Base profil (8) + Bogen (2) + Schild (1) = 11
+  * Lockere Formation, Besondere Aufstellung, Hass auf Dunkelelfen, Stadtmiliz
+* Speerträger (12) ✅
+  * Base profil (8) + Speer (1) + leichte Rüstung (2) + Schild (1) = 12
+  * Bürgermiliz
+* Seegarde von Lothern (14) ✅
+  * Base profil (8) + Speer (1) + Bogen (2) + leichte Rüstung (2) + Schild (1) = 14
+  * Bürgermiliz
+* Schwertmeister von Hoeth (16) ⛔
+  * Elite profil (10) + Zweihändige Waffe (2) + schwere Rüstung (3) = 15
+  * Schwertmeister, Geschosse beiseiteschlagen
+* Phönixgarde (14) ✅
+  * Elite profil (10) + Hellebarde (2) + leichte Rüstung (2) = 14
+* Weiße Löwen (16) ⛔
+  * Elite profil (10) + schwere Rüstung (3) + weißer Pelz (?) = 13
+  * Weißer Pelz
+## Rider
+* Grenzreiter (25) ⛔
+  * Base profil (8) + leichte Rüstung (2) + Elfenroß (3) = 13
+  * Lockere Formation, Zusätzlich Marschbewegung, Vorzügliche Reiter, Schießen und Fliehen
+* Silberhelme (31) ⛔
+  * Elite profil (10) + Lanze (2) + leichte Rüstung (2) + Elfenroß (3) = 18
+* Drachenprinzen 43
+  * Elite profil (10) + Lanze (2) + schwere Rüstung (3), Schild (1), Roßharnisch (4) = 19
+  * Banner von Caledor
 
 
 * Fix points of profile for high elf army
