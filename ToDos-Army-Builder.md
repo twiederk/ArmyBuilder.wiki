@@ -59,7 +59,7 @@
 * Silberhelme (31) ⛔
   * Elite profil (10) + Lanze (2) + leichte Rüstung (2) + Elfenroß (3) = 18
 * Drachenprinzen 43 ⛔
-  * Elite profil (10) + Lanze (2) + schwere Rüstung (3) + Schild (1) + Roßharnisch (4) + Elfenroß = 19
+  * Elite profil (10) + Lanze (2) + schwere Rüstung (3) + Schild (1) + Roßharnisch (4) + Elfenroß (3) = 23
   * Banner von Caledor
 * What about Standard Bearer and Musician?
 ## Fix points of profile for high elf army
