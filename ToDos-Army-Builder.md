@@ -76,11 +76,11 @@
   * Streitwagen mit einem Elf: 72, 4
   * Streitwagen mit zwei Elfen: 84, 2
 ## Database
-* Check if column standard bearer and musician exist
-* Update column army.points of example army
-* Add profile.name column 
+* Add columns standard bearer and musician exist to single_model
+* Add column name to profile
 * Drop profiles which are duplicates, use only those with an name
 * Display profile.points next to single model name in profile table
+* Update column army.points of example army
 
 # Ideas
 * Remove MainModel.OldPoints and MainModel.NewPoints
