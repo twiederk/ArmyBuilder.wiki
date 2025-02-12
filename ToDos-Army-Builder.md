@@ -63,8 +63,6 @@
   * Banner von Caledor
 * What about Standard Bearer and Musician?
 ## Fix points of profile for high elf army
-  * Eltharion: 467, 151
-  * Tyrion: 425, 250
   * Drachenprinz: 43, 10
   * Grenzreiter: 25, 2
   * Schwertmeister: 16, 14
