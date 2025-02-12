@@ -74,6 +74,8 @@
   * Streitwagen mit einem Elf: 72, 4
   * Streitwagen mit zwei Elfen: 84, 2
 ## Database
+* `CREATE TABLE _profile AS SELECT * FROM profile;`
+* `INSERT INTO _profile SELECT * FROM profile;`
 * remove `base_width` and `base_height` from table `main_model`
 * remove `base_width` and `base_height` from table `profile`
 * Replace MountStatus by
