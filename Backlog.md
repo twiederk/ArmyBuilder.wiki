@@ -9,9 +9,6 @@
 # Domain
 * Create class ArmyList to wrap List<MainModel>
 * Separate ArmyLoader from ArmyListLoader. Use inheritance to reuse shared code.
-* Replace MountStatus by
-  * Movement type: ON_FOOT, ON_MOUNT
-  * Mount: true, false
 * Separate Repositories for ArmyList, Army and Equipment
 * Add to ArmyExample1
   * Monster with Save
