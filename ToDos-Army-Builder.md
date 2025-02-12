@@ -75,6 +75,7 @@
   * Repetier Speerschleuder: 100, 2
   * Streitwagen mit einem Elf: 72, 4
   * Streitwagen mit zwei Elfen: 84, 2
+## database
 * Update column army.points of example army
 * Add profile.name column 
 * Drop profiles which are duplicates, use only those with an name
