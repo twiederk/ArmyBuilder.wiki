@@ -78,6 +78,7 @@
 * Update column army.points of example army
 * Add profile.name column 
 * Drop profiles which are duplicates, use only those with an name
+* Display profile.points next to single model name in profile table
 
 # Ideas
 * Remove MainModel.OldPoints and MainModel.NewPoints
