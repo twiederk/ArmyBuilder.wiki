@@ -12,7 +12,14 @@
 # To-Dos
 
 ## Database
+* Add columns standard bearer, musician, movement_type and mount to army_single_model table
 * Read columns standard bearer, musician, movement_type and mount in single model (ArmyBuilderRepositorySqlite)
+  * public MainModel MainModel(int id)
+  * public List<MainModel> MainModels(int armyListId)
+  * public SingleModel SingleModel(int id)
+  * public MainModel MainModel(int id)
+  * public Army Army(int id)
+  * public MainModel AddMainModel(int unitId, MainModel mainModel)
 * Update clone method to copy new properties StandardBearer, Musician, MovementType, Mount
 * Create Enum MovementType: ON_FOOT, ON_MOUNT
 * Create table movement_type and insert data
