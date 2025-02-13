@@ -12,7 +12,6 @@
 # To-Dos
 
 ## Database
-* Add columns standard bearer, musician, movement_type and mount to army_single_model table
 * Read columns standard bearer, musician, movement_type and mount in single model (ArmyBuilderRepositorySqlite)
   * public MainModel MainModel(int id)
   * public List<MainModel> MainModels(int armyListId)
