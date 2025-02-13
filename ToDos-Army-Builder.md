@@ -13,7 +13,7 @@
 
 ## Database
 * Read columns standard bearer, musician, movement_type and mount in single model (ArmyBuilderRepositorySqlite)
-  * public MainModel MainModel(int id)
+  * ✅ public MainModel MainModel(int id)
   * public List<MainModel> MainModels(int armyListId)
   * public SingleModel SingleModel(int id)
   * public MainModel MainModel(int id)
