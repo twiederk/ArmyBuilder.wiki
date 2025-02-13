@@ -12,7 +12,6 @@
 # To-Dos
 
 ## Database
-* remove `base_width` and `base_height` from table `main_model`
 * Add columns standard bearer and musician exist to single_model
 * Add column name to profile
 * Replace MountStatus by
