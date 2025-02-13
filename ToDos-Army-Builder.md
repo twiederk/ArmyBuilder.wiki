@@ -10,6 +10,19 @@
 
 
 # To-Dos
+
+## Database
+* remove `base_width` and `base_height` from table `main_model`
+* Add columns standard bearer and musician exist to single_model
+* Add column name to profile
+* Replace MountStatus by
+  * Movement type: ON_FOOT, ON_MOUNT
+  * Mount: true, false
+* Drop profiles which are duplicates, use only those with an name
+* Display profile.points next to single model name in profile table
+* Update column army.points of example army
+
+
 ## Costs
 * Profile
   * Base 8
@@ -73,19 +86,6 @@
   * Repetier Speerschleuder: 100, 2
   * Streitwagen mit einem Elf: 72, 4
   * Streitwagen mit zwei Elfen: 84, 2
-## Database
-* `CREATE TABLE _profile AS SELECT * FROM profile;`
-* `INSERT INTO _profile SELECT * FROM profile;`
-* remove `base_width` and `base_height` from table `main_model`
-* remove `base_width` and `base_height` from table `profile`
-* Replace MountStatus by
-  * Movement type: ON_FOOT, ON_MOUNT
-  * Mount: true, false
-* Add columns standard bearer and musician exist to single_model
-* Add column name to profile
-* Drop profiles which are duplicates, use only those with an name
-* Display profile.points next to single model name in profile table
-* Update column army.points of example army
 
 # Ideas
 * Remove MainModel.OldPoints and MainModel.NewPoints
