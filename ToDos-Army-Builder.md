@@ -19,7 +19,8 @@
   * ✅ public Army Army(int id)
   * ✅ public MainModel AddMainModel(int unitId, MainModel mainModel)
 * Update clone method to copy new properties StandardBearer, Musician, MovementType, Mount
-* Create Enum MovementType: ON_FOOT, ON_MOUNT
+* Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyListView
+* Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyTree
 * Create table movement_type and insert data
 * Remove MountStatus from code use movement_type and mount instead
 * drop column mount_status
