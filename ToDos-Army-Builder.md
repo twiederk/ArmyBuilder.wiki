@@ -19,17 +19,8 @@
   * ✅ public Army Army(int id)
   * ✅ public MainModel AddMainModel(int unitId, MainModel mainModel)
 * ✅ Update clone method to copy new properties StandardBearer, Musician, MovementType, Mount
-* Create tests to test points of single models
-  * Drachenprinz of Caledor
-  * Drachenprinz of Caledor Standartenträger
-  * Drachenprinz of Caledor Musiker
-
-|id|profile_id|name|main_model_id|description|mount_status|standard_bearer|musician|movement_type|mount|
-|---|---|---|---|---|---|---|---|---|---|
-|46810|11900|Drachenprinz|11900|Banner von Caledor|1|0|0|1|0|
-|47437|12466|Drachenprinz Standartenträger|12466|Banner von Caledor|1|1|0|1|0|
-|47556|12585|Drachenprinz Musiker|12585|Banner von Caledor|1|0|1|1|0|
-
+* Set points of all basic profiles to 8
+* Set points of all elite profiles to 10
 * Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyListView
 * Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyTree
 * Create table movement_type and insert data
