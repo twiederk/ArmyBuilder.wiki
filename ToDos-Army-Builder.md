@@ -16,7 +16,6 @@
   * ✅ public MainModel MainModel(int id)
   * ✅ public List<MainModel> MainModels(int armyListId)
   * public SingleModel SingleModel(int id)
-  * public MainModel MainModel(int id)
   * public Army Army(int id)
   * public MainModel AddMainModel(int unitId, MainModel mainModel)
 * Update clone method to copy new properties StandardBearer, Musician, MovementType, Mount
