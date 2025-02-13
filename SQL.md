@@ -1,11 +1,11 @@
 # SQLite
 ## Export
 * To export database
-  * ``sqlite3 your_database_name.db .dump > output.sql``
+  * `sqlite3 your_database_name.db .dump > output.sql`
 * To export only the schema without data:
-  * ``sqlite3 your_database_name.db ".schema" > schema.sql``
+  * `sqlite3 your_database_name.db ".schema" > schema.sql`
 * To export a specific table:
-  * ``sqlite3 your_database_name.db ".dump table_name" > output.sql``
+  * `sqlite3 your_database_name.db ".dump table_name" > output.sql`
 
 ## Import
 ### Create and import
@@ -16,6 +16,12 @@
 .read data.sql
 .read army.sql 
 ```
+## Copy
+* Create table and copy data
+  * `CREATE TABLE _table_name AS SELECT * FROM table_name;`
+* Copy data into existing table
+  * `INSERT INTO _table_name SELECT * FROM table_name;`
+
 
 ### Verification
 
