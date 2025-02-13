@@ -88,6 +88,7 @@
   * Streitwagen mit zwei Elfen: 84, 2
 
 # Ideas
+* Create ArmyBuilderRepositoryArmyTest and ArmyBuilderRepositoryArmyListTest
 * Remove MainModel.OldPoints and MainModel.NewPoints
 * Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
