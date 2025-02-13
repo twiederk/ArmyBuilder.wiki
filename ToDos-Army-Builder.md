@@ -23,6 +23,13 @@
   * Drachenprinz of Caledor
   * Drachenprinz of Caledor Standartenträger
   * Drachenprinz of Caledor Musiker
+
+|id|profile_id|name|main_model_id|description|mount_status|standard_bearer|musician|movement_type|mount|
+|---|---|---|---|---|---|---|---|---|---|
+|46810|11900|Drachenprinz|11900|Banner von Caledor|1|0|0|1|0|
+|47437|12466|Drachenprinz Standartenträger|12466|Banner von Caledor|1|1|0|1|0|
+|47556|12585|Drachenprinz Musiker|12585|Banner von Caledor|1|0|1|1|0|
+
 * Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyListView
 * Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyTree
 * Create table movement_type and insert data
