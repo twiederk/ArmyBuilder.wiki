@@ -12,7 +12,7 @@
 # To-Dos
 
 ## Database
-* Add columns standard bearer and musician exist to single_model
+* Read columns standard bearer and musician in single model (ArmyBuilderRepositorySqlite)
 * Replace MountStatus by
   * Movement type: ON_FOOT, ON_MOUNT
   * Mount: true, false
