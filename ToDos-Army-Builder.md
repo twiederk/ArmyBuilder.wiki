@@ -19,6 +19,10 @@
   * ✅ public Army Army(int id)
   * ✅ public MainModel AddMainModel(int unitId, MainModel mainModel)
 * ✅ Update clone method to copy new properties StandardBearer, Musician, MovementType, Mount
+* Create tests to test points of single models
+  * Drachenprinz of Caledor
+  * Drachenprinz of Caledor Standartenträger
+  * Drachenprinz of Caledor Musiker
 * Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyListView
 * Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyTree
 * Create table movement_type and insert data
