@@ -17,7 +17,7 @@
   * ✅ public List<MainModel> MainModels(int armyListId)
   * ✅ public SingleModel SingleModel(int id)
   * ✅ public Army Army(int id)
-  * public MainModel AddMainModel(int unitId, MainModel mainModel)
+  * ✅ public MainModel AddMainModel(int unitId, MainModel mainModel)
 * Update clone method to copy new properties StandardBearer, Musician, MovementType, Mount
 * Create Enum MovementType: ON_FOOT, ON_MOUNT
 * Create table movement_type and insert data
