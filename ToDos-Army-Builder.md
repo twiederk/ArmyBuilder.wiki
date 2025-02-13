@@ -12,10 +12,12 @@
 # To-Dos
 
 ## Database
-* Replace MountStatus by
-  * Movement type: ON_FOOT, ON_MOUNT
-  * Mount: true, false* Read columns standard bearer and musician in single model (ArmyBuilderRepositorySqlite)
+* Read columns standard bearer, musician, movement_type and mount in single model (ArmyBuilderRepositorySqlite)
 * Update clone method to copy new properties StandardBearer, Musician, MovementType, Mount
+* Create Enum MovementType: ON_FOOT, ON_MOUNT
+* Create table movement_type and insert data
+* Remove MountStatus from code use movement_type and mount instead
+* drop column mount_status
 * Drop profiles which are duplicates, use only those with an name
 * Display profile.points next to single model name in profile table
 * Update column army.points of example army
