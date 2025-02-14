@@ -10,7 +10,7 @@
 
 
 # To-Dos
-* Bug: Points of magic items is double for rider, standard bearer and musician, but only non-magic items and profile.points should be doubled
+* DoD
 
 
 
