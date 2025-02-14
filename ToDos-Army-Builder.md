@@ -15,6 +15,7 @@
 * Create separate profile for Armeestandartenträger with 98 points
 * Delete main model Streitwagen mit zwei Elfen
 * Add Schattenumhang, Zweihänder von Hoeth, Löwenumhang
+* Set standard_bearer and musician for mounts of standard bearer and musician
 * Points of magic items is double for rider, standard bearer and musician, but only non-magic items and profile.points should be doubled
 * Create table movement_type and insert data
 * Remove MountStatus from code use movement_type and mount instead
