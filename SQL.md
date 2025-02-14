@@ -28,7 +28,7 @@
 SELECT profile_name, count(*) as num FROM army_list_profile WHERE army_list_id = 7 GROUP BY profile_name having num > 1 ORDER BY num DESC;
 
 -- Select id of profile use
-SELECT * FROM army_list_profile WHERE profile_name = 'Hochelfen Elite';
+SELECT profile_id, profile_name, profile_points FROM army_list_profile WHERE profile_name = 'Hochelfen Elite';
 -- 11901
 
 -- Normalize profiles
