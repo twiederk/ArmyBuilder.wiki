@@ -12,8 +12,8 @@
 # To-Dos
 
 ## Database
-* Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyListView
-* Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyTree
+* Points of magic items is double for rider, standard bearer and musician, but only non-magic items and profile.points should be doubled
+* Points of mount must be doubled
 * Create table movement_type and insert data
 * Remove MountStatus from code use movement_type and mount instead
 * drop column mount_status
