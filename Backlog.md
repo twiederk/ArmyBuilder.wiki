@@ -21,9 +21,7 @@
   * Unit with horses including character on horse
   * Special character
 * Add 2nd example army based on `Hochelfen_Armee.pdf`
-* Special rules for mounted models
-  * Points of equipment is doubled
-  * Movement of mount/horse is decreased by carried armor
+* Movement of mount/horse is decreased by carried armor
 * Remove unique items from selectable items
 * Filter armor by MountStatus
 * Allow characters to select mount/monster to ride on
