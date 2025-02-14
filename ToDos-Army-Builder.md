@@ -72,18 +72,6 @@
 * Drachenprinzen 43 ⛔
   * Elite profil (10) + Lanze (2) + schwere Rüstung (3) + Schild (1) + Roßharnisch (4) + Elfenroß (3) = 23
   * Banner von Caledor
-* What about Standard Bearer and Musician?
-## Fix points of profile for high elf army
-  * Drachenprinz: 43, 10
-  * Grenzreiter: 25, 2
-  * Schwertmeister: 16, 14
-  * Silberhelm: 31, 4
-  * Weiße Löwen: 16, 14
-  * Zwillingskämpfer: 9, 11
-  * All musicians and standard bearer
-  * Repetier Speerschleuder: 100, 2
-  * Streitwagen mit einem Elf: 72, 4
-  * Streitwagen mit zwei Elfen: 84, 2
 
 # Ideas
 * Create ArmyBuilderRepositoryArmyTest and ArmyBuilderRepositoryArmyListTest
