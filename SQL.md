@@ -161,4 +161,6 @@ SELECT mm.id AS main_model_id, mm.name AS main_model_name, sm.id AS single_model
 -- Display main model, single model and profile of high elf army list
 SELECT mm.id AS main_model_id, mm.name AS main_model_name, sm.id AS single_model_id, sm.name AS single_model_name, p.id AS profile_id FROM single_model sm LEFT JOIN main_model mm ON sm.main_model_id = mm.id LEFT JOIN profile p ON sm.profile_id = p.id WHERE mm.army_list_id = 7;
 
+-- Display main models of high elf army with old points
+SELECT mm.id, ac.category, mm.name, mm.points FROM main_model mm INNER JOIN army_category ac ON mm.army_category_id = ac.id WHERE army_list_id = 7 ORDER BY army_category_id, name;
 ```
