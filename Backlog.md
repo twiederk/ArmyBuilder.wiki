@@ -85,7 +85,6 @@
 * Check and fix equipment of all armies
 * Check and fix options of all armies
 * Add ArmyList enum to simplify SQL statements and ORM mapping
-* Two profiles for Elfenroß exist 12024 and 12036. The profile with id 12036 has only movement 8
 * Remove duplicates main models from table, espacially monsters
 * Load all selectable items from database
 * Display info while cloud database is sleeping and needs time to wake up
