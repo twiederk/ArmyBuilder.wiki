@@ -12,21 +12,11 @@
 # To-Dos
 
 ## Database
-* ✅ Read columns standard bearer, musician, movement_type and mount in single model (ArmyBuilderRepositorySqlite)
-  * ✅ public MainModel MainModel(int id)
-  * ✅ public List<MainModel> MainModels(int armyListId)
-  * ✅ public SingleModel SingleModel(int id)
-  * ✅ public Army Army(int id)
-  * ✅ public MainModel AddMainModel(int unitId, MainModel mainModel)
-* ✅ Update clone method to copy new properties StandardBearer, Musician, MovementType, Mount
-* Set points of all basic profiles to 8
-* Set points of all elite profiles to 10
 * Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyListView
 * Test costs of rider, standard bearer, musician and riding standard bearer, musician in ArmyTree
 * Create table movement_type and insert data
 * Remove MountStatus from code use movement_type and mount instead
 * drop column mount_status
-* Drop profiles which are duplicates, use only those with an name
 * Display profile.points next to single model name in profile table
 * Update column army.points of example army
 
