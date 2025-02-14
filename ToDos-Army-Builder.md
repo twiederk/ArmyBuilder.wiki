@@ -1,7 +1,7 @@
 # Requirements
 ## Business
-* MainModel should calculate points based on SingleModels
-* SingleModel should calculate points based on Profile, Equipment and abilities
+* ✅ MainModel should calculate points based on SingleModels
+* ✅ SingleModel should calculate points based on Profile, Equipment and abilities
 
 
 
