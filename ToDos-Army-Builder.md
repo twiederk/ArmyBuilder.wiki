@@ -12,7 +12,6 @@
 # To-Dos
 
 ## Database
-* Create separate profile for Armeestandartenträger with 98 points
 * Delete main model Streitwagen mit zwei Elfen
 * Add Schattenumhang, Zweihänder von Hoeth, Löwenumhang
 * Set standard_bearer and musician for mounts of standard bearer and musician
