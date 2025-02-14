@@ -80,6 +80,7 @@
 * Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * Bug: Points of mount must be doubled for standard bearer and musician
+* Points of Eltharion and Ellyrianische Grenzreiter doesn't match old and new points
 
 # Know-How
 
