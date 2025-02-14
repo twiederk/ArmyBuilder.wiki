@@ -5,8 +5,10 @@
   * ✅ Support equipment
   * Support equipment options
 
-
 # Domain
+* Create ArmyBuilderRepositoryArmyTest and ArmyBuilderRepositoryArmyListTest
+* Remove MainModel.OldPoints and MainModel.NewPoints
+* Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
 * Create class ArmyList to wrap List<MainModel>
 * Separate ArmyLoader from ArmyListLoader. Use inheritance to reuse shared code.
 * Separate Repositories for ArmyList, Army and Equipment
@@ -54,6 +56,7 @@
 * Create colored bar to the left containing New icon to create new army
 
 ## ArmyView
+* Display profile.points next to single model name in profile table
 * Add filter to only display main models of army list where real tin models are owned
 * Support mouse wheel to scroll in ArmyTreeView
 * Display total points of equipment
@@ -82,6 +85,8 @@
 
 
 # Database
+* When all profiles have correct points delete column main_model.points and property MainModel.Points
+* Points of Eltharion and Ellyrianische Grenzreiter doesn't match old and new points
 * Check and fix equipment of all armies
 * Check and fix options of all armies
 * Add ArmyList enum to simplify SQL statements and ORM mapping
