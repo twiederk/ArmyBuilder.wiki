@@ -10,74 +10,20 @@
 
 
 # To-Dos
-
-## Database
 * Bug: Points of magic items is double for rider, standard bearer and musician, but only non-magic items and profile.points should be doubled
-* Remove MountStatus from code use movement_type and mount instead
-* drop column mount_status
-* Display profile.points next to single model name in profile table
-* Update column army.points of example army
 
 
-## Costs
-* Profile
-  * Base 8
-  * Elite 10
-  * Champion 48
-  * Hero 98
-  * General 160
-  * Elfenroß 3
-* Waffen
-  * Speer 1
-  * Lanze 2
-  * Hellebarde 2
-  * Zweihändige Waffe 2
-  * Bogen 2
-  * Langbogen 2
-* Rüstung
-  * Schild 1
-  * leichte Rüstung 2
-  * schwere Rüstung 3
-  * Roßharnisch 4
-
-## Trooper
-* Bogenschütze (10) ✅
-  * Base profil (8) + Bogen (2) = 10
-  * Bürgermiliz
-* Schattenkrieger (12) ⛔
-  * Base profil (8) + Bogen (2) + Schild (1) = 11
-  * Lockere Formation, Besondere Aufstellung, Hass auf Dunkelelfen, Stadtmiliz
-* Speerträger (12) ✅
-  * Base profil (8) + Speer (1) + leichte Rüstung (2) + Schild (1) = 12
-  * Bürgermiliz
-* Seegarde von Lothern (14) ✅
-  * Base profil (8) + Speer (1) + Bogen (2) + leichte Rüstung (2) + Schild (1) = 14
-  * Bürgermiliz
-* Schwertmeister von Hoeth (16) ⛔
-  * Elite profil (10) + Zweihändige Waffe (2) + schwere Rüstung (3) = 15
-  * Schwertmeister, Geschosse beiseiteschlagen
-* Phönixgarde (14) ✅
-  * Elite profil (10) + Hellebarde (2) + leichte Rüstung (2) = 14
-* Weiße Löwen (16) ⛔
-  * Elite profil (10) + schwere Rüstung (3) + weißer Pelz (?) = 13
-  * Weißer Pelz
-## Rider
-* Grenzreiter (25) ⛔
-  * Base profil (8) + leichte Rüstung (2) + Elfenroß (3) = 13
-  * Lockere Formation, Zusätzlich Marschbewegung, Vorzügliche Reiter, Schießen und Fliehen
-* Silberhelme (31) ⛔
-  * Elite profil (10) + Lanze (2) + leichte Rüstung (2) + Elfenroß (3) = 18
-* Drachenprinzen 43 ⛔
-  * Elite profil (10) + Lanze (2) + schwere Rüstung (3) + Schild (1) + Roßharnisch (4) + Elfenroß (3) = 23
-  * Banner von Caledor
 
 # Ideas
+* Display profile.points next to single model name in profile table
 * Create ArmyBuilderRepositoryArmyTest and ArmyBuilderRepositoryArmyListTest
 * Remove MainModel.OldPoints and MainModel.NewPoints
 * Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * Bug: Points of mount must be doubled for standard bearer and musician
 * Points of Eltharion and Ellyrianische Grenzreiter doesn't match old and new points
+
+
 
 # Know-How
 
