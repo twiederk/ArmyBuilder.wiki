@@ -12,8 +12,10 @@
 # To-Dos
 
 ## Database
+* Create separate profile for Armeestandartenträger with 98 points
+* Delete main model Streitwagen mit zwei Elfen
+* Add Schattenumhang, Zweihänder von Hoeth, Löwenumhang
 * Points of magic items is double for rider, standard bearer and musician, but only non-magic items and profile.points should be doubled
-* Points of mount must be doubled for standard bearer and musician
 * Create table movement_type and insert data
 * Remove MountStatus from code use movement_type and mount instead
 * drop column mount_status
@@ -78,6 +80,7 @@
 * Remove MainModel.OldPoints and MainModel.NewPoints
 * Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
+* Bug: Points of mount must be doubled for standard bearer and musician
 
 # Know-How
 
