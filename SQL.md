@@ -22,6 +22,23 @@
 * Copy data into existing table
   * `INSERT INTO _table_name SELECT * FROM table_name;`
 
+## Normalize profiles
+```
+-- Display profiles of army list to be normalized
+SELECT profile_name, count(*) as num FROM army_list_profile WHERE army_list_id = 7 GROUP BY profile_name having num > 1 ORDER BY num DESC;
+
+-- Select id of profile use
+SELECT * FROM army_list_profile WHERE profile_name = 'Hochelfen Elite';
+-- 11901
+
+-- Normalize profiles
+UPDATE single_model SET profile_id = 11901 WHERE profile_id IN (SELECT profile_id FROM army_list_profile WHERE profile_name = 'Hochelfen Elite');
+DELETE FROM profile WHERE name = 'Hochelfen Elite' AND id <> 11901;
+
+-- Export normalized data
+sqlite3 armybuilder.db ".dump profile" > profile.sql
+sqlite3 armybuilder.db ".dump single_model" > single_model.sql
+```
 
 ### Verification
 
