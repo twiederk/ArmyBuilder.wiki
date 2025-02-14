@@ -13,7 +13,6 @@
 
 ## Database
 * Bug: Points of magic items is double for rider, standard bearer and musician, but only non-magic items and profile.points should be doubled
-* Update expected results of verification sql statements
 * Create table movement_type and insert data
 * Remove MountStatus from code use movement_type and mount instead
 * drop column mount_status
