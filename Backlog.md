@@ -21,6 +21,7 @@
   * Unit with horses including character on horse
   * Special character
 * Add 2nd example army based on `Hochelfen_Armee.pdf`
+* Create `Hochelfen_Armee.pdf` via Gui and check for missing features and errors
 * Movement of mount/horse is decreased by carried armor
 * Remove unique items from selectable items
 * Filter armor by MountStatus
