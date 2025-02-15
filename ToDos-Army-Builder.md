@@ -13,7 +13,6 @@
 
 
 ## Business
-* Add version to crash database
 * Create ArmyBuilderRepositoryArmyTest and ArmyBuilderRepositoryArmyListTest
 
 
