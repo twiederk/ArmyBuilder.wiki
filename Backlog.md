@@ -6,6 +6,8 @@
   * Support equipment options
 
 # Domain
+* Display Zweihändige Waffe an : *<Str + 2>*
+* Display Lanze: <Str + 2>/<Str>
 * Add property SingleModel.Count. This allows main models with more than one single model of the same type, like a crew of a war machine.
 * Add strength and damage to MeleeWeapon
 * Remove MainModel.OldPoints and MainModel.NewPoints
