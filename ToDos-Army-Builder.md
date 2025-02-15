@@ -1,7 +1,8 @@
 # Requirements
-* Add version to crash database
-* Create new wiki page with title Database Content
-* Add to ArmyExample1
+* Allow characters to select mount/monster to ride on
+* Remove unique items from selectable items
+* Create `Hochelfen_Armee.pdf` via Gui and check for missing features and errors
+* Replace ArmyExample1 with army based on `Hochelfen_Armee.pdf`
   * Monster with Save
   * ArmyStandardBearer
   * StandardBearer
@@ -9,13 +10,11 @@
   * Wizard
   * Unit with horses including character on horse
   * Special character
-* Add 2nd example army based on `Hochelfen_Armee.pdf`
-* Create `Hochelfen_Armee.pdf` via Gui and check for missing features and errors
-* Create ArmyBuilderRepositoryArmyTest and ArmyBuilderRepositoryArmyListTest
-* Remove unique items from selectable items
-* Allow characters to select mount/monster to ride on
+
 
 ## Business
+* Add version to crash database
+* Create ArmyBuilderRepositoryArmyTest and ArmyBuilderRepositoryArmyListTest
 
 
 
