@@ -5,23 +5,6 @@
   * ✅ Support equipment
   * Support equipment options
 
-* Add version to crash database
-* Create new wiki page with title Database Content
-* Add to ArmyExample1
-  * Monster with Save
-  * ArmyStandardBearer
-  * StandardBearer
-  * Musician
-  * Wizard
-  * Unit with horses including character on horse
-  * Special character
-* Add 2nd example army based on `Hochelfen_Armee.pdf`
-* Create `Hochelfen_Armee.pdf` via Gui and check for missing features and errors
-* Create ArmyBuilderRepositoryArmyTest and ArmyBuilderRepositoryArmyListTest
-* Remove unique items from selectable items
-* Allow characters to select mount/monster to ride on
-
-
 # Domain
 * Add property SingleModel.Count. This allows main models with more than one single model of the same type, like a crew of a war machine.
 * Add strength and damage to MeleeWeapon
