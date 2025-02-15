@@ -6,6 +6,9 @@
   * Support equipment options
 
 # Domain
+* Character models should not offer buttons to increase count of main model
+* Add standard: Banner von Caledor
+* Add naming convention for profile names
 * Add property SingleModel.Count. This allows main models with more than one single model of the same type, like a crew of a war machine.
 * Add strength and damage to MeleeWeapon
 * Remove MainModel.OldPoints and MainModel.NewPoints
