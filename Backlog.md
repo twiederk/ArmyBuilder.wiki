@@ -96,23 +96,3 @@
 * Check and fix options of all armies
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * Load all selectable items from database
-
-
-
-
-# Rulesystem
-* Create own magic system
-  * Spells are like magic items, they provide extra power for additional point costs
-  * for each level a spell caster can buy a spell
-  * "Schädelplatzer-Test"!?
-* Rework magic items
-* Connect points to profile
-  * exponential growth of point cost?
-  * base profile and elite profile
-* What is good and needs no rework
-  * Movement
-  * Shooting, including special war machines rules
-  * Hand-to-Hand
-* Make project together with Markus
-* Check other rules systems, including modern rules of Warhammer Fantasy and 40K
-
