@@ -1,8 +1,8 @@
 # Requirements
-* Allow non-unique characters to select mount/monster to ride on
-* Remove unique items from selectable items
 * ✅ Create `Hochelfen_Armee.pdf` via Gui and check for missing features and errors
 * ✅ Replace ArmyExample1 with army based on `Hochelfen_Armee.pdf`
+* Allow non-unique characters to select mount/monster to ride on
+* Remove unique items from selectable items
 
 
 
