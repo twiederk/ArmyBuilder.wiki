@@ -18,6 +18,7 @@
 
 
 ## Technical
+* BUG BUG BUG: Profile_id isn't stored in army_single_model table
 
 
 
