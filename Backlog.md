@@ -6,8 +6,6 @@
   * Support equipment options
 
 # Domain
-* Display Zweihändige Waffe an : *<Str + 2>*
-* Display Lanze: <Str + 2>/<Str>
 * Add property SingleModel.Count. This allows main models with more than one single model of the same type, like a crew of a war machine.
 * Add strength and damage to MeleeWeapon
 * Remove MainModel.OldPoints and MainModel.NewPoints
@@ -45,6 +43,10 @@
 * Create colored bar to the left containing New icon to create new army
 
 ## ArmyView
+* Display profile values of zero with dash
+* Display MeleeWeapon Speer as <Str+1>/<Str>
+* Display Zweihändige Waffe an : *<Str + 2>*
+* Display Lanze: <Str + 2>/<Str>
 * Add filter to only display main models of army list where real tin models are owned
 * Support mouse wheel to scroll in ArmyTreeView
 * Display profile.points next to single model name in profile table
