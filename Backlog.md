@@ -6,6 +6,10 @@
   * Support equipment options
 
 # Domain
+* Add version to crash database
+* Create new wiki page with title Database Content
+* Add property SingleModel.Count. This allows main models with more than one single model of the same type, like a crew of a war machine.
+* Add strength and damage to MeleeWeapon
 * Create ArmyBuilderRepositoryArmyTest and ArmyBuilderRepositoryArmyListTest
 * Remove MainModel.OldPoints and MainModel.NewPoints
 * Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
@@ -84,6 +88,8 @@
 
 
 # Database
+* Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
+* Add database versioning framework
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * Points of Eltharion and Ellyrianische Grenzreiter doesn't match old and new points
 * Check and fix equipment of all armies
@@ -91,9 +97,7 @@
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * Remove duplicates main models from table, espacially monsters
 * Load all selectable items from database
-* Display info while cloud database is sleeping and needs time to wake up
-* Create 2nd database user with ready only access
-* Create separate schema for Zoo Manager (zoo) and Army Builder (army)
+
 
 ## Data conversion
 * Rules of cleaning up slots
