@@ -69,6 +69,9 @@
 
 
 # ArmyPrint
+* Add margin to display of equipment
+* Add margin to display of next main model in unit
+* Page break should be between units
 * Print description of magic items at the end of army
 * Print army category points in a table
 * Print allowed ranges of points for different army categories in percentages or calculated values based on army total points
