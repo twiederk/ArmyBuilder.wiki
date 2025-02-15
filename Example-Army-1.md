@@ -1,9 +1,4 @@
-# Feedback
-* Missing adding specific equipment to trooper
-* Missing adding mount to character
-* Display of Standard Bearer and Musician in print out
-
-# Content
+# Errors in Example Army 1
 * Unit: Streitwagen
   * Main Model: Streiwagen
 	* Single Model: Streiwagenlenker:
