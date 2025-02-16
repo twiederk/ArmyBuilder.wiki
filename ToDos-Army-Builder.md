@@ -21,8 +21,6 @@
 * By clicking on mount button a list of mountable main models appears.
   * see screenshot-000539 - 000541
 * Add method Mounts to ArmyBuilderRespositorySqlite
-  * Add column mountable to single_model
-  * Fill mountable column of troopers and monsters
 * Add method AddSingleModelToMainModel in ArmyViewModel
   * Add single model to main main
 * Add method AddSingleModelToMainModel in ArmyBuilderRespositorySqlite
