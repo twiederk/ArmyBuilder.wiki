@@ -18,7 +18,6 @@
 
 # To-Dos
 * Mount button should only be displayed for non-unique character models
-* Add column unique to main_model and army_main_model table
 * Update methods in ArmyBuilderRespositorySqlite to map unique column to unique property
 * By clicking on mount button a list of mountable main models appears.
   * see screenshot-000539 - 000541
