@@ -20,7 +20,6 @@
 * Mount button should only be displayed for non-unique character models
 * By clicking on mount button a list of mountable main models appears.
   * see screenshot-000539 - 000541
-* Add method Mounts to ArmyBuilderRespositorySqlite
 * Add method AddSingleModelToMainModel in ArmyViewModel
   * Add single model to main main
 * Add method AddSingleModelToMainModel in ArmyBuilderRespositorySqlite
