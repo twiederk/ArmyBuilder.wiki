@@ -22,8 +22,6 @@
   * see screenshot-000539 - 000541
 * Add method AddSingleModelToMainModel in ArmyViewModel
   * Add single model to main main
-* Add method AddSingleModelToMainModel in ArmyBuilderRespositorySqlite
-  * Store new single model in database with main_model_id of main model
 
 
 # Ideas
