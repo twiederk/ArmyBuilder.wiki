@@ -22,6 +22,7 @@
   * Implement MountView (see screenshot-000539 - 000541)
   * Return selected mount to `ArmyTreeControl.xaml.cs.AddMountButton_Click`
   * Delete `ArmyViewModel.AddMountButton_Click`
+* Set MovementType to OnMount if single model is added to customizable main model is a mount
 
 
 # Ideas
