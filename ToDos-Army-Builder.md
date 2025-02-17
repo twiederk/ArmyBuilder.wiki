@@ -19,15 +19,12 @@
 # To-Dos
 ## Allow non-unique characters to select mount/monster to ride on
 * Mount button should only be displayed for non-unique character models
-* By clicking on mount button a list of mountable main models appears.
-  * Implement MountView (see screenshot-000539 - 000541)
-  * Return selected mount to `ArmyTreeControl.xaml.cs.AddMountButton_Click`
-  * Delete `ArmyViewModel.AddMountButton_Click`
 * Set MovementType to OnMount if single model is added to customizable main model is a mount
 
 
 
 # Ideas
+* Display Profile in SelectMountWindow (see screenshot-000539 - 000541)
 
 
 
