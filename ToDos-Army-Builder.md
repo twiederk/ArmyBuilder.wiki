@@ -1,6 +1,6 @@
 # Requirements
 * Allow non-unique characters to select mount/monster to ride on
-* Remove unique items from selectable items
+* ✅ Remove unique items from selectable items
 * ✅ Create `Hochelfen_Armee.pdf` via Gui and check for missing features and errors
 * ✅ Replace ArmyExample1 with army based on `Hochelfen_Armee.pdf`
 
@@ -24,10 +24,6 @@
   * Return selected mount to `ArmyTreeControl.xaml.cs.AddMountButton_Click`
   * Delete `ArmyViewModel.AddMountButton_Click`
 * Set MovementType to OnMount if single model is added to customizable main model is a mount
-
-## Remove unique items from selectable items
-* Map uniquely column to items
-* Implement tests to filter uniquely items
 
 
 
