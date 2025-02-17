@@ -17,6 +17,7 @@
 
 
 # To-Dos
+## Allow non-unique characters to select mount/monster to ride on
 * Mount button should only be displayed for non-unique character models
 * By clicking on mount button a list of mountable main models appears.
   * Implement MountView (see screenshot-000539 - 000541)
@@ -24,9 +25,11 @@
   * Delete `ArmyViewModel.AddMountButton_Click`
 * Set MovementType to OnMount if single model is added to customizable main model is a mount
 
-* Rename unique column for items in uniquely
+## Remove unique items from selectable items
 * Map uniquely column to items
 * Implement tests to filter uniquely items
+
+
 
 # Ideas
 
