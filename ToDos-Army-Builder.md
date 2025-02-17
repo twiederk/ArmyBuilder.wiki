@@ -24,6 +24,9 @@
   * Delete `ArmyViewModel.AddMountButton_Click`
 * Set MovementType to OnMount if single model is added to customizable main model is a mount
 
+* Rename unique column for items in uniquely
+* Map uniquely column to items
+* Implement tests to filter uniquely items
 
 # Ideas
 
