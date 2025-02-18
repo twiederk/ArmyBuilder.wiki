@@ -24,11 +24,6 @@
 * Add army validation rules
   * Check army points
   * Check number of magic items per single model
-* Create/Import selectable items in database
-  * Character
-  * Trooper
-  * War Machine
-  * Monster
 * Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
 * None item should be displayed on top of selectabel items list
 * In selectable items display non-magical items before magical items
