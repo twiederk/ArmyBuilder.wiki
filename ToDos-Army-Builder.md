@@ -5,6 +5,11 @@
 
 
 ## Technical
+* Create/Import selectable items in database
+  * Character
+  * Trooper
+  * War Machine
+  * Monster
 
 
 
