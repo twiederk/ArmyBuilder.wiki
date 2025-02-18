@@ -18,9 +18,7 @@
 
 # To-Dos
 ## Allow non-unique characters to select mount/monster to ride on
-* Disable button, instead of hiding
 * Create test to MainModel.AddSingleModel
-* Mount button should only be displayed for non-unique character models
 * Set MovementType to OnMount if single model is added to customizable main model is a mount
 
 
