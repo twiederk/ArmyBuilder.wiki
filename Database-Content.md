@@ -9,27 +9,7 @@
   * Standard bearer and musician are missing equipment and mount
 
 # Options of high elf army list
-  * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47127|Elfenroß
-    * Option: None, Roßharnisch (Armor)
-    * Beware: Both Elfenrösser need Roßharnisch => 8 Points
-  * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|46726|Streitwagen
-    * Option: None, Sichelräder (MeleeWeapon?)
-  * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47064|Streitwagenlenker
-    * Option: Handwaffe, Speer
-    * Option: leichte Rüstung, schwere Rüstung (Armor)
-    * Option: None, Schild (Shield)
-    * Option: Bogen, Lanbogen (RangedWeapon)
-  * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47131|Elfenroß
-    * Option: None, Roßharnisch (Armor)
-    * Beware: Both Elfenrösser need Roßharnisch => 8 Points
-  * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|46727|Streitwagen
-    * Option: None, Sichelräder (MeleeWeapon?)
-  * Hochelfen|War Machine|Tiranoc Streitwagen mit zwei Elfen|47069|Streitwagenlenker
-    * Option: Handwaffe, Speer
-    * Option: leichte Rüstung, schwere Rüstung (Armor)
-    * Option: None, Schild (Shield)
-    * Option: Bogen, Lanbogen (RangedWeapon)
-    * Beware: Both Streitwagenlenker need Roßharnisch => 8 Points
+## Trooper
 * Hochelfen|Trooper|11898|Ellyrianische Grenzreiter|46808|Grenzreiter
   * Option: None, Shield (Shield)
   * Option: None, Bogen (RangedWeapon)
@@ -109,3 +89,15 @@
 * Hochelfen|Trooper|12592|Schattenkrieger Musiker|47563|Schattenkrieger Musiker
   * Option: None, leichte Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
+
+## War Machines
+* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47127|Elfenroß
+  * Option: None, Roßharnisch (Armor)
+  * Beware: Both Elfenrösser need Roßharnisch => 8 Points
+* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|46726|Streitwagen
+  * Option: None, Sichelräder (MeleeWeapon?)
+* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47064|Streitwagenlenker
+  * Option: Handwaffe, Speer
+  * Option: leichte Rüstung, schwere Rüstung (Armor)
+  * Option: None, Schild (Shield)
+  * Option: Bogen, Lanbogen (RangedWeapon)
