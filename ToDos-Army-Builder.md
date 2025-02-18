@@ -25,6 +25,7 @@
 
 # Ideas
 * Display Profile in SelectMountWindow (see screenshot-000539 - 000541)
+* Alphabetical order or charaters, troopers, war machines, monsters and mounts should be done in ArmyListLoader
 
 
 
