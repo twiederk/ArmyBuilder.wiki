@@ -9,7 +9,6 @@
 * Support update of application without overwriting database (database versioning)
 
 # Domain
-* Alphabetical order or charaters, troopers, war machines, monsters and mounts should be done in ArmyListLoader
 * Character models should not offer buttons to increase count of main model
 * Add standard: Banner von Caledor
 * Add naming convention for profile names
@@ -29,7 +28,6 @@
 * In selectable items display non-magical items before magical items
 * Cache SelectableItems
 * Bug: Handle exception when temp_army.pdf is already in use
-* Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
 * Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 * Army should contain `date of creation`, `date of last update` and `number of battles won and lost`
 
@@ -46,8 +44,8 @@
 
 ## ArmyView
 * Display profile values of zero with dash
-* Display MeleeWeapon Speer as <Str+1>/<Str>
-* Display Zweihändige Waffe an : *<Str + 2>*
+* Display MeleeWeapon Speer: <Str+1>/<Str>
+* Display Zweihändige Waffe: *<Str + 2>*
 * Display Lanze: <Str + 2>/<Str>
 * Add filter to only display main models of army list where real tin models are owned
 * Support mouse wheel to scroll in ArmyTreeView
@@ -93,4 +91,3 @@
 * Check and fix equipment of all armies
 * Check and fix options of all armies
 * Add ArmyList enum to simplify SQL statements and ORM mapping
-* Load all selectable items from database
