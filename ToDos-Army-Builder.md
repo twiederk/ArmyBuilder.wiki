@@ -18,6 +18,9 @@
 
 
 # To-Dos
+* Create new table slot_selection with columns: `id, slot_id, item_id`
+* Update ArmyListEquipment and ArmyEquipment to load data from slot_selection and map it to slot
+* Is it necessary to update `ArmyListLoader.AssignSelectableItemsToSingleModel`
 
 
 
