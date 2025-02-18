@@ -17,13 +17,11 @@
 
 
 # To-Dos
-## Allow non-unique characters to select mount/monster to ride on
-* Create test to MainModel.AddSingleModel
-* Set MovementType to OnMount if single model is added to customizable main model is a mount
 
 
 
 # Ideas
+* Bug: Points of character models get duplicated when put on mount
 * Display Profile in SelectMountWindow (see screenshot-000539 - 000541)
 * Alphabetical order or charaters, troopers, war machines, monsters and mounts should be done in ArmyListLoader
 
