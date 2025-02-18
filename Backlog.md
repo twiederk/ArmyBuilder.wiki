@@ -3,12 +3,13 @@
   * ✅ Create, read, update and delete army
   * ✅ Print army on PDF
   * ✅ Support equipment
-  * Support adding mount/monster to character
+  * ✅ Support adding mount/monster to character
   * Support adding specific equipment to trooper (equipment options)
   * Display Standard Bearer and Musician without profile
   * Support update of application without overwriting database (database versioning)
 
 # Domain
+* Alphabetical order or charaters, troopers, war machines, monsters and mounts should be done in ArmyListLoader
 * Character models should not offer buttons to increase count of main model
 * Add standard: Banner von Caledor
 * Add naming convention for profile names
@@ -72,6 +73,12 @@
 * Allies
   * Display drop down containing allied army lists
   * Every unit belonging to another army list counts a ally
+
+
+
+## SelectMountWindow
+* Display Profile in SelectMountWindow (see screenshot-000539 - 000541)
+
 
 
 # ArmyPrint
