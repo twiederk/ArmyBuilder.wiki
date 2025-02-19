@@ -11,36 +11,12 @@
 
 # Options of high elf army list
 ## Trooper
-* Hochelfen|Trooper|11902|Phönixgarde|46812|Phönixgarde
-  * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|12468|Phönixgarde Standartenträger|47439|Phönixgarde Standartenträger
-  * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|12587|Phönixgarde Musiker|47558|Phönixgarde Musiker
-  * Option: leichte Rüstung, schwere Rüstung
-
 * Hochelfen|Trooper|11904|Speerträger|46814|Speerträger
   * Option: leichte Rüstung, schwere Rüstung
 * Hochelfen|Trooper|12470|Speerträger Standartenträger|47441|Speerträger Standartenträger
   * Option: leichte Rüstung, schwere Rüstung
 * Hochelfen|Trooper|12589|Speerträger Musiker|47560|Speerträger Musiker
   * Option: leichte Rüstung, schwere Rüstung
-
-* Hochelfen|Trooper|11905|Seegarde von Lothern|46815|Seegardist
-  * Option: leicht Rüstung, schwere Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12471|Seegarde von Lothern Standartenträger|47442|Seegardist Standartenträger
-  * Option: leicht Rüstung, schwere Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12590|Seegarde von Lothern Musiker|47561|Seegardist Musiker
-  * Option: leicht Rüstung, schwere Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-
-* Hochelfen|Trooper|11906|Bogenschützen|46816|Bogenschütze
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12472|Bogenschützen Standartenträger|47443|Bogenschütze Standartenträger
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12591|Bogenschützen Musiker|47562|Bogenschütze Musiker
-  * Option: Bogen, Langbogen (RangedWeapon)
 
 * Hochelfen|Trooper|11907|Schattenkrieger|46817|Schattenkrieger
   * Option: None, leichte Rüstung (Armor)
