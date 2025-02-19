@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Support adding specific equipment to trooper (equipment options)
+* ✅ Support adding specific equipment to trooper (equipment options)
 * Bug: Points of character models get duplicated when put on mount
 
 
@@ -24,7 +24,12 @@
 * Insert into army_slot_selection in AddMainModel* methods
 
 
+
 # Ideas
+* Read army_slot_selection in ArmyEquipment
+* Simplify `SlotItem` in `ArmyBuilderRepositorySqlite`
+* Store data in army_selection, when adding a main_model
+* Delete army_slot_selection when deleting army, unit, main_model
 
 
 
