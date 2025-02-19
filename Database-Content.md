@@ -10,18 +10,6 @@
 
 # Options of high elf army list
 ## Trooper
-* Hochelfen|Trooper|11898|Ellyrianische Grenzreiter|46808|Grenzreiter
-  * Option: None, Shield (Shield)
-  * Option: None, Bogen (RangedWeapon)
-  * Option: Handwaffe, Speer (MeleeWeapon)
-* Hochelfen|Trooper|12464|Ellyrianische Grenzreiter Standartenträger|47435|Grenzreiter Standartenträger
-  * Option: None, Shield (Shield)
-  * Option: None, Bogen (RangedWeapon)
-  * Option: Handwaffe, Speer (MeleeWeapon)
-* Hochelfen|Trooper|12583|Ellyrianische Grenzreiter Musiker|47554|Grenzreiter Musiker
-  * Option: None, Shield (Shield)
-  * Option: None, Bogen (RangedWeapon)
-  * Option: Handwaffe, Speer (MeleeWeapon)
 * Hochelfen|Trooper|11899|Silberhelme|46809|Silberhelme
   * Option: None, Schild (Shield)
   * Option: leichte Rüstung, schwere Rüstung (Armor)
