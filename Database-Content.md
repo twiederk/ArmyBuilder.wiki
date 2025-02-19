@@ -11,13 +11,6 @@
 
 # Options of high elf army list
 ## Trooper
-* Hochelfen|Trooper|11904|Speerträger|46814|Speerträger
-  * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|12470|Speerträger Standartenträger|47441|Speerträger Standartenträger
-  * Option: leichte Rüstung, schwere Rüstung
-* Hochelfen|Trooper|12589|Speerträger Musiker|47560|Speerträger Musiker
-  * Option: leichte Rüstung, schwere Rüstung
-
 * Hochelfen|Trooper|11907|Schattenkrieger|46817|Schattenkrieger
   * Option: None, leichte Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
