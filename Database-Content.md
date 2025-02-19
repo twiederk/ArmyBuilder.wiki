@@ -18,19 +18,13 @@
 
 # Options of high elf army list
 ## Trooper
-* Hochelfen|Trooper|Schwertmeister von Hoeth|46811|Schwertmeister
-  * Option: None, Schild (Shield)
-* Hochelfen|Trooper|12467|Schwertmeister von Hoeth Standartenträger|47438|Schwertmeister Standartenträger
-  * Option: None, Schild (Shield)
-* Hochelfen|Trooper|12586|Schwertmeister von Hoeth Musiker|47557|Schwertmeister Musiker
-  * Option: None, Schild (Shield)
-
 * Hochelfen|Trooper|11902|Phönixgarde|46812|Phönixgarde
   * Option: leichte Rüstung, schwere Rüstung
 * Hochelfen|Trooper|12468|Phönixgarde Standartenträger|47439|Phönixgarde Standartenträger
   * Option: leichte Rüstung, schwere Rüstung
 * Hochelfen|Trooper|12587|Phönixgarde Musiker|47558|Phönixgarde Musiker
   * Option: leichte Rüstung, schwere Rüstung
+
 * Hochelfen|Trooper|11903|Weiße Löwen von Chrace|46813|Weißer Löwe
   * Option: None, Schild (Shield)
 * Hochelfen|Trooper|12469|Weiße Löwen von Chrace Standartenträger|47440|Weißer Löwe Standartenträger
