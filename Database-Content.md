@@ -21,11 +21,3 @@
   * Option: None, leichte Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
 
-## War Machines
-* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|46726|Streitwagen
-  * Option: None, Sichelräder (MeleeWeapon?)
-* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47064|Streitwagenlenker
-  * Option: Handwaffe, Speer
-  * Option: leichte Rüstung, schwere Rüstung (Armor)
-  * Option: None, Schild (Shield)
-  * Option: Bogen, Lanbogen (RangedWeapon)
