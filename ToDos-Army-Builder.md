@@ -17,6 +17,7 @@
 * Read army_slot_selection in ArmyEquipment
 * Simplify `SlotItem` in `ArmyBuilderRepositorySqlite`
 * Insert into army_slot_selection in AddMainModel* methods
+  * Only trooper and war machines store selection OR character don't store selection
 * Delete army_slot_selection when deleting army, unit, main_model
 
 
