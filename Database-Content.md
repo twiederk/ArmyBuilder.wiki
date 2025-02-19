@@ -1,13 +1,6 @@
 # Data conversion
-* Schwertmeister
-* Phönixgarde
-* Speerträger
-* Seegardist
-* Bogenschütze
-* Schattenkrieger
-* Tiranoc Streitwagen mit einem Elfen
-
 * Points of Eltharion and Ellyrianische Grenzreiter doesn't match old and new points
+* Trianoc Streitwagne doesn't support Roßharnisch as equipment option
 * Rules of cleaning up slots
   * Slots of special characters containing items should have editable = false
   * Slots of special characters containing None item should be deleted
@@ -24,13 +17,6 @@
   * Option: leichte Rüstung, schwere Rüstung
 * Hochelfen|Trooper|12587|Phönixgarde Musiker|47558|Phönixgarde Musiker
   * Option: leichte Rüstung, schwere Rüstung
-
-* Hochelfen|Trooper|11903|Weiße Löwen von Chrace|46813|Weißer Löwe
-  * Option: None, Schild (Shield)
-* Hochelfen|Trooper|12469|Weiße Löwen von Chrace Standartenträger|47440|Weißer Löwe Standartenträger
-  * Option: None, Schild (Shield)
-* Hochelfen|Trooper|12588|Weiße Löwen von Chrace Musiker|47559|Weißer Löwe Musiker
-  * Option: None, Schild (Shield)
 
 * Hochelfen|Trooper|11904|Speerträger|46814|Speerträger
   * Option: leichte Rüstung, schwere Rüstung
@@ -50,13 +36,10 @@
   * Option: Bogen, Langbogen (RangedWeapon)
 
 * Hochelfen|Trooper|11906|Bogenschützen|46816|Bogenschütze
-  * Option: None, leichte Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
 * Hochelfen|Trooper|12472|Bogenschützen Standartenträger|47443|Bogenschütze Standartenträger
-  * Option: None, leichte Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
 * Hochelfen|Trooper|12591|Bogenschützen Musiker|47562|Bogenschütze Musiker
-  * Option: None, leichte Rüstung (Armor)
   * Option: Bogen, Langbogen (RangedWeapon)
 
 * Hochelfen|Trooper|11907|Schattenkrieger|46817|Schattenkrieger
@@ -70,9 +53,6 @@
   * Option: Bogen, Langbogen (RangedWeapon)
 
 ## War Machines
-* Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47127|Elfenroß
-  * Option: None, Roßharnisch (Armor)
-  * Beware: Both Elfenrösser need Roßharnisch => 8 Points
 * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|46726|Streitwagen
   * Option: None, Sichelräder (MeleeWeapon?)
 * Hochelfen|War Machine|Tiranoc Streitwagen mit einem Elfen|47064|Streitwagenlenker
