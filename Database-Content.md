@@ -1,4 +1,12 @@
 # Data conversion
+* Schwertmeister
+* Phönixgarde
+* Speerträger
+* Seegardist
+* Bogenschütze
+* Schattenkrieger
+* Tiranoc Streitwagen mit einem Elfen
+
 * Points of Eltharion and Ellyrianische Grenzreiter doesn't match old and new points
 * Rules of cleaning up slots
   * Slots of special characters containing items should have editable = false
@@ -10,15 +18,6 @@
 
 # Options of high elf army list
 ## Trooper
-* Hochelfen|Trooper|11899|Silberhelme|46809|Silberhelme
-  * Option: None, Schild (Shield)
-  * Option: leichte Rüstung, leichte Rüstung + Roßharnisch, schwere Rüstung, schwere Rüstung + Roßharnisch (Armor)
-* Hochelfen|Trooper|12584|Silberhelme Musiker|47555|Silberhelme Musiker
-  * Option: None, Schild (Shield)
-  * Option: leichte Rüstung, leichte Rüstung + Roßharnisch, schwere Rüstung, schwere Rüstung + Roßharnisch (Armor)
-* Hochelfen|Trooper|12465|Silberhelme Standartenträger|47436|Silberhelme Standartenträger
-  * Option: None, Schild (Shield)
-  * Option: leichte Rüstung, leichte Rüstung + Roßharnisch, schwere Rüstung, schwere Rüstung + Roßharnisch (Armor)
 * Hochelfen|Trooper|Schwertmeister von Hoeth|46811|Schwertmeister
   * Option: None, Schild (Shield)
 * Hochelfen|Trooper|12467|Schwertmeister von Hoeth Standartenträger|47438|Schwertmeister Standartenträger
