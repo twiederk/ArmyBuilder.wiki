@@ -1,4 +1,5 @@
 # Data conversion
+## Equipment Slots
 * Points of Eltharion and Ellyrianische Grenzreiter doesn't match old and new points
 * Trianoc Streitwagne doesn't support Roßharnisch as equipment option
 * Rules of cleaning up slots
@@ -9,15 +10,28 @@
     * Import data (number of magic items) from client.accdb
   * Standard bearer and musician are missing equipment and mount
 
-# Options of high elf army list
-## Trooper
-* Hochelfen|Trooper|11907|Schattenkrieger|46817|Schattenkrieger
-  * Option: None, leichte Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12473|Schattenkrieger Standartenträger|47444|Schattenkrieger Standartenträger
-  * Option: None, leichte Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
-* Hochelfen|Trooper|12592|Schattenkrieger Musiker|47563|Schattenkrieger Musiker
-  * Option: None, leichte Rüstung (Armor)
-  * Option: Bogen, Langbogen (RangedWeapon)
+## Slot Selection
+* Slots must be editable
+* Item class of Slot must fit
+* If an option is completly new a new slot must be created
+* If an option adds an item to an already existing item, the Slot is used
+  * The existing item must also be added to slot selection
+
+
+
+# SQL statements
+```
+-- select slots of single model/equipment
+SELECT s.id AS slot_id, i.id AS item_id, i.name FROM slot s LEFT JOIN item i ON s.item_id = i.id WHERE s.single_model_id = 47563;
+
+-- select slot_selection of slot 
+SELECT * FROM slot_selection WHERE slot_id = 4880;
+
+-- id|single_model_id|item_id|editable|magic|item_class_id
+INSERT INTO slot VALUES(4884,46726,60,1,0,4);
+
+-- id|slot_id|item_id
+INSERT INTO slot_selection VALUES(105, 4884, 60);
+```
+
 
