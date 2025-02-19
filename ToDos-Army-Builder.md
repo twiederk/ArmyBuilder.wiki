@@ -7,7 +7,7 @@
 
 ## Technical
 * ✅ Load slot.selection from database
-* Add equipment options of high elf army list
+* ✅ Add equipment options of high elf army list
 * Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
 * Separate Repositories for ArmyList, Army and Equipment
 
