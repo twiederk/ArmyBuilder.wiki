@@ -89,5 +89,7 @@
 * Add database versioning framework
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * Check and fix equipment of all armies
-* Check and fix options of all armies
+  * Bretonnen, Chaos, Horden des Chaos, Chaoszwerge, Dämonen, Dunkelelfen, Echsenmenschen, Imperium, Orks & Goblins, Skaven, Biestmenschen, Untote, Waldelfen, Zwerge
+* Check and fix equipment options of all armies
+  * Bretonnen, Chaos, Horden des Chaos, Chaoszwerge, Dämonen, Dunkelelfen, Echsenmenschen, Imperium, Orks & Goblins, Skaven, Biestmenschen, Untote, Waldelfen, Zwerge
 * Add ArmyList enum to simplify SQL statements and ORM mapping
