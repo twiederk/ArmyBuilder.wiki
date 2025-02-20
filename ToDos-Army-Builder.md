@@ -19,7 +19,7 @@
 * Delete army_slot_selection when deleting army, unit, main_model
 * Read army_slot_selection in ArmyEquipment
 * Simplify `SlotItem` in `ArmyBuilderRepositorySqlite`
-* Fix unit tests
+
 
 
 # Ideas
