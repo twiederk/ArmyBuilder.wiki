@@ -20,8 +20,6 @@
 * Read army_slot_selection in ArmyEquipment
 * Simplify `SlotItem` in `ArmyBuilderRepositorySqlite`
 * Fix unit tests
-* Update validation sql statements
-
 
 
 # Ideas
