@@ -100,7 +100,7 @@ SELECT al.name, ac.category, mm.name, mm.points, sm.name, p.movement, p.weapon_s
 
 
 -- display all army_* tables
-SELECT * FROM army; SELECT * FROM army_unit; SELECT * FROM army_main_model; SELECT * FROM army_single_model; SELECT * FROM army_slot;
+SELECT * FROM army; SELECT * FROM army_unit; SELECT * FROM army_main_model; SELECT * FROM army_single_model; SELECT * FROM army_slot; SELECT * FROM army_slot_selection;
 
 -- display all armies
 SELECT * FROM army;
