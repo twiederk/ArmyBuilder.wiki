@@ -14,11 +14,9 @@
 
 
 # To-Dos
-* Insert into army_slot_selection in AddMainModel* methods
-  * Only slots with are editable and not magic
+* Read army_slot_selection in ArmyEquipment
 * Delete army_slot_selection when deleting army, unit, main_model
 * Update [example armies](https://github.com/twiederk/ArmyBuilder/wiki/Example-Army-1)
-* Read army_slot_selection in ArmyEquipment
 * Simplify `SlotItem` in `ArmyBuilderRepositorySqlite`
 
 
