@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Update [example armies](https://github.com/twiederk/ArmyBuilder/wiki/Example-Army-1)
 * Simplify `SlotItem` in `ArmyBuilderRepositorySqlite`
 
 
