@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Support adding specific equipment to trooper (equipment options)
+* ✅ Support adding specific equipment to trooper (equipment options)
 * Bug: Points of character models get duplicated when put on mount
 
 
@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Simplify `SlotItem` in `ArmyBuilderRepositorySqlite`
 
 
 
