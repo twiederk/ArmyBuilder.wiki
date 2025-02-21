@@ -4,7 +4,7 @@
 * ✅ Print army on PDF
 * ✅ Support equipment
 * ✅ Support adding mount/monster to character
-* Support adding specific equipment to trooper (equipment options)
+* ✅ Support adding specific equipment to trooper (equipment options)
 * Display Standard Bearer and Musician without profile
 * Support update of application without overwriting database (database versioning)
 
