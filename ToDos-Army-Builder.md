@@ -1,15 +1,11 @@
 # Requirements
 ## Business
-* ✅ Support adding specific equipment to trooper (equipment options)
-* ✅ Bug: Points of character models get duplicated when put on mount
+* Print Standard Bearer and Musician without profile
 
 
 
 ## Technical
-* ✅ Load slot.selection from database
-* ✅ Add equipment options of high elf army list
-* ✅ Move ArmyExample1 from ArmyBuilder project to ArmyBuilder.Test project
-* ✅ Separate Repositories for ArmyList, Army and Equipment
+* Support update of application without overwriting database (database versioning)
 
 
 
