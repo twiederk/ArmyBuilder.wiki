@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Read army_slot_selection in ArmyEquipment
 * Delete army_slot_selection when deleting army, unit, main_model
 * Update [example armies](https://github.com/twiederk/ArmyBuilder/wiki/Example-Army-1)
 * Simplify `SlotItem` in `ArmyBuilderRepositorySqlite`
