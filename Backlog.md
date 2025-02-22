@@ -21,9 +21,6 @@
 * Add army validation rules
   * Check army points
   * Check number of magic items per single model
-* Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
-* None item should be displayed on top of selectabel items list
-* In selectable items display non-magical items before magical items
 * Cache SelectableItems
 * Bug: Handle exception when temp_army.pdf is already in use
 * Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
