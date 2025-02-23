@@ -1,9 +1,9 @@
 # Requirements
 ## Business
 * ✅ Character models should not offer buttons to increase count of main model
+* ✅ None item should be displayed on top of selectabel items list
+* ✅ In selectable items display non-magical items before magical items
 * Print Standard Bearer and Musician without profile
-* None item should be displayed on top of selectabel items list
-* In selectable items display non-magical items before magical items
 * Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
 
 
