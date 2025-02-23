@@ -19,7 +19,9 @@
 
 
 # Ideas
-
+* Replace main model of Musician and Standard Bearer
+  * Normal Trooper gets slot for instrument and standard
+  * Normal main model gets property (bool) musician and standard bearer. They can be used as checkboxes to add musician and standard bearer
 
 
 # Know-How
