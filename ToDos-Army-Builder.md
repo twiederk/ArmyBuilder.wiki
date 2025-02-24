@@ -14,6 +14,7 @@
 
 
 # To-Dos
+* Crash when adding main model to army using double click
 
 
 
