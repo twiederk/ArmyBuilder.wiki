@@ -10,7 +10,7 @@
 ## Technical
 * Checkout https://www.sqliteexpert.com/
 * Create class ArmyList to wrap List<MainModel>
-* Test: Delete unit from army and check if ArmyTree is displayed properly
+* ✅ Test: Delete unit from army and check if ArmyTree is displayed properly
 
 
 # To-Dos
