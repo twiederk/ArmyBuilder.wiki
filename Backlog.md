@@ -9,17 +9,12 @@
 
 
 # Domain
-* Replace main model of Musician and Standard Bearer
-  * Normal Trooper gets slot for instrument and standard
-  * Normal main model gets property (bool) musician and standard bearer. They can be used as checkboxes to add musician and standard bearer
 * Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
 * Add standard: Banner von Caledor
 * Add naming convention for profile names
 * Add property SingleModel.Count. This allows main models with more than one single model of the same type, like a crew of a war machine.
 * Add strength and damage to MeleeWeapon
 * Remove MainModel.OldPoints and MainModel.NewPoints
-* Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
-* Create class ArmyList to wrap List<MainModel>
 * Separate ArmyLoader from ArmyListLoader. Use inheritance to reuse shared code.
 * Separate Repositories for ArmyList, Army and Equipment
 * Movement of mount/horse is decreased by carried armor
