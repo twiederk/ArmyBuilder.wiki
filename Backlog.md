@@ -5,9 +5,14 @@
 * ✅ Support equipment
 * ✅ Support adding mount/monster to character
 * ✅ Support adding specific equipment to trooper (equipment options)
-* Support update of application without overwriting database (database versioning)
+* ✅ Support update of application without overwriting database (database versioning)
+
 
 # Domain
+* Replace main model of Musician and Standard Bearer
+  * Normal Trooper gets slot for instrument and standard
+  * Normal main model gets property (bool) musician and standard bearer. They can be used as checkboxes to add musician and standard bearer
+* Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
 * Add standard: Banner von Caledor
 * Add naming convention for profile names
 * Add property SingleModel.Count. This allows main models with more than one single model of the same type, like a crew of a war machine.
@@ -70,6 +75,7 @@
 
 
 # ArmyPrint
+* Print Standard Bearer and Musician without profile
 * Add margin to display of equipment
 * Add margin to display of next main model in unit
 * Page break should be between units
