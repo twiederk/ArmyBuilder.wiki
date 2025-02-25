@@ -22,7 +22,6 @@
   * Check army points
   * Check number of magic items per single model
 * Cache SelectableItems
-* Bug: Handle exception when temp_army.pdf is already in use
 * Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 * Army should contain `date of creation`, `date of last update` and `number of battles won and lost`
 
@@ -70,6 +69,7 @@
 
 
 # ArmyPrint
+* Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
 * Print Standard Bearer and Musician without profile
 * Add margin to display of equipment
 * Add margin to display of next main model in unit
