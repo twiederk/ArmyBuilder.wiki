@@ -3,24 +3,21 @@
 * ✅ Character models should not offer buttons to increase count of main model
 * ✅ None item should be displayed on top of selectabel items list
 * ✅ In selectable items display non-magical items before magical items
-* Print Standard Bearer and Musician without profile
-* Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
 
 
 
 ## Technical
-* Support update of application without overwriting database (database versioning)
+* ✅ Support update of application without overwriting database (database versioning)
 
 
 
 # To-Dos
-* Configure ClickOnce
-  * remove armybuilder.db
-  * add scripts to assembly or filesystem
 
 
 
 # Ideas
+* Print Standard Bearer and Musician without profile
+* Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
 * Replace main model of Musician and Standard Bearer
   * Normal Trooper gets slot for instrument and standard
   * Normal main model gets property (bool) musician and standard bearer. They can be used as checkboxes to add musician and standard bearer
