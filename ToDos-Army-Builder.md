@@ -4,6 +4,7 @@
 
 
 ## Technical
+* Checkout https://www.sqliteexpert.com/
 
 
 
