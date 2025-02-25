@@ -81,8 +81,9 @@
 
 
 # Database
+* Trianoc Streitwagen is missing 2nd Elfenroß
+* Repetier Speerschleuder is missing 2nd crew member
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
-* Add database versioning framework
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * Check and fix equipment of all armies
   * Bretonnen, Chaos, Horden des Chaos, Chaoszwerge, Dämonen, Dunkelelfen, Echsenmenschen, Imperium, Orks & Goblins, Skaven, Biestmenschen, Untote, Waldelfen, Zwerge
