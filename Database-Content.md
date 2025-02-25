@@ -1,7 +1,7 @@
 # Data conversion
 ## Equipment Slots
 * Points of Eltharion and Ellyrianische Grenzreiter doesn't match old and new points
-* Trianoc Streitwagne doesn't support Roßharnisch as equipment option
+* Trianoc Streitwagen doesn't support Roßharnisch as equipment option
 * Rules of cleaning up slots
   * Slots of special characters containing items should have editable = false
   * Slots of special characters containing None item should be deleted
