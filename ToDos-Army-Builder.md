@@ -14,7 +14,22 @@
 
 
 # To-Dos
+## add new feature
+* Add property StandardBearer and Musician to MainModel
+* Update MainModel.TotalPoints() and Points() to include StandardBearer and Musician (TDD)
+* Add checkboxes for standard bearer and musician from to MainModelTreeView for Trooper
+* MainModel.Clone must clone standard bearer and musician
+* Add columns standard bearer and musician to main_model and army_main_model
+* Add column standard bearer and musician from to sql statements in Repositories
+* Add slot for standard bearer and musician to equipment of trooper
 
+## remove old feature
+* Remove StandardBearer and Musician from SingleModel.TotalPoints 
+* Remove property StandardBearer and Musician from SingleModel
+* Remove column standard bearer and musician from from sql statements in Repositories
+* Remove column standard bearer and musician from single_model and army_single_model
+* Delete all single models of standard bearer and musician
+* Delete all main models of standard bearer and musician
 
 
 # Ideas
