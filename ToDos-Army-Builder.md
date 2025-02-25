@@ -14,11 +14,6 @@
 
 
 # To-Dos
-* Test
-  * Add own army
-  * Create new script (0004_add_data.sql)
-  * Check new script is executed and appears in journal table
-  * Check if own army still exits after update
 * Configure ClickOnce
   * remove armybuilder.db
   * add scripts to assembly or filesystem
