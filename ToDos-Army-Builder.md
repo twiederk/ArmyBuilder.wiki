@@ -3,6 +3,7 @@
 * Replace main model of Musician and Standard Bearer
   * Normal Trooper gets slot for instrument and standard
   * Normal main model gets property (bool) musician and standard bearer. They can be used as checkboxes to add musician and standard bearer
+* Bug: Handle exception when temp_army.pdf is already in use
 
 
 
