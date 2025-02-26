@@ -17,6 +17,21 @@
 ## add new feature
 * Add property StandardBearer and Musician to MainModel
 * Update MainModel.TotalPoints() and Points() to include StandardBearer and Musician (TDD)
+  * SingleModel
+    * GetTrooperPoints()
+      * Profile.Points + Equipment.NonMagicalItems()
+    * GetMagiItemPoints()
+      * Equipment.MagicalItems()
+   * MainModel
+     * CharacterTotalPoints()
+       * foreach(sm.TrooperPoints) * mm.count + foreach(sm.MagicItemPoints)
+     * TrooperTotalPoints()
+       * sm.TrooperPoints * mm.count + (sm.TrooperPoints  * 2) + (sm.TrooperPoints  * 2) + sm.MagicItemPoints
+     * WarMachineTotalPoints()
+       * sm.TrooperPoints * mm.count + sm.MagicItemPoints
+     * MonsterTotalPoints()
+       * sm.TrooperPoints * mm.count + sm.MagicItemPoints
+   * Is reference to MainModel still needed?
 * Add checkboxes for standard bearer and musician from to MainModelTreeView for Trooper
 * MainModel.Clone must clone standard bearer and musician
 * Add columns standard bearer and musician to main_model and army_main_model
