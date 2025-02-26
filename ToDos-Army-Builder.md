@@ -32,27 +32,27 @@
      * MonsterTotalPoints()
        * sm.TrooperPoints * mm.count + sm.MagicItemPoints
    * Test
-     * Character with magic item
+     * ✅ Character with magic item
        * General (Profile: 160)
        * Shield (1), light Armor (2)
        * Magic Sword (50)
        * => 213
-     * Character on mount and magic item
+     * ✅ Character on mount and magic item
        * General (Profile: 160)
        * Shield (1), light Armor (2)
        * Elfenroß (3)
        * Magic Sword (50)
        * => 216
-     * Trooper
+     * ✅ Trooper
        * 10 x Spearman (Profile: 10)
        * Spear (1), light Armor (2)
        * => 130
-     * Trooper with Musician
+     * ✅ Trooper with Musician
        * 10 x Spearman (Profile: 10)
        * Spear (1), light Armor (2)
        * Musician (26)
        * => 156
-     * Trooper with Musician and magic item
+     * ✅ Trooper with Musician and magic item
        * 10 x Spearman (Profile: 10)
        * Spear (1), light Armor (2)
        * Musician (26)
