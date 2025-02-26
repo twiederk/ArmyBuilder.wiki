@@ -15,7 +15,6 @@
 
 # To-Dos
 ## add new feature
-* Is reference to MainModel still needed?
 * Add checkboxes for standard bearer and musician from to MainModelTreeView for Trooper
 * MainModel.Clone must clone standard bearer and musician
 * Add columns standard bearer and musician to main_model and army_main_model
@@ -23,7 +22,6 @@
 * Add slot for standard bearer and musician to equipment of trooper
 
 ## remove old feature
-* Remove StandardBearer and Musician from SingleModel.TotalPoints 
 * Remove property StandardBearer and Musician from SingleModel
 * Remove column standard bearer and musician from from sql statements in Repositories
 * Remove column standard bearer and musician from single_model and army_single_model
