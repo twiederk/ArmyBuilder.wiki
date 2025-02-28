@@ -16,15 +16,13 @@
 # To-Dos
 ## add new feature
 * Add slot for standard bearer and musician to equipment of trooper
-* Exectute statements to delete all musicians and standard bearer from database
-* Update insert statements of main_model, single_model, slot and slot_selection
+
 
 ## remove old feature
 * Remove property StandardBearer and Musician from SingleModel
 * Remove column standard bearer and musician from from sql statements in Repositories
 * Remove column standard bearer and musician from single_model and army_single_model
-* Delete all single models of standard bearer and musician
-* Delete all main models of standard bearer and musician
+
 
 ## final
 * Update verification SQL statements
