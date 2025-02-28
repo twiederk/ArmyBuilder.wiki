@@ -1,8 +1,6 @@
 # Requirements
 ## Business
-* Replace main model of Musician and Standard Bearer
-  * Normal Trooper gets slot for instrument and standard
-  * Normal main model gets property (bool) musician and standard bearer. They can be used as checkboxes to add musician and standard bearer
+* ✅ Replace main model of Musician and Standard Bearer
 * ✅ Bug: Handle exception when temp_army.pdf is already in use
 
 
@@ -15,7 +13,8 @@
 
 # To-Dos
 * Recreate example armies and update 0003_army.sql
-* Update verification SQL statements
+
+
 
 # Ideas
 
