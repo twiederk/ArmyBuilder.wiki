@@ -15,15 +15,12 @@
 
 # To-Dos
 ## add new feature
-* Fix count of example armies
-* Use statement to delete all musicians and standard bearer from database
-* Update insert statements of main_model, single_model, slot and slot_selection
-* Remove out commented tests in MainModelTest and SingleModelTest
-* Add checkboxes for standard bearer and musician from to MainModelTreeView for Trooper
-* MainModel.Clone must clone standard bearer and musician
-* Add columns standard bearer and musician to main_model and army_main_model
 * Add column standard bearer and musician from to sql statements in Repositories
 * Add slot for standard bearer and musician to equipment of trooper
+* Use statement to delete all musicians and standard bearer from database
+* Update insert statements of main_model, single_model, slot and slot_selection
+* Add checkboxes for standard bearer and musician from to MainModelTreeView for Trooper
+* MainModel.Clone must clone standard bearer and musician
 
 ## remove old feature
 * Remove property StandardBearer and Musician from SingleModel
