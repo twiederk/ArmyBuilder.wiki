@@ -25,6 +25,7 @@
 
 
 ## final
+* Recreate example armies and update 0003_army.sql
 * Update verification SQL statements
 
 # Ideas
