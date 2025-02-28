@@ -52,11 +52,11 @@ SELECT COUNT(*) FROM item_class;
 SELECT COUNT(*) FROM movement_type;
 -- => 2
 SELECT count(*) FROM profile;
--- => 829
+-- => 633
 SELECT count(*) FROM main_model;
--- => 1092
+-- => 852
 SELECT count(*) FROM single_model;
--- => 1245
+-- => 998
 SELECT count(*) FROM melee_weapon;
 -- => 201
 SELECT count(*) FROM ranged_weapon;
@@ -74,9 +74,9 @@ SELECT count(*) FROM misc;
 SELECT (SELECT COUNT(*) FROM melee_weapon) + (SELECT COUNT(*) FROM ranged_weapon) + (SELECT COUNT(*) FROM armor) + (SELECT COUNT(*) FROM shield) + (SELECT COUNT(*) FROM standard) + (SELECT COUNT(*) FROM instrument) + (SELECT COUNT(*) FROM misc) AS total_count;
 -- => 448
 SELECT COUNT(*) FROM slot;
--- => 2471
+-- => 2173
 SELECT COUNT(*) FROM slot_selection;
--- => 106
+-- => 46
 ```
 
 ## Select statements
