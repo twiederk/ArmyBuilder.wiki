@@ -12,6 +12,7 @@
 
 
 # To-Dos
+* Print Standard Bearer and Musician
 * Recreate example armies and update 0003_army.sql
 
 
