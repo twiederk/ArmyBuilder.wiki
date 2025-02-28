@@ -16,7 +16,7 @@
 # To-Dos
 ## add new feature
 * Add slot for standard bearer and musician to equipment of trooper
-* Use statement to delete all musicians and standard bearer from database
+* Exectute statements to delete all musicians and standard bearer from database
 * Update insert statements of main_model, single_model, slot and slot_selection
 * Add checkboxes for standard bearer and musician from to MainModelTreeView for Trooper
 * MainModel.Clone must clone standard bearer and musician
