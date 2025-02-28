@@ -15,6 +15,13 @@
 
 # To-Dos
 ## add new feature
+* Fix example armies
+  * Remove main models with suffix Musiker or Standartenträger
+    * Remove connected single models
+      * Remove connected slots
+        * Remove connected slot selections
+  * Use statement to delete all musicians and standard bearer from database
+  * Update insert statements of main_model, single_model, slot and slot_selection
 * Add checkboxes for standard bearer and musician from to MainModelTreeView for Trooper
 * MainModel.Clone must clone standard bearer and musician
 * Add columns standard bearer and musician to main_model and army_main_model
