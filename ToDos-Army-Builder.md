@@ -14,10 +14,6 @@
 
 
 # To-Dos
-## add new feature
-* Add slot for standard bearer and musician to equipment of trooper
-
-
 ## remove old feature
 * Remove property StandardBearer and Musician from SingleModel
 * Remove column standard bearer and musician from from sql statements in Repositories
