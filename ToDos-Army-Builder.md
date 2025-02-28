@@ -28,6 +28,8 @@
 * Delete all main models of standard bearer and musician
 
 
+* Update verification SQL statements
+
 # Ideas
 
 
