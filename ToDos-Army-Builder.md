@@ -15,8 +15,6 @@
 
 # To-Dos
 ## add new feature
-* Add checkboxes for standard bearer and musician from to MainModelTreeView for Trooper
-  * Update table army_main_model when standard bearer or musician is changed
 * MainModel.Clone must clone standard bearer and musician
 * Add slot for standard bearer and musician to equipment of trooper
 * Exectute statements to delete all musicians and standard bearer from database
