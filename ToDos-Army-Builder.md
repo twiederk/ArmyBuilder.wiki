@@ -14,11 +14,6 @@
 
 
 # To-Dos
-## remove old feature
-* Remove column standard bearer and musician from single_model and army_single_model
-
-
-## final
 * Recreate example armies and update 0003_army.sql
 * Update verification SQL statements
 
