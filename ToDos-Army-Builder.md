@@ -15,8 +15,6 @@
 
 # To-Dos
 ## remove old feature
-* Remove property StandardBearer and Musician from SingleModel
-* Remove column standard bearer and musician from from sql statements in Repositories
 * Remove column standard bearer and musician from single_model and army_single_model
 
 
