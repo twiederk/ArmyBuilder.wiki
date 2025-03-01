@@ -12,13 +12,11 @@
 
 
 # To-Dos
-* Print Standard Bearer and Musician
-* Bug: Points of horse of mounted trooper are duplicated
-* Recreate example armies and update 0003_army.sql
 
 
 
 # Ideas
+* Recreate example armies and update 0003_army.sql
 
 
 
