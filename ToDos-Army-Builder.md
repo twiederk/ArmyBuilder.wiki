@@ -15,8 +15,6 @@
 
 
 # To-Dos
-* Add column count to table single_model and army_single_model
-  * Update 0003_army.sql
 * Update SQL statements in ArmyList- and ArmyRepository
   * to read column
   * to update column
