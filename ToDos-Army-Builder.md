@@ -15,12 +15,7 @@
 
 
 # To-Dos
-* Add property SingleModel.count
-* Add unit tests for organ cannon and chariot
-* Update MainModel.Clone() to copy count property
 * Add column count to table single_model and army_single_model
-  * Update 0001_schema.sql
-  * Update 0002_data.sql
   * Update 0003_army.sql
 * Update SQL statements in ArmyList- and ArmyRepository
   * to read column
