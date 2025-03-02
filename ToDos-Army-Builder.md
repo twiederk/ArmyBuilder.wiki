@@ -30,6 +30,7 @@
 
 
 # Ideas
+* Display message when selecting an army list with missing profile points and equipment
 
 
 
