@@ -6,19 +6,15 @@
 
 
 ## Technical
-* Add property SingleModel.Count. This allows main models with more than one single model of the same type, like a crew of a war machine.
-  * Trianoc Streitwagen is missing 2nd Elfenroß
-  * Repetier Speerschleuder is missing 2nd crew member
+* ✅ Add property SingleModel.Count. This allows main models with more than one single model of the same type, like a crew of a war machine.
+  * ✅ Trianoc Streitwagen is missing 2nd Elfenroß
+  * ✅ Repetier Speerschleuder is missing 2nd crew member
 * Add naming convention for profile names
 * Recreate example armies and update 0003_army.sql
 
 
 
 # To-Dos
-* Update count in single_model for war machines of high elf army list
-* Update profile points of war machines of high elf army list
-* Check old and new points in GUI (ArmyView)
-* Update count in army_single_model for war machines of army_single_model 
 
 
 
