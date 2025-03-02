@@ -15,9 +15,6 @@
 
 
 # To-Dos
-* Update SQL statements in ArmyList- and ArmyRepository
-  * to read column
-  * to update column
 * Update count in single_model for war machines of high elf army list
 * Update profile points of war machines of high elf army list
 * Check old and new points in GUI (ArmyView)
