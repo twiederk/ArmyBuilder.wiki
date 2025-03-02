@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Display profile.points next to single model name in profile table
+* ✅ Display profile.points next to single model name in profile table
 * ✅ Removed headline "Ausrüstung" from ArmyTree
 
 
