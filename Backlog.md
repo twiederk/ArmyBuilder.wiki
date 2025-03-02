@@ -11,10 +11,9 @@
 
 
 # Domain
+* Add methods to return all army categories and all kind of items to ArmyList class
 * Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
 * Add standard: Banner von Caledor
-* Add naming convention for profile names
-* Add property SingleModel.Count. This allows main models with more than one single model of the same type, like a crew of a war machine.
 * Add strength and damage to MeleeWeapon
 * Remove MainModel.OldPoints and MainModel.NewPoints
 * Separate ArmyLoader from ArmyListLoader. Use inheritance to reuse shared code.
@@ -35,8 +34,10 @@
 * Add preferences menu
 * Replace Labels with TextBoxes
 
+
 ## StartView
 * Create colored bar to the left containing New icon to create new army
+
 
 ## ArmyView
 * Display profile values of zero with dash
@@ -45,8 +46,6 @@
 * Display Lanze: <Str + 2>/<Str>
 * Add filter to only display main models of army list where real tin models are owned
 * Support mouse wheel to scroll in ArmyTreeView
-* Display profile.points next to single model name in profile table
-* Display total points of equipment
 * Display items in different foreground color
 * Display ArmyCategoryPoints
 * Allow multi selection in list boxes, so musician and standard bearer can be dropped together on a unit
@@ -83,8 +82,7 @@
 
 
 # Database
-* Trianoc Streitwagen is missing 2nd Elfenroß
-* Repetier Speerschleuder is missing 2nd crew member
+* Checkout https://www.sqliteexpert.com/
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * Check and fix equipment of all armies
