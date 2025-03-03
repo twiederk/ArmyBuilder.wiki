@@ -1,11 +1,14 @@
 # Data conversion
-## Equipment Slots
-### High Elves
-* Points of Eltharion and Ellyrianische Grenzreiter doesn't match old and new points
-* Points of Schwertmeister, Weiße Löwen and Schattenkrieger are fixed by using special equipment (Zweihänder von Hoeth (3), Löwenumhang (1), Schattenumhang (1))
-* Trianoc Streitwagen doesn't support Roßharnisch as equipment option
 
-### Common
+## Profiles
+
+```
+-- All profiles of army list
+SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id, mm.name as main_model_name, sm.id as single_model_id, sm.name as single_model_name, p.id as profile_id, p.name AS profile_name, p.points as profile_points FROM army_list al LEFT JOIN main_model mm ON mm.army_list_id = al.id LEFT JOIN single_model sm ON sm.main_model_id = mm.id LEFT JOIN profile p ON sm.profile_id = p.id WHERE al.id = 14;
+```
+Copy to Excel and set profile names
+
+## Slot
 * Rules of cleaning up slots
   * Slots of special characters containing items should have editable = false
   * Slots of special characters containing None item should be deleted
@@ -38,4 +41,9 @@ INSERT INTO slot VALUES(4884,46726,60,1,0,4);
 INSERT INTO slot_selection VALUES(105, 4884, 60);
 ```
 
+# Army Lists
+## High Elves
+* Points of Eltharion and Ellyrianische Grenzreiter doesn't match old and new points
+* Points of Schwertmeister, Weiße Löwen and Schattenkrieger are fixed by using special equipment (Zweihänder von Hoeth (3), Löwenumhang (1), Schattenumhang (1))
+* Trianoc Streitwagen doesn't support Roßharnisch as equipment option
 
