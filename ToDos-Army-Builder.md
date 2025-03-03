@@ -1,8 +1,10 @@
 # Requirements
 ## Business
+### Dwarven Army List
 * Check and fix profile points of dwarves
 * Check and fix equipment of dwarves
 * Check and fix equipment options of dwarves
+### Features
 * Add order of slots: MeleeWeapon, RangedWeapon, Shield, Armor, Standard, Instrument, Misc
 * Add standard: Banner von Caledor
 * Add strength and damage to MeleeWeapon
@@ -24,6 +26,7 @@
 
 
 # To-Dos
+* Update profile points
 
 
 
