@@ -1,11 +1,14 @@
 # SQLite
 ## Export
-* To export database
+* Export database
   * `sqlite3 your_database_name.db .dump > output.sql`
-* To export only the schema without data:
+* Export only the schema without data:
   * `sqlite3 your_database_name.db ".schema" > schema.sql`
-* To export a specific table:
+* Export a specific table:
   * `sqlite3 your_database_name.db ".dump table_name" > output.sql`
+* Export all tables with prefix `army`
+  * `sqlite3 armybuilder.db ".dump army% --data-only" > output.sql`
+
 
 ## Import
 ### Create and import
