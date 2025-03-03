@@ -11,7 +11,7 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
 * Set points
 * Create UPDATE statements using VERKETTEN function in Excel
 * Execute the UPDATE statements
-* Export profile table
+* Export profile table `sqlite3 ArmyBuilderTest.db ".dump profile" > output.sql`
 * Update 0002_data.sql with update profile
 * Compare Old: and New: per main model in ArmyBuilder application
 
