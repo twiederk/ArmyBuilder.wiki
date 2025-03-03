@@ -7,7 +7,7 @@
 * ✅ Support adding specific equipment to trooper (equipment options)
 * ✅ Support update of application without overwriting database (database versioning)
 * ✅ Replace implemenation of musician and standard bearer
-* Support count property of single model
+* ✅ Support count property of single model
 
 
 # Domain
