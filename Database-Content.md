@@ -6,7 +6,8 @@
 -- All profiles of army list
 SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id, mm.name as main_model_name, sm.id as single_model_id, sm.name as single_model_name, p.id as profile_id, p.name AS profile_name, p.points as profile_points FROM army_list al LEFT JOIN main_model mm ON mm.army_list_id = al.id LEFT JOIN single_model sm ON sm.main_model_id = mm.id LEFT JOIN profile p ON sm.profile_id = p.id WHERE al.id = 14;
 ```
-Copy to Excel and set profile names
+* Copy to Excel
+* Set profile names
 
 ## Slot
 * Rules of cleaning up slots
