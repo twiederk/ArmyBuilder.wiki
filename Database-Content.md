@@ -10,6 +10,9 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
 * Set [profile names](https://github.com/twiederk/ArmyBuilder/wiki/Guidelines#profile-names)
 * Set points
 * Create UPDATE statements using VERKETTEN function in Excel
+* Execute the UPDATE statements
+* Update 0002_data.sql with update profile
+* Compare Old: and New: per main model in ArmyBuilder application
 
 
 ## Slot
