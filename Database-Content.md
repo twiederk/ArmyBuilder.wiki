@@ -55,3 +55,10 @@ INSERT INTO slot_selection VALUES(105, 4884, 60);
 * Points of Schwertmeister, Weiße Löwen and Schattenkrieger are fixed by using special equipment (Zweihänder von Hoeth (3), Löwenumhang (1), Schattenumhang (1))
 * Trianoc Streitwagen doesn't support Roßharnisch as equipment option
 
+## Dwarven
+* Hochkönig Thorgrim Grollbart needs 4 Thronträger
+* Josef Bugman profile points doesn't match.
+  * Bugmans Bierkrug costs only 25 points instead of 50
+
+
+
