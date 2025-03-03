@@ -11,6 +11,7 @@
 
 
 # Domain
+* Add order of slots: MeleeWeapon, RangedWeapon, Shield, Armor, Standard, Instrument, Misc
 * Add methods to return all army categories and all kind of items to ArmyList class
 * Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
 * Add standard: Banner von Caledor
@@ -38,8 +39,16 @@
 ## StartView
 * Create colored bar to the left containing New icon to create new army
 
+## NewArmyView
+* Display message when selecting an army list with missing profile points and equipment
+
 
 ## ArmyView
+* Change order of main models in unit by moving the main models inside the unit
+* Remove display of count of character models
+* Remove empty columns of character models (increase and decrease buttons)
+* Display points of musician and standard bearer in ArmyTree
+* Add icon in menu to each menu option
 * Display profile values of zero with dash
 * Display MeleeWeapon Speer: <Str+1>/<Str>
 * Display Zweihändige Waffe: *<Str + 2>*
@@ -82,6 +91,7 @@
 
 
 # Database
+* Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
