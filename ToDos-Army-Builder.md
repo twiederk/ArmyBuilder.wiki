@@ -26,12 +26,11 @@
 
 
 # To-Dos
-* Update profile points
 * Hochkönig Thorgrim Grollbart needs 4 Thronträger
 * War machines need more crew members
 * Josef Bugman profile points doesn't match.
   * Bugmans Bierkrug costs only 25 points instead of 50
-
+* Avoid duplication of profiles
 
 
 
