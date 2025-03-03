@@ -1,7 +1,11 @@
 # Data conversion
 ## Equipment Slots
+### High Elves
 * Points of Eltharion and Ellyrianische Grenzreiter doesn't match old and new points
+* Points of Schwertmeister, Weiße Löwen and Schattenkrieger are fixed by using special equipment (Zweihänder von Hoeth (3), Löwenumhang (1), Schattenumhang (1))
 * Trianoc Streitwagen doesn't support Roßharnisch as equipment option
+
+### Common
 * Rules of cleaning up slots
   * Slots of special characters containing items should have editable = false
   * Slots of special characters containing None item should be deleted
