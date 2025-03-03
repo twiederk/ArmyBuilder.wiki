@@ -8,7 +8,16 @@
 * ✅ Support update of application without overwriting database (database versioning)
 * ✅ Replace implemenation of musician and standard bearer
 * ✅ Support count property of single model
-
+* Support main army lists
+  * ✅ High Elves
+  * Dwarves
+  * Orcs & Goblins
+  * Empire
+  * Dark Elves
+  * Chaos
+  * Skaven
+  * Undead
+  * Wood Elves
 
 # Domain
 * Add order of slots: MeleeWeapon, RangedWeapon, Shield, Armor, Standard, Instrument, Misc
