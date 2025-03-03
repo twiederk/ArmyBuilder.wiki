@@ -8,6 +8,9 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
 ```
 * Copy to Excel
 * Set [profile names](https://github.com/twiederk/ArmyBuilder/wiki/Guidelines#profile-names)
+* Set points
+* Create UPDATE statements using VERKETTEN function in Excel
+
 
 ## Slot
 * Rules of cleaning up slots
