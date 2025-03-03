@@ -14,6 +14,9 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
 * Export profile table `sqlite3 ArmyBuilderTest.db ".dump profile" > output.sql`
 * Update 0002_data.sql with update profile
 * Compare Old: and New: per main model in ArmyBuilder application
+  * Profile points of special characters are the difference between expected points and points of equipment
+  * Profile points of war machines needs update number of single models for the crew
+  * Profile points of monsters are the same a the expected points
 
 
 ## Slot
