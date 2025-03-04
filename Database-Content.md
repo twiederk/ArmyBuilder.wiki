@@ -2,6 +2,7 @@
 
 ## Profiles
 
+### Assign profile points
 ```
 -- All profiles of army list
 SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id, mm.name as main_model_name, sm.id as single_model_id, sm.name as single_model_name, p.id as profile_id, p.name AS profile_name, p.points as profile_points FROM army_list al LEFT JOIN main_model mm ON mm.army_list_id = al.id LEFT JOIN single_model sm ON sm.main_model_id = mm.id LEFT JOIN profile p ON sm.profile_id = p.id WHERE al.id = 14;
@@ -17,6 +18,14 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
   * Profile points of special characters are the difference between expected points and points of equipment
   * Profile points of war machines needs update number of single models for the crew
   * Profile points of monsters are the same a the expected points
+
+### Delete duplicates
+* Find all duplicate profiles: `SELECT name, count(*) as anz FROM profile GROUP BY name HAVING anz > 1;`
+* Choose one profile id: `SELECT id, name FROM profile WHERE name = 'Zwerge Basis';`
+  * => 11893
+* Update all single_models: `UPDATE single_model SET profile_id = 11893 WHERE profile_id IN (SELECT id FROM profile WHERE name = 'Zwerge Basis');`
+* Delete all other profiles except the one with the new id: `DELETE from profile WHERE name = 'Zwerge Basis' AND id <> 11893;`
+
 
 
 ## Slot
