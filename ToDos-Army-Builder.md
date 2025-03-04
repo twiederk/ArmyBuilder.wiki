@@ -2,7 +2,7 @@
 ## Business
 
 ### Dwarven Army List
-* ✅ Check and fix profile points of dwarves
+* ✅ Enter profile points of dwarves
 
 ### Features
 * ✅ Remove display of count of character models
