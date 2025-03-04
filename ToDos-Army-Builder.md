@@ -9,6 +9,7 @@
 ### Features
 * ✅ Remove display of count of character models
 * ✅ Remove empty columns of character models (increase and decrease buttons)
+* ✅ Display profile values of zero with dash
 * Add order of slots: MeleeWeapon, RangedWeapon, Shield, Armor, Standard, Instrument, Misc
 * Add standard: Banner von Caledor
 * Add strength and damage to MeleeWeapon
@@ -17,7 +18,6 @@
   * Display Lanze: `<Str + 2>/<Str>`
 * NewArmyView: Display message when selecting an army list with missing profile points and equipment
 * Display points of musician and standard bearer in ArmyTree
-* Display profile values of zero with dash
 * Print description of magic items at the end of army
 
 
