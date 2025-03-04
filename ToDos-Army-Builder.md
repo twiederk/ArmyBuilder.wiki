@@ -12,12 +12,12 @@
 * ✅ Display profile values of zero with dash
 * ✅ NewArmyView: Display message when selecting an army list with missing profile points and equipment
 * ✅ Add order of slots: MeleeWeapon, RangedWeapon, Shield, Armor, Standard, Instrument, Misc
+* ✅ Display points of musician and standard bearer in ArmyTree
 * Add standard: Banner von Caledor
 * Add strength and damage to MeleeWeapon
   * Display MeleeWeapon Speer: `<Str+1>/<Str>`
   * Display Zweihändige Waffe: `*<Str + 2>*`
   * Display Lanze: `<Str + 2>/<Str>`
-* Display points of musician and standard bearer in ArmyTree
 * Print description of magic items at the end of army
 
 
