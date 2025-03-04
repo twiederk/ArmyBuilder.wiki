@@ -27,7 +27,8 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
   * Update all single_models: `UPDATE single_model SET profile_id = 11893 WHERE profile_id IN (SELECT id FROM profile WHERE name = 'Zwerge Basis');`
   * Delete all other profiles except the one with the new id: `DELETE from profile WHERE name = 'Zwerge Basis' AND id <> 11893;`
 * After removing all duplicate profiles export single_model and profile table
-  * `sqlite3 ArmyBuilderTest.db ".dump single_model, profile --data-only" > output.sql`
+  * `sqlite3 ArmyBuilderTest.db ".dump single_model --data-only" > single_model.sql`
+  * `sqlite3 ArmyBuilderTest.db ".dump profile --data-only" > profile.sql`
 * Update `0002_data.sql` with exported data
 
 
