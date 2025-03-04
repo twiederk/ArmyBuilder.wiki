@@ -65,7 +65,7 @@ SELECT count(*) FROM melee_weapon;
 SELECT count(*) FROM ranged_weapon;
 -- => 21
 SELECT count(*) FROM armor;
--- => 63
+-- => 64
 SELECT count(*) FROM shield;
 -- => 17
 SELECT count(*) FROM standard;
@@ -75,7 +75,7 @@ SELECT count(*) FROM instrument;
 SELECT count(*) FROM misc;
 -- => 88
 SELECT (SELECT COUNT(*) FROM melee_weapon) + (SELECT COUNT(*) FROM ranged_weapon) + (SELECT COUNT(*) FROM armor) + (SELECT COUNT(*) FROM shield) + (SELECT COUNT(*) FROM standard) + (SELECT COUNT(*) FROM instrument) + (SELECT COUNT(*) FROM misc) AS total_count;
--- => 448
+-- => 449
 SELECT COUNT(*) FROM slot;
 -- => 2173
 SELECT COUNT(*) FROM slot_selection;
