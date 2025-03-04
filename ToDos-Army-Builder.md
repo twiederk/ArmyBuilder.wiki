@@ -26,7 +26,7 @@
 
 
 # To-Dos
-
+* Update expected results of SQL verification statements
 
 
 # Ideas
