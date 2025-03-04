@@ -21,10 +21,13 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
 
 ### Delete duplicates
 * Find all duplicate profiles: `SELECT name, count(*) as anz FROM profile GROUP BY name HAVING anz > 1;`
-* Choose one profile id: `SELECT id, name FROM profile WHERE name = 'Zwerge Basis';`
-  * => 11893
-* Update all single_models: `UPDATE single_model SET profile_id = 11893 WHERE profile_id IN (SELECT id FROM profile WHERE name = 'Zwerge Basis');`
-* Delete all other profiles except the one with the new id: `DELETE from profile WHERE name = 'Zwerge Basis' AND id <> 11893;`
+* For each duplicate profile:
+  * Choose one profile id: `SELECT id, name FROM profile WHERE name = 'Zwerge Basis';`
+    * => 11893
+  * Update all single_models: `UPDATE single_model SET profile_id = 11893 WHERE profile_id IN (SELECT id FROM profile WHERE name = 'Zwerge Basis');`
+  * Delete all other profiles except the one with the new id: `DELETE from profile WHERE name = 'Zwerge Basis' AND id <> 11893;`
+* After removing all duplicate profiles export single_model and profile table
+
 
 
 
