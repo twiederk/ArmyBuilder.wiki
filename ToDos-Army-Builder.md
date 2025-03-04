@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 ### Dwarven Army List
-* Check and fix profile points of dwarves
+* ✅ Check and fix profile points of dwarves
 * Check and fix equipment of dwarves
 * Check and fix equipment options of dwarves
 ### Features
@@ -26,9 +26,6 @@
 
 
 # To-Dos
-* Josef Bugman profile points doesn't match.
-  * Bugmans Bierkrug costs only 25 points instead of 50
-* Avoid duplication of profiles
 
 
 
