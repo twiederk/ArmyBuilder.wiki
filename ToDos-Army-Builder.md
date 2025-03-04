@@ -3,8 +3,6 @@
 
 ### Dwarven Army List
 * ✅ Check and fix profile points of dwarves
-* Check and fix equipment of dwarves
-* Check and fix equipment options of dwarves
 
 ### Features
 * ✅ Remove display of count of character models
@@ -13,13 +11,17 @@
 * ✅ NewArmyView: Display message when selecting an army list with missing profile points and equipment
 * ✅ Add order of slots: MeleeWeapon, RangedWeapon, Shield, Armor, Standard, Instrument, Misc
 * ✅ Display points of musician and standard bearer in ArmyTree
+* ✅ Print description of magic items at the end of army
 * Add standard: Banner von Caledor
 * Add strength and damage to MeleeWeapon
-  * Display MeleeWeapon Speer: `<Str+1>/<Str>`
+  * Display Handwaffe: `<Str>`
   * Display Zweihändige Waffe: `*<Str + 2>*`
+  * Display Flegel: `<Str+2>/<Str>`
+  * Display Hellebarde: `<Str+1>/<Str>`
+  * Display Speer: `<Str+1>/<Str>` only for riders!!!
   * Display Lanze: `<Str + 2>/<Str>`
-* Print description of magic items at the end of army
-
+  * Display Zweihänder von Hoeth: `<Str + 2>`
+ 
 
 
 ## Technical
@@ -31,7 +33,11 @@
 * Update expected results of SQL verification statements
 
 
+
 # Ideas
+* Display Zweite Handwaffe `<Att>+1`
+* Check and fix equipment of dwarves
+* Check and fix equipment options of dwarves
 
 
 
