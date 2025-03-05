@@ -45,7 +45,12 @@
 
 
 # To-Dos
-* https://www.questpdf.com/api-reference/prevent-page-break.html
+* Create tests for Melee Weapon 
+* Create tests for single model
+* Add column strength to melee_weapon table
+* Insert strength to new column
+* Update EquipmentRepository (tests)
+
 
 
 # Ideas
