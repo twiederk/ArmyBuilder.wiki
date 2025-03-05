@@ -31,7 +31,7 @@
 
 
 ### Print
-* Add margin to display of equipment
+* ✅ Add margin to display of equipment
 * ✅ Add padding to display of next main model in unit
 * Page break should be between units
 
