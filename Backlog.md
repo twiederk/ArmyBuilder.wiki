@@ -9,15 +9,8 @@
 * ✅ Replace implemenation of musician and standard bearer
 * ✅ Support count property of single model
 * Support main army lists
-  * ✅ High Elves
-  * Dwarves
-  * Orcs & Goblins
-  * Empire
-  * Dark Elves
-  * Chaos
-  * Skaven
-  * Undead
-  * Wood Elves
+|Army List|Points|Equip|Options|
+|:--------|-----:|----:|------:|
 
 # Domain
 * Add methods to return all army categories and all kind of items to ArmyList class
