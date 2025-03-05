@@ -12,20 +12,10 @@
 * ✅ Add order of slots: MeleeWeapon, RangedWeapon, Shield, Armor, Standard, Instrument, Misc
 * ✅ Display points of musician and standard bearer in ArmyTree
 * ✅ Print description of magic items at the end of army
-* Add standard: Banner von Caledor
-* Add strength and damage to MeleeWeapon
-  * Display Handwaffe: `<Str>`
-  * Display Zweihändige Waffe: `*<Str + 2>*`
-  * Display Flegel: `<Str+2>/<Str>`
-  * Display Hellebarde: `<Str+1>/<Str>`
-  * Display Speer: `<Str+1>/<Str>` only for riders!!!
-  * Display Lanze: `<Str + 2>/<Str>`
-  * Display Zweihänder von Hoeth: `<Str + 2>`
  
 
 
 ## Technical
-* Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 
 
 
@@ -38,6 +28,16 @@
 * Display Zweite Handwaffe `<Att>+1`
 * Check and fix equipment of dwarves
 * Check and fix equipment options of dwarves
+* Add standard: Banner von Caledor
+* Add strength and damage to MeleeWeapon
+  * Display Handwaffe: `<Str>`
+  * Display Zweihändige Waffe: `*<Str + 2>*`
+  * Display Flegel: `<Str+2>/<Str>`
+  * Display Hellebarde: `<Str+1>/<Str>`
+  * Display Speer: `<Str+1>/<Str>` only for riders!!!
+  * Display Lanze: `<Str + 2>/<Str>`
+  * Display Zweihänder von Hoeth: `<Str + 2>`
+* Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
 
 
 
