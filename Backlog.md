@@ -23,6 +23,7 @@
 |Wood Elves||||
 
 # Domain
+* Update dependencies using Visual Studio
 * Add methods to return all army categories and all kind of items to ArmyList class
 * Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
 * Remove MainModel.OldPoints and MainModel.NewPoints
