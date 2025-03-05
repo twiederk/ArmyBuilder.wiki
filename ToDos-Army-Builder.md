@@ -1,5 +1,6 @@
 # Requirements
 ## Business
+### Army Lists
 * Add profile points to army lists
   * Orcs & Goblins
   * Empire
@@ -8,6 +9,9 @@
   * Skaven
   * Undead
   * Wood Elves
+
+
+### Melee Weapon
 * Add strength and damage to MeleeWeapon
   * Display Handwaffe: `<Str>`
   * Display Zweihändige Waffe: `*<Str + 2>*`
@@ -16,12 +20,20 @@
   * Display Speer: `<Str+1>/<Str>` only for riders!!!
   * Display Lanze: `<Str + 2>/<Str>`
   * Display Zweihänder von Hoeth: `<Str + 2>`
+
+
+### Army Tree
 * Support mouse wheel to scroll in ArmyTreeView
 * Add standard: Banner von Caledor
 * Add option to collapse army on unit level
 * Display heading of Profile in DataTemplate of SingleModelNode
 * Display description of single model
 
+
+### Print
+* Add margin to display of equipment
+* Add margin to display of next main model in unit
+* Page break should be between units
 
 
 
