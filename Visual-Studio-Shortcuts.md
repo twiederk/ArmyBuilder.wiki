@@ -2,7 +2,7 @@
 |----------|----------|
 | Crtl + K, C | comment line |
 | Crtl + K, U | uncomment line |
-| Crtl + K, D | format file |
+| Crtl + K, Crtl + D | format file |
 | Crtl + D | duplicate line |
 | Crtl + Shift + L | delete line |
 | Shift + Alt + Arrow-key | multi cursor |
