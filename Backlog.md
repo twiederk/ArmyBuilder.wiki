@@ -27,7 +27,6 @@
 * Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
 * Remove MainModel.OldPoints and MainModel.NewPoints
 * Separate ArmyLoader from ArmyListLoader. Use inheritance to reuse shared code.
-* Separate Repositories for ArmyList, Army and Equipment
 * Movement of mount/horse is decreased by carried armor
 * Add army validation rules
   * Check army points
@@ -53,17 +52,13 @@
 * Change order of main models in unit by moving the main models inside the unit
 * Add icon in menu to each menu option
 * Add filter to only display main models of army list where real tin models are owned
-* Support mouse wheel to scroll in ArmyTreeView
 * Display items in different foreground color
 * Display ArmyCategoryPoints
-* Add option to collapse army on unit level
 * When I doulbe click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
 * When I double click on a main model in the army list and a unit is selected in the army tree the main model is added to the selected unit
 * When I drop a main model on an empty space in the army tree a new unit is created.
 * Display image of main models
 * Display total point to right of TreeView, use whole width for each TreeNode
-* Display heading of Profile in DataTemplate of SingleModelNode
-* Display description of single model
 * Display number of real miniatures of main models
 * Allies
   * Display drop down containing allied army lists
@@ -77,7 +72,6 @@
 
 
 # ArmyPrint
-* Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
 * Add margin to display of equipment
 * Add margin to display of next main model in unit
 * Page break should be between units
