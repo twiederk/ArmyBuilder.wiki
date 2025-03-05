@@ -11,7 +11,7 @@
 * Support main army lists
 
 |Army List|Points|Equip|Options|
-|:--------|-----:|----:|------:|
+|:--------|:----:|_---:|_-----:|
 |High Elves|✅|✅|✅|
 |Dwarves|✅|||
 |Orcs & Goblins||||
