@@ -1,5 +1,13 @@
 # Requirements
 ## Business
+* Add profile points to army lists
+  * Orcs & Goblins
+  * Empire
+  * Dark Elves
+  * Chaos
+  * Skaven
+  * Undead
+  * Wood Elves
 * Add standard: Banner von Caledor
 * Add strength and damage to MeleeWeapon
   * Display Handwaffe: `<Str>`
