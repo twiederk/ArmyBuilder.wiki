@@ -81,6 +81,7 @@
 
 
 # Database
+* Add number of real models to database
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
