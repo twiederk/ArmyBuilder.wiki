@@ -45,10 +45,7 @@
 
 
 # To-Dos
-* Add column strength to melee_weapon table
-* Insert strength to new column
 * Update EquipmentRepository (tests)
-* Change size of strength column (ArmyView, ArmyTree, ArmyPrint)
 
 
 # Ideas
