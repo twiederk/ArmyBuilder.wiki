@@ -36,7 +36,7 @@
 
 
 # To-Dos
-
+* Display heading of profile table only for first child of main model
 
 
 # Ideas
