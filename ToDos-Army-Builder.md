@@ -45,7 +45,7 @@
 
 
 # To-Dos
-* Update EquipmentRepository (tests)
+
 
 
 # Ideas
