@@ -13,7 +13,6 @@
 ### Army Tree
 * Support mouse wheel to scroll in ArmyTreeView
 * Display heading of Profile in DataTemplate of SingleModelNode
-* Add standard: Banner von Caledor
 * Add option to collapse army on unit level
 * Display description of single model
 
