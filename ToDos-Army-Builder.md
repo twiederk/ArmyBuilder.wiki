@@ -37,6 +37,11 @@
 
 # To-Dos
 * Display heading of profile table only for first child of main model
+  * Check if it is possible to get index of child using the _parent reference
+  * Create a method to get visibility based on index
+  * Transfor grid in StackPanel
+  * Show and hide StackPanel using visibilty based on index
+
 
 
 # Ideas
