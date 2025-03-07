@@ -39,6 +39,7 @@
 Wrong points
 
 - Malekith, der Hexenkönig 675 => 685
+  - Streitwagen Punkte von 90 auf 70 Punkte ändern
   - Streitwagen braucht 2x Kampfechse
 
 - Echsenritter 36 => 24
