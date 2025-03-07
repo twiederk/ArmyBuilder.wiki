@@ -12,9 +12,9 @@
 
 ### Army Tree
 * ✅ Display heading of Profile in DataTemplate of SingleModelNode
+* ✅ Display description of single model
 * Support mouse wheel to scroll in ArmyTreeView
 * Add option to collapse army on unit level
-* Display description of single model
 
 
 ### Army Lists
