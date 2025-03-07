@@ -36,7 +36,22 @@
 
 
 # To-Dos
+Wrong points
+- Armeestandarte 98 => 48
+- Hellbron, die Hexenkönigin 552 => 532
+- Malekith, der Hexenkönig 675 => 685
+- Tullaris von Har Ganeth 223 => 226
+- Armbrustschützen 13 => 14 (Repetierarmbrust)
+- Echsenritter 36 => 24
+- Hexenkriegerinnen 12 => 8
+- Kundschafter 13 => 14 (Repetierarmbrust)
+- Schwarze Korsaren 12 => 13
+- Schwarze Reiter 25 => 13
+- Blutkessel 125 => 20
+- Repetier-Speerschleuder 100 => 82
 
+
+Repetierarmbrust 4 => 3
 
 
 # Ideas
