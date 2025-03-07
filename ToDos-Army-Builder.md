@@ -40,6 +40,7 @@
 
 
 # Ideas
+* Delete single_model.description
 
 
 
