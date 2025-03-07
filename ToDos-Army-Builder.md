@@ -19,7 +19,7 @@
 
 ### Army Lists
 * Add profile points to army lists
-  * Dark Elves
+  * ✅ Dark Elves
   * Wood Elves
   * Empire
   * Orcs & Goblins
@@ -36,34 +36,6 @@
 
 
 # To-Dos
-Wrong points
-
-- Malekith, der Hexenkönig 675 => 685
-  - Streitwagen Punkte von 90 auf 70 Punkte ändern
-  - Streitwagen braucht 2x Kampfechse
-
-- Echsenritter 36 => 24
-  - OnMount setzen
-- Schwarze Reiter 25 => 13
-  - OnMount setzen
-  
-- Hexenkriegerinnen 12 => 8
-  - Profil anpassen
-- Schwarze Korsaren 12 => 13
-  - Drachenumhang hinzufügen
-  
-- Blutkessel 125 => 20
-  - Blutkessel fehlt als Einzelmodell
-  
-- Repetier-Speerschleuder 100 => 82
-  - Besatzung hinzfügen
-
-- Hellbron, die Hexenkönigin 552 => 532
-  - Parierklinge fehlt
-
-- Armeestandarte 98 => 48
-  - Hochelfen Champion und Dunkelelfen Armeestandarte verwenden das selbe Profile
-  
 
 
 
