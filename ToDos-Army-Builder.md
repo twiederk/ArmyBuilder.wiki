@@ -19,13 +19,13 @@
 
 ### Army Lists
 * Add profile points to army lists
-  * Orcs & Goblins
-  * Empire
   * Dark Elves
+  * Wood Elves
+  * Empire
+  * Orcs & Goblins
   * Chaos
   * Skaven
   * Undead
-  * Wood Elves
 
 
 
