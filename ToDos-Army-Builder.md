@@ -14,7 +14,7 @@
 * ✅ Display heading of Profile in DataTemplate of SingleModelNode
 * ✅ Display description of single model
 * ✅ Add option to collapse army on unit level
-* Support mouse wheel to scroll in ArmyTreeView
+* ✅ Support mouse wheel to scroll in ArmyTreeView
 
 
 ### Army Lists
