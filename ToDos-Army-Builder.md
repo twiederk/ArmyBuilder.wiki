@@ -37,21 +37,33 @@
 
 # To-Dos
 Wrong points
-- Armeestandarte 98 => 48
-- Hellbron, die Hexenkönigin 552 => 532
+
 - Malekith, der Hexenkönig 675 => 685
-- Tullaris von Har Ganeth 223 => 226
-- Armbrustschützen 13 => 14 (Repetierarmbrust)
+  - Streitwagen braucht 2x Kampfechse
+
 - Echsenritter 36 => 24
-- Hexenkriegerinnen 12 => 8
-- Kundschafter 13 => 14 (Repetierarmbrust)
-- Schwarze Korsaren 12 => 13
+  - OnMount setzen
 - Schwarze Reiter 25 => 13
+  - OnMount setzen
+  
+- Hexenkriegerinnen 12 => 8
+  - Profil anpassen
+- Schwarze Korsaren 12 => 13
+  - Drachenumhang hinzufügen
+  
 - Blutkessel 125 => 20
+  - Blutkessel fehlt als Einzelmodell
+  
 - Repetier-Speerschleuder 100 => 82
+  - Besatzung hinzfügen
 
+- Hellbron, die Hexenkönigin 552 => 532
+  - Parierklinge fehlt
 
-Repetierarmbrust 4 => 3
+- Armeestandarte 98 => 48
+  - Hochelfen Champion und Dunkelelfen Armeestandarte verwenden das selbe Profile
+  
+
 
 
 # Ideas
