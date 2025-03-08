@@ -1,5 +1,5 @@
 # Classes
-| Class | Package |Description |
+| Classes / Files | Package |Description |
 |-------|---------|------------|
 | App | root | Creates database connection. Upgrades database. Sets up dependency injection |
 |XAML-files | Gui |Contain layout of views.|
