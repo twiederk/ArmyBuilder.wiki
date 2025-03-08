@@ -31,7 +31,7 @@
 
 ## Technical
 * Write down purpose of class. Write down access rules of class. (View, ViewModel, etc.) Which class is responsible for business logic. Which class is allowed to access repository.
-* Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
+* ✅ Bug: App crashed when selecting "Drucken" (use `resources/db/armybuilder_craches_printing.db`)
 
 
 
