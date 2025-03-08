@@ -14,9 +14,9 @@
 |:--------|:----:|:---:|:-----:|
 |High Elves|✅|✅|✅|
 |Dwarves|✅|||
+|Dark Elves|✅|||
 |Orcs & Goblins||||
 |Empire||||
-|Dark Elves||||
 |Chaos||||
 |Skaven||||
 |Undead||||
