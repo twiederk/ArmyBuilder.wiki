@@ -49,6 +49,7 @@
 
 
 ## ArmyView
+* Display equipment in MainModelControl
 * Display Zweite Handwaffe `<Att>+1`
 * Change order of main models in unit by moving the main models inside the unit
 * Add icon in menu to each menu option
