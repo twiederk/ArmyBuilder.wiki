@@ -34,6 +34,7 @@
 
 
 # Ideas
+* Add publish information to VCS
 * Add damage to Melee Weapon
 * Delete single_model.description
 * Replace expand and collapse buttons with one button for expand and one button for collapse. For each klick on the button the army tree is expanded/collapsed by one level
