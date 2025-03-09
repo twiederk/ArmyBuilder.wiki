@@ -42,9 +42,22 @@
   * Option: Shield: keine (30), Schild (31)
 * Trollslayer
   * Option: MeleeWeapon: Handwaffe (1), zweihändige Waffe (2), zweite Handwaffe (8) 
-
 * Bug: Points of Eisenbrecher are wrong
 
+
+## War machine
+* Speerschleuder: Mannschaft
+  * Option: Armor: keine (40), leichte Rüstung (41)
+* Kleine Speerschleuder: Mannschaft
+  * Option: Armor: keine (40), leichte Rüstung (41)
+* Große Speerschleuder: Mannschaft
+  * Option: Armor: keine (40), leichte Rüstung (41)
+* Flammenkanone: Mannschaft
+  * Option: Armor: keine (40), leichte Rüstung (41)
+* Orgelkanone: Mannschaft
+  * Option: Armor: keine (40), leichte Rüstung (41)
+* Kanone: Mannschaft
+  * Option: Armor: keine (40), leichte Rüstung (41)
 
 
 # Ideas
