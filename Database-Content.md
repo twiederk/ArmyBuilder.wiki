@@ -35,9 +35,9 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
 ## Equipment
 
 ### Slot
-* Slots of special characters containing items should have editable = false
-* Custom characters need as many Misc (editable, magic) slots as the can carry magic items
-  * Add number of magic items to single model
+* Check equipment of character models of army list in ArmyBuilder
+  * Custom characters need as many Misc (editable, magic) slots as the can carry magic items
+    * Add number of magic items to single model
 
 
 
