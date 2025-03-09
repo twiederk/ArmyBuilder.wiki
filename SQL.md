@@ -5,7 +5,7 @@
 * Export only the schema without data:
   * `sqlite3 your_database_name.db ".schema" > schema.sql`
 * Export a specific table:
-  * `sqlite3 your_database_name.db ".dump table_name" > output.sql`
+  * `sqlite3 your_database_name.db ".dump table_name --data-only" > output.sql`
 * Export all tables with prefix `army`
   * `sqlite3 armybuilder.db ".dump army% --data-only" > output.sql`
 
