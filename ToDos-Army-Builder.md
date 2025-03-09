@@ -18,7 +18,13 @@
 
 
 # To-Dos
-
+* Dämonenslayer, Drachenslayer, Riesenslayer has only MeleeWeapon slot => delete the other slots
+* General needs two more Misc weapon slots
+* Held need one more Misc weapon slot
+* Thronträger has schwere Rüstung mit Steinrune
+  * Check points of Thorgrim after adding the armor to Thronträger
+* Add Runenthron as mount
+* Add Runenambos as mount
 
 
 # Ideas
@@ -26,6 +32,7 @@
 * Allow to edit unit name
 * Read author form OS
 * Allow to edit author name
+
 
 
 # Know-How
