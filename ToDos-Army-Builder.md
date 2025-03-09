@@ -22,7 +22,10 @@
 
 
 # Ideas
-
+* Allow to edit army name
+* Allow to edit unit name
+* Read author form OS
+* Allow to edit author name
 
 
 # Know-How
