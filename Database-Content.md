@@ -37,10 +37,9 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
 * Rules of cleaning up slots
   * Slots of special characters containing items should have editable = false
   * Slots of special characters containing None item should be deleted
-  * General characters need as many Misc (editable, magic) slots as the can carry magic items
+  * Custom characters need as many Misc (editable, magic) slots as the can carry magic items
     * Add number of magic items to single model
-    * Import data (number of magic items) from client.accdb
-  * Standard bearer and musician are missing equipment and mount
+
 
 ## Slot Selection
 * Slots must be editable
