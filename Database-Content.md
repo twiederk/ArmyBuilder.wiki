@@ -37,10 +37,10 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
 ### Slot
 * Check equipment of character models of army list in ArmyBuilder
   * Custom characters need as many Misc (editable, magic) slots as the can carry magic items
-    * Add number of magic items to single model
 * Check equipment of trooper models of army list in ArmyBuilder
-  * Add equipment options 
-
+  * Add equipment options (slot and/or slot_selection)
+* Check equipment of monster models of army list in ArmyBuilder
+  * Add equipment options (slot and/or slot_selection)
 
 
 ### Slot Selection
@@ -48,7 +48,8 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
 * Item class of Slot must fit
 * If an option is completly new a new slot must be created
 * If an option adds an item to an already existing item, the Slot is used
-  * The existing item must also be added to slot selection
+  * The existing item must be added to slot selection
+  * The new item(s) must be added to slot selection
 
 
 
