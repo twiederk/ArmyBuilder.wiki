@@ -50,6 +50,8 @@
 
 
 ## ArmyView
+* Display MainModel Points in ArmyList listboxes
+* Display in different color when old and new points are different (MainModelControl)
 * Display equipment in MainModelControl
 * Display Zweite Handwaffe `<Att>+1`
 * Change order of main models in unit by moving the main models inside the unit
@@ -81,6 +83,7 @@
 
 
 # Database
+* Enter examples armies of army list books
 * Add number of real models to database
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
