@@ -22,8 +22,10 @@
 |Undead||||
 |Wood Elves||||
 
+
+
 # Domain
-* Update dependencies using Visual Studio
+* Add damage to Melee Weapon
 * Add methods to return all army categories and all kind of items to ArmyList class
 * Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
 * Remove MainModel.OldPoints and MainModel.NewPoints
@@ -50,10 +52,7 @@
 
 
 ## ArmyView
-* Display MainModel Points in ArmyList listboxes
-* Display in different color when old and new points are different (MainModelControl)
-* Display equipment in MainModelControl
-* Display Zweite Handwaffe `<Att>+1`
+* Replace expand and collapse buttons with one button for expand and one button for collapse. For each klick on the button the army tree is expanded/collapsed by one level
 * Change order of main models in unit by moving the main models inside the unit
 * Add icon in menu to each menu option
 * Add filter to only display main models of army list where real tin models are owned
@@ -64,7 +63,6 @@
 * When I drop a main model on an empty space in the army tree a new unit is created.
 * Display image of main models
 * Display total point to right of TreeView, use whole width for each TreeNode
-* Display number of real miniatures of main models
 * Allies
   * Display drop down containing allied army lists
   * Every unit belonging to another army list counts a ally
@@ -84,11 +82,16 @@
 
 # Database
 * Enter examples armies of army list books
-* Add number of real models to database
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
-* Check and fix profile points of all armies
+* Add profile points to army lists
+  * Wood Elves
+  * Empire
+  * Orcs & Goblins
+  * Chaos
+  * Skaven
+  * Undead
   * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * Check and fix equipment of all armies
 * Check and fix equipment options of all armies
