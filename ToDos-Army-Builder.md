@@ -20,12 +20,6 @@
 ### Army Lists
 * Add profile points to army lists
   * ✅ Dark Elves
-  * Wood Elves
-  * Empire
-  * Orcs & Goblins
-  * Chaos
-  * Skaven
-  * Undead
 
 
 
@@ -42,7 +36,13 @@
 # Ideas
 * Delete single_model.description
 * Replace expand and collapse buttons with one button for expand and one button for collapse. For each klick on the button the army tree is expanded/collapsed by one level
-
+* Add profile points to army lists
+  * Wood Elves
+  * Empire
+  * Orcs & Goblins
+  * Chaos
+  * Skaven
+  * Undead
 
 # Know-How
 
