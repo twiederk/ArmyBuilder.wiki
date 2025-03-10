@@ -26,13 +26,6 @@
 * Thorgrimm is missing Runenthron as single model
 
 
-## Tropper
-* Bergwerker
-  * Option: Shield: keine (30), Schild (31)
-* Trollslayer
-  * Option: MeleeWeapon: Handwaffe (1), zweihändige Waffe (2), zweite Handwaffe (8) 
-
-
 ## War machine
 * Speerschleuder: Mannschaft
   * Option: Armor: keine (40), leichte Rüstung (41)
