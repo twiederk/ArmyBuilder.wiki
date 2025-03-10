@@ -13,7 +13,7 @@
 ## Technical
 * ✅ Add publish information to VCS
 * ✅ Update dependencies using Visual Studio
-* Delete single_model.description
+* ✅ Delete single_model.description
 
 
 
