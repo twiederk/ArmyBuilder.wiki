@@ -27,11 +27,6 @@
 
 
 ## Tropper
-* Zwergenkrieger
-  * Option: MeleeWeapon: Handwaffe (1), zweihändige Waffe (2), Speer (5)
-* Armbrustschützen
-  * Option: MeleeWeapon: Handwaffe (1), zweihändige Waffe (2)
-  * Option: Shield: keine (30), Schild (31)
 * Bergwerker
   * Option: Shield: keine (30), Schild (31)
 * Trollslayer
