@@ -33,6 +33,7 @@
 * Read author form OS
 * Allow to edit author name
 * SelectMountWindow: OK-Button must be below listbox, but it is shown above the listbox
+* The table main_model doesn't need the columns standard bearer and musician. This is only needed by the table army_main_model
 
 
 
