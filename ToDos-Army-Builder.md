@@ -27,8 +27,6 @@
 
 
 ## Tropper
-* Hammerträger
-  * Option: MeleeWeapon: Handwaffe (1), zweihändige Waffe (2)
 * Zwergenkrieger
   * Option: MeleeWeapon: Handwaffe (1), zweihändige Waffe (2), Speer (5)
 * Armbrustschützen
