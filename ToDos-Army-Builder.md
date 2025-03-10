@@ -19,8 +19,6 @@
 
 # To-Dos
 ## Character
-* General needs two more Misc slots
-* Held need one more Misc slot
 * Thronträger has schwere Rüstung mit Steinrune
   * Check points of Thorgrim after adding the armor to Thronträger
 * Add Runenthron as mount
