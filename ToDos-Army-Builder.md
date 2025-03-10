@@ -23,8 +23,8 @@
   * Check points of Thorgrim after adding the armor to Thronträger
 * Add Runenthron as mount
 * Add Runenambos as mount
-* Runengroßmeister, Runenmeister, Runenschmied needs two more Misc slots
 * Thorgrimm is missing Runenthron as single model
+
 
 ## Tropper
 * Hammerträger
