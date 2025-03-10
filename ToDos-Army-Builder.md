@@ -6,7 +6,7 @@
 * Display MainModel Points in ArmyList listboxes
 * Display number of real miniatures of main models
 * Add number of real models to database
-* Add equipment of Dwarven army list
+* ✅ Add equipment of Dwarven army list
 
 
 
