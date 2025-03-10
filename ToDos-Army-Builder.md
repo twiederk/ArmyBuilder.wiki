@@ -26,20 +26,6 @@
 * Thorgrimm is missing Runenthron as single model
 
 
-## War machine
-* Speerschleuder: Mannschaft
-  * Option: Armor: keine (40), leichte Rüstung (41)
-* Kleine Speerschleuder: Mannschaft
-  * Option: Armor: keine (40), leichte Rüstung (41)
-* Große Speerschleuder: Mannschaft
-  * Option: Armor: keine (40), leichte Rüstung (41)
-* Flammenkanone: Mannschaft
-  * Option: Armor: keine (40), leichte Rüstung (41)
-* Orgelkanone: Mannschaft
-  * Option: Armor: keine (40), leichte Rüstung (41)
-* Kanone: Mannschaft
-  * Option: Armor: keine (40), leichte Rüstung (41)
-
 
 # Ideas
 * Allow to edit army name
