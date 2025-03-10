@@ -22,7 +22,6 @@
 * Thronträger has schwere Rüstung mit Steinrune
   * Check points of Thorgrim after adding the armor to Thronträger
 * Add Runenthron as mount
-* Add Runenambos as mount
 * Thorgrimm is missing Runenthron as single model
 
 
