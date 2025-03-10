@@ -19,7 +19,6 @@
 
 # To-Dos
 ## Character
-* Dämonenslayer, Drachenslayer, Riesenslayer has only MeleeWeapon slot => delete the other slots
 * General needs two more Misc slots
 * Held need one more Misc slot
 * Thronträger has schwere Rüstung mit Steinrune
