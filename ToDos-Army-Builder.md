@@ -30,6 +30,7 @@
 * The table main_model doesn't need the columns standard bearer and musician. This is only needed by the table army_main_model
 * Delete duplicate profiles of dark elf army
 * Bug: Mounts of custom characters have KG and BF: 0
+* Mounts are army list specific, so dwarf can only be mounted on Runenamboß and Runenthron
 
 
 # Know-How
