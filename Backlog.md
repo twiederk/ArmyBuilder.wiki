@@ -23,11 +23,8 @@
 |Wood Elves||||
 
 
-
 # Domain
-* Read author form OS
-* Bug: Mounts of custom characters have KG and BF: 0
-* Mounts are army list specific, so dwarf can only be mounted on Runenamboß and Runenthron
+* Support rune system of dwarfs
 * Add damage to Melee Weapon
 * Add methods to return all army categories and all kind of items to ArmyList class
 * Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
@@ -71,7 +68,6 @@
 * When I doulbe click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
 * When I double click on a main model in the army list and a unit is selected in the army tree the main model is added to the selected unit
 * When I drop a main model on an empty space in the army tree a new unit is created.
-* Display image of main models
 * Display total point to right of TreeView, use whole width for each TreeNode
 * Allies
   * Display drop down containing allied army lists
@@ -81,7 +77,6 @@
 
 ## SelectMountWindow
 * Display Profile in SelectMountWindow (see screenshot-000539 - 000541)
-* OK-Button must be below listbox, but it is shown above the listbox
 
 
 
