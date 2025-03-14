@@ -25,6 +25,9 @@
 
 
 # Domain
+* Read author form OS
+* Bug: Mounts of custom characters have KG and BF: 0
+* Mounts are army list specific, so dwarf can only be mounted on Runenamboß and Runenthron
 * Add damage to Melee Weapon
 * Add methods to return all army categories and all kind of items to ArmyList class
 * Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
@@ -52,6 +55,13 @@
 
 
 ## ArmyView
+* Allow to edit army name
+* Allow to edit unit name
+* Allow to edit author name
+* Display in different color when old and new points are different (MainModelControl)
+* Display equipment in MainModelControl
+* Display MainModel Points in ArmyList listboxes
+* Display number of real miniatures of main models
 * Replace expand and collapse buttons with one button for expand and one button for collapse. For each klick on the button the army tree is expanded/collapsed by one level
 * Change order of main models in unit by moving the main models inside the unit
 * Add icon in menu to each menu option
@@ -71,6 +81,7 @@
 
 ## SelectMountWindow
 * Display Profile in SelectMountWindow (see screenshot-000539 - 000541)
+* OK-Button must be below listbox, but it is shown above the listbox
 
 
 
@@ -81,6 +92,9 @@
 
 
 # Database
+* Add number of real models to database
+* The table main_model doesn't need the columns standard bearer and musician. This is only needed by the table army_main_model
+* Delete duplicate profiles of dark elf army
 * Enter examples armies of army list books
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
