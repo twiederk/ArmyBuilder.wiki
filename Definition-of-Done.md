@@ -1,5 +1,5 @@
 * All code changes are commited and pushed
-* All unit tests are green (104 Tests)
+* All unit tests are green (108 Tests)
 * Create pull request and merge code into main branch
   * Squash and merge
   * Title: Version: x.x.x.x (Remove #-Hash from title)
