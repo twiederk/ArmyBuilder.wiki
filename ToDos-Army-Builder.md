@@ -1,12 +1,12 @@
 # Requirements
 ## Business
+* ✅ Add equipment of Dwarven army list
+* ✅ Display Zweite Handwaffe `<Att>+1`
 * Display in different color when old and new points are different (MainModelControl)
 * Display equipment in MainModelControl
-* Display Zweite Handwaffe `<Att>+1`
 * Display MainModel Points in ArmyList listboxes
 * Display number of real miniatures of main models
 * Add number of real models to database
-* ✅ Add equipment of Dwarven army list
 
 
 
