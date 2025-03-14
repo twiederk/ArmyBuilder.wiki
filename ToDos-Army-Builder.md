@@ -2,11 +2,6 @@
 ## Business
 * ✅ Add equipment of Dwarven army list
 * ✅ Display Zweite Handwaffe `<Att>+1`
-* Display in different color when old and new points are different (MainModelControl)
-* Display equipment in MainModelControl
-* Display MainModel Points in ArmyList listboxes
-* Display number of real miniatures of main models
-* Add number of real models to database
 
 
 
@@ -31,7 +26,11 @@
 * Delete duplicate profiles of dark elf army
 * Bug: Mounts of custom characters have KG and BF: 0
 * Mounts are army list specific, so dwarf can only be mounted on Runenamboß and Runenthron
-
+* Display in different color when old and new points are different (MainModelControl)
+* Display equipment in MainModelControl
+* Display MainModel Points in ArmyList listboxes
+* Display number of real miniatures of main models
+* Add number of real models to database
 
 # Know-How
 
