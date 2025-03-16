@@ -13,7 +13,7 @@
 
 
 # To-Dos
-
+* Load image in image control when other main model is selected in list box
 
 
 # Ideas
