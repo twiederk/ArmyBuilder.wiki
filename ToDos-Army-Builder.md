@@ -14,6 +14,8 @@
 
 # To-Dos
 * Load image in image control when other main model is selected in list box
+* Image is only changed on mouse event, not on key board selection
+* Resolve merge conflict
 
 
 # Ideas
