@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Map column main_model.image_path to MainModel.imagePath
 * Move everything to display MainModel to MainModelControl
 * Fill army_main_model.image_path in 0003_Army.sql with proper values
 
