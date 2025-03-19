@@ -10,17 +10,17 @@
 * ✅ Support count property of single model
 * Support main army lists
 
-|Army List|Points|Equip|Options|
-|:--------|:----:|:---:|:-----:|
-|High Elves|✅|✅|✅|
-|Dwarves|✅|✅|✅|
-|Dark Elves|✅|||
-|Orcs & Goblins||||
-|Empire||||
-|Chaos||||
-|Skaven||||
-|Undead||||
-|Wood Elves||||
+|Army List|Points|Equip|Options|Images|
+|:--------|:----:|:---:|:-----:|:----:|
+|High Elves|✅|✅|✅|✅|
+|Dwarves|✅|✅|✅||
+|Dark Elves|✅||||
+|Orcs & Goblins|||||
+|Empire|||||
+|Chaos|||||
+|Skaven|||||
+|Undead|||||
+|Wood Elves|||||
 
 
 # Domain
