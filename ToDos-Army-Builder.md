@@ -13,6 +13,7 @@
 
 
 # To-Dos
+* Fill image_path of main_models of dwarven army list
 * Move everything to display MainModel to MainModelControl
 * Fill army_main_model.image_path in 0003_Army.sql with proper values
 
@@ -21,6 +22,7 @@
 # Ideas
 * Create method SingleModel.Clone()
 * Create method Equipment.Clone()
+* Improve quality of images
 
 
 
