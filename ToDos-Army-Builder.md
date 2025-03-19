@@ -13,11 +13,11 @@
 
 
 # To-Dos
-* Add column image_path to main_model table
 * Map column main_model.image_path to MainModel.imagePath
 * Clone proprty MainModel.imagePath in MainModel.clone()
 * Move everything to display MainModel to MainModelControl
 * Create methode SingleModel.clone()
+* Fill army_main_model.image_path in 0003_Army.sql with proper values
 
 
 # Ideas
