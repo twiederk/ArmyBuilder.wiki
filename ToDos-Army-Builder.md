@@ -13,9 +13,12 @@
 
 
 # To-Dos
-* Load image in image control when other main model is selected in list box
-* Image is only changed on mouse event, not on key board selection
+* Add column image_path to main_model table
+* Map column main_model.image_path to MainModel.imagePath
+* Clone proprty MainModel.imagePath in MainModel.clone()
 * Move everything to display MainModel to MainModelControl
+* Create methode SingleModel.clone()
+
 
 # Ideas
 
