@@ -13,8 +13,8 @@
 
 
 # To-Dos
+* DoD
 * Test images in published version
-* Update verification SQL statements
 
 
 
