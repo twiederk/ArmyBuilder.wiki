@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Fill image_path of main_models of dwarven army list
 * Move everything to display MainModel to MainModelControl
 * Add images to settings in publish
 
@@ -23,6 +22,7 @@
 * Create method SingleModel.Clone()
 * Create method Equipment.Clone()
 * Improve quality of images
+* Add more troopers of dwarven army: Spearmen, Bugmans, Drunken Miner, Long Drongs
 
 
 
