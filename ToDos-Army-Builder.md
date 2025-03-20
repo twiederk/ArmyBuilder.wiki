@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Mounts are army list specific, so dwarf can only be mounted on Runenamboß and Runenthron
+* ✅ Mounts are army list specific, so dwarf can only be mounted on Runenamboß and Runenthron
 * ✅ Bug: Mounts of custom characters have KG and BF: 0
 * ✅ SelectMountWindow: OK-Button must be below listbox, but it is shown above the listbox
 * ✅ Read author form OS
