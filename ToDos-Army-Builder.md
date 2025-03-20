@@ -4,7 +4,7 @@
 * Read author form OS
 * Mounts are army list specific, so dwarf can only be mounted on Runenamboß and Runenthron
 * SelectMountWindow: OK-Button must be below listbox, but it is shown above the listbox
-* Display image of main models
+* ✅ Display image of main models
 
 
 
@@ -14,7 +14,8 @@
 
 # To-Dos
 * Move everything to display MainModel to MainModelControl
-* Add images to settings in publish
+* Test images in published version
+
 
 
 
