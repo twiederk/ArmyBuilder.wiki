@@ -23,6 +23,7 @@
 * Create method Equipment.Clone()
 * Improve quality of images
 * Add more troopers of dwarven army: Spearmen, Bugmans, Drunken Miner, Long Drongs
+* Allow more than one image per main model, this would allow to add standard bearer, musician and specific champions to trooper. Also characters with different equipment could be shown
 
 
 
