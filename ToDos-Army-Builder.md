@@ -13,8 +13,8 @@
 
 
 # To-Dos
-* Move everything to display MainModel to MainModelControl
 * Test images in published version
+* Update verification SQL statements
 
 
 
