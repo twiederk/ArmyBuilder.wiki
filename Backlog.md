@@ -24,6 +24,12 @@
 
 
 # Domain
+* Create method SingleModel.Clone()
+* Create method Equipment.Clone()
+* Improve quality of images
+* Add more troopers of dwarven army: Spearmen, Bugmans, Drunken Miner, Long Drongs
+* Allow more than one image per main model, this would allow to add standard bearer, musician and specific champions to trooper. Also characters with different equipment could be shown
+* Fix publish warning: Warning MSB3331: Unable to apply publish properties for item "db\armybuilder.db".
 * Support rune system of dwarfs
 * Add damage to Melee Weapon
 * Add methods to return all army categories and all kind of items to ArmyList class
