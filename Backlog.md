@@ -1,16 +1,10 @@
-* Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
-* Enter examples armies of army list books
-
-
 # Domain
 * The table main_model doesn't need the columns standard bearer and musician. This is only needed by the table army_main_model
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * Create method SingleModel.Clone()
 * Create method Equipment.Clone()
 * Improve quality of images
-* Add more troopers of dwarven army: Spearmen, Bugmans, Drunken Miner, Long Drongs
-* Allow more than one image per main model, this would allow to add standard bearer, musician and specific champions to trooper. Also characters with different equipment could be shown
-* Fix publish warning: Warning MSB3331: Unable to apply publish properties for item "db\armybuilder.db".
+* Allow more than one image per main model, this would allow to add standard bearer, musician and specific champions to trooper. Also characters with different equipment could be shown (ImageGallery)
 * Support rune system of dwarfs
 * Add damage to Melee Weapon
 * Add methods to return all army categories and all kind of items to ArmyList class
@@ -39,6 +33,7 @@
 
 
 ## ArmyView
+* Display description of (magic) items
 * Allow to edit army name
 * Allow to edit unit name
 * Allow to edit author name
@@ -56,7 +51,6 @@
 ### MainModelControl
 * Display in different color when old and new points are different (MainModelControl)
 * Display equipment in MainModelControl
-* Display number of real miniatures of main models
 
 ## ArmyTreeControl
 * Replace expand and collapse buttons with one button for expand and one button for collapse. For each klick on the button the army tree is expanded/collapsed by one level
@@ -90,8 +84,6 @@
 |Skaven|||||
 |Undead|||||
 |Wood Elves|||||
-* Add number of real models to database
-* Delete duplicate profiles of dark elf army
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
 * Add profile points to all army lists
