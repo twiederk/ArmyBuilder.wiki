@@ -1,29 +1,10 @@
-# Goals (MVP)
-* ✅ Build Windows desktop application using C# and TDD
-* ✅ Create, read, update and delete army
-* ✅ Print army on PDF
-* ✅ Support equipment
-* ✅ Support adding mount/monster to character
-* ✅ Support adding specific equipment to trooper (equipment options)
-* ✅ Support update of application without overwriting database (database versioning)
-* ✅ Replace implemenation of musician and standard bearer
-* ✅ Support count property of single model
-* Support main army lists
-
-|Army List|Points|Equip|Options|Images|
-|:--------|:----:|:---:|:-----:|:----:|
-|High Elves|✅|✅|✅|✅|
-|Dwarves|✅|✅|✅|✅|
-|Dark Elves|✅||||
-|Orcs & Goblins|||||
-|Empire|||||
-|Chaos|||||
-|Skaven|||||
-|Undead|||||
-|Wood Elves|||||
+* Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
+* Enter examples armies of army list books
 
 
 # Domain
+* The table main_model doesn't need the columns standard bearer and musician. This is only needed by the table army_main_model
+* Add ArmyList enum to simplify SQL statements and ORM mapping
 * Create method SingleModel.Clone()
 * Create method Equipment.Clone()
 * Improve quality of images
@@ -61,24 +42,29 @@
 * Allow to edit army name
 * Allow to edit unit name
 * Allow to edit author name
-* Display in different color when old and new points are different (MainModelControl)
-* Display equipment in MainModelControl
-* Display MainModel Points in ArmyList listboxes
-* Display number of real miniatures of main models
-* Replace expand and collapse buttons with one button for expand and one button for collapse. For each klick on the button the army tree is expanded/collapsed by one level
-* Change order of main models in unit by moving the main models inside the unit
 * Add icon in menu to each menu option
-* Add filter to only display main models of army list where real tin models are owned
-* Display items in different foreground color
-* Display ArmyCategoryPoints
-* When I doulbe click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
-* When I double click on a main model in the army list and a unit is selected in the army tree the main model is added to the selected unit
-* When I drop a main model on an empty space in the army tree a new unit is created.
-* Display total point to right of TreeView, use whole width for each TreeNode
 * Allies
   * Display drop down containing allied army lists
   * Every unit belonging to another army list counts a ally
 
+### ArmyListControl
+* Display MainModel Points in ArmyList listboxes
+* Add filter to only display main models of army list where real tin models are owned
+* When I doulbe click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
+* When I double click on a main model in the army list and a unit is selected in the army tree the main model is added to the selected unit
+
+### MainModelControl
+* Display in different color when old and new points are different (MainModelControl)
+* Display equipment in MainModelControl
+* Display number of real miniatures of main models
+
+## ArmyTreeControl
+* Replace expand and collapse buttons with one button for expand and one button for collapse. For each klick on the button the army tree is expanded/collapsed by one level
+* Change order of main models in unit by moving the main models inside the unit
+* Display items in different foreground color
+* Display ArmyCategoryPoints
+* When I drop a main model on an empty space in the army tree a new unit is created.
+* Display total point to right of TreeView, use whole width for each TreeNode
 
 
 ## SelectMountWindow
@@ -93,21 +79,22 @@
 
 
 # Database
+|Army List|Points|Equip|Options|Images|
+|:--------|:----:|:---:|:-----:|:----:|
+|High Elves|✅|✅|✅|✅|
+|Dwarves|✅|✅|✅|✅|
+|Dark Elves|✅||||
+|Orcs & Goblins|||||
+|Empire|||||
+|Chaos|||||
+|Skaven|||||
+|Undead|||||
+|Wood Elves|||||
 * Add number of real models to database
-* The table main_model doesn't need the columns standard bearer and musician. This is only needed by the table army_main_model
 * Delete duplicate profiles of dark elf army
-* Enter examples armies of army list books
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
-* Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
-* Add profile points to army lists
-  * Wood Elves
-  * Empire
-  * Orcs & Goblins
-  * Chaos
-  * Skaven
-  * Undead
+* Add profile points to all army lists
   * When all profiles have correct points delete column main_model.points and property MainModel.Points
-* Check and fix equipment of all armies
-* Check and fix equipment options of all armies
-* Add ArmyList enum to simplify SQL statements and ORM mapping
+* Check and fix equipment of army lists
+* Check and fix equipment options of army lists
