@@ -4,7 +4,10 @@
 * Create method SingleModel.Clone()
 * Create method Equipment.Clone()
 * Improve quality of images
-* Allow more than one image per main model, this would allow to add standard bearer, musician and specific champions to trooper. Also characters with different equipment could be shown (ImageGallery)
+* Allow more than one image per main model (ImageGallery)
+  * this would allow to add standard bearer, musician and specific champions to trooper
+  * also characters with different equipment could be shown
+  * storing number of real models per image allows to implement real model management
 * Support rune system of dwarfs
 * Add damage to Melee Weapon
 * Add methods to return all army categories and all kind of items to ArmyList class
