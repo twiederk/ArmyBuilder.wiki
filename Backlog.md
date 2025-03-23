@@ -1,4 +1,5 @@
 # Domain
+* Magic items can modify different values of a profile, one solution would be to add a profile to each item. This profile contains the values to modify the existing profile of the single model. By applying this item profile to the single profile all combination of bonus are supported.
 * The table main_model doesn't need the columns standard bearer and musician. This is only needed by the table army_main_model
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * Create method SingleModel.Clone()
