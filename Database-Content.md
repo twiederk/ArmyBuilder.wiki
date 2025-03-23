@@ -51,6 +51,26 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
   * The existing item must be added to slot selection
   * The new item(s) must be added to slot selection
 
+## Add new main model
+
+```
+SELECT max(id) + 1 FROM main_model;
+id|army_list_id|army_category_id|name|description|uniquely|points|standard_bearer|musician|image_path
+INSERT INTO main_model VALUES(12426,14,1,'Speerträger','',0,12.0,0,0,'images\Dwarves\Dwarf_Spearman.jpg');
+
+
+SELECT max(id) + 1 FROM single_model;
+id|profile_id|name|main_model_id|movement_type_id|mount|mountable|count
+INSERT INTO single_model VALUES(47369,11893,'Speerträger',12426,0,0,0,1);
+
+
+SELECT max(id) + 1 FROM slot;
+id|single_model_id|item_id|editable|magic|item_class_id
+INSERT INTO slot VALUES(4932,47369,31,0,1,1);
+INSERT INTO slot VALUES(4933,47369,41,0,1,3);
+INSERT INTO slot VALUES(4934,47369,5,0,1,0);
+```
+
 
 
 # SQL statements
