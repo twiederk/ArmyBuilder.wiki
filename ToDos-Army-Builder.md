@@ -19,6 +19,7 @@
 * Add Long Drong as main model (character)
 * Add Long Drong Slayer pirate as main model (trooper)
 * Find rules of drunken miner
+* Update SQL verfication statements
 * Test if publish warning is fixed
 
 
