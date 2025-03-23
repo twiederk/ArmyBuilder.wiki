@@ -16,6 +16,7 @@
 
 
 # To-Dos
+* Add example army of dwarves
 * Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
 * Add Long Drong as main model (character)
 * Add Long Drong Slayer pirate as main model (trooper)
