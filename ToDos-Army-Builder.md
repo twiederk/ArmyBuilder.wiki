@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add more troopers of dwarven army: ✅ Spearmen, Bugmans, Drunken Miner, Long Drongs
+* Add more troopers of dwarven army: ✅ Spearmen, ✅ Bugmans, Drunken Miner, Long Drongs
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 * Enter examples armies of army list books
   * ✅ Scan example armies and add them to resources
