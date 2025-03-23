@@ -7,7 +7,7 @@
 * Add number of real models to database
   * Display number of real miniatures of main models
 * Delete duplicate profiles of dark elf army
-* Fix publish warning: Warning MSB3331: Unable to apply publish properties for item "db\armybuilder.db".
+* ✅ Fix publish warning: Warning MSB3331: Unable to apply publish properties for item "db\armybuilder.db".
 
 
 
@@ -16,7 +16,7 @@
 
 
 # To-Dos
-
+* Test if publish warning is fixed
 
 
 # Ideas
