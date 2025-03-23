@@ -3,7 +3,7 @@
 * Add more troopers of dwarven army: Spearmen, Bugmans, Drunken Miner, Long Drongs
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 * Enter examples armies of army list books
-  * Scan example armies and add them to resources
+  * ✅ Scan example armies and add them to resources
 * Add number of real models to database
   * Display number of real miniatures of main models
 * Delete duplicate profiles of dark elf army
@@ -16,7 +16,6 @@
 
 
 # To-Dos
-* DoR
 
 
 
