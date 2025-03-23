@@ -6,7 +6,7 @@
   * ✅ Scan example armies and add them to resources
 * Add number of real models to database
   * Display number of real miniatures of main models
-* Delete duplicate profiles of dark elf army
+* ✅ Delete duplicate profiles of dark elf army
 * ✅ Fix publish warning: Warning MSB3331: Unable to apply publish properties for item "db\armybuilder.db".
 
 
