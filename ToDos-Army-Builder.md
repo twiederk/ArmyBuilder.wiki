@@ -16,7 +16,6 @@
 
 
 # To-Dos
-* Drong der Harte is not Long Drong => remove image
 * Add Long Drong as main model (character)
 * Add Long Drong Slayer pirate as main model (trooper)
 * Find rules of drunken miner
