@@ -15,9 +15,9 @@
 
 
 # To-Dos
-* Add example army of dwarves
 * Add Long Drong as main model (character)
 * Add Long Drong Slayer pirate as main model (trooper)
+* Add example army of dwarves containing Long Drong (ExampleArmy_Dwarves_4.pdf)
 * Find rules of drunken miner
 * Update SQL verfication statements
 * Test if publish warning is fixed
