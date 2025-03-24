@@ -2,7 +2,7 @@
 ## Business
 * Add number of real models to database
   * Display number of real miniatures of main models
-* Add more troopers of dwarven army: ✅ Spearmen, ✅ Bugmans, Drunken Miner, Long Drongs
+* Add more troopers of dwarven army: ✅ Spearmen, ✅ Bugmans, ✅ Long Drongs, Drunken Miner, 
 * ✅ Enter examples armies of army list books: high elves, dwarves
   * ✅ Scan example armies and add them to resources
 * ✅ Delete duplicate profiles of dark elf army
@@ -15,8 +15,7 @@
 
 
 # To-Dos
-* Add Long Drong as main model (character)
-* Add Long Drong Slayer pirate as main model (trooper)
+* Check names of new added Long Drongs main and single models
 * Add example army of dwarves containing Long Drong (ExampleArmy_Dwarves_4.pdf)
 * Find rules of drunken miner
 * Update SQL verfication statements
