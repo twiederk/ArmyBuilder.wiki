@@ -2,7 +2,6 @@
 ## Business
 * Add number of real models to database
   * Display number of real miniatures of main models
-* Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 * Add more troopers of dwarven army: ✅ Spearmen, ✅ Bugmans, Drunken Miner, Long Drongs
 * Enter examples armies of army list books: ✅ high elves, dwarves
   * ✅ Scan example armies and add them to resources
@@ -27,6 +26,8 @@
 # Ideas
 * Zweihändige Waffe should display star (*) at initative value in profile instead of strength
 * Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
+* Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
+
 
 
 # Know-How
