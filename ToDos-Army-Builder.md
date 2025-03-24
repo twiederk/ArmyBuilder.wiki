@@ -26,7 +26,7 @@
 
 
 # Ideas
-
+* Zweihändige Waffe should display star (*) at initative value in profile instead of strength
 
 
 # Know-How
