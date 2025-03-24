@@ -27,7 +27,7 @@
 * Zweihändige Waffe should display star (*) at initative value in profile instead of strength
 * Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
-
+* Display additional attack of pistol in profile
 
 
 # Know-How
