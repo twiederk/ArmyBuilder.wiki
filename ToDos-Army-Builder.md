@@ -15,7 +15,6 @@
 
 
 # To-Dos
-* Check names of new added Long Drongs main and single models
 * Add example army of dwarves containing Long Drong (ExampleArmy_Dwarves_4.pdf)
 * Find rules of drunken miner
 * Update SQL verfication statements
