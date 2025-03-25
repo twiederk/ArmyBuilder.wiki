@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Add number of real models to database
+* ✅ Add number of real models to database
 * ✅ Display number of real miniatures of main models
 * ✅ Add more troopers of dwarven army: ✅ Spearmen, ✅ Bugmans, ✅ Long Drongs
 * ✅ Enter examples armies of army list books: high elves, dwarves
@@ -15,8 +15,6 @@
 
 
 # To-Dos
-* Add number of real models to database
-  * Fill main_model.number_of_figures with data from excel file
 * Add example army of dwarves containing Long Drong (ExampleArmy_Dwarves_4.pdf)
 * Test if publish warning is fixed
 
