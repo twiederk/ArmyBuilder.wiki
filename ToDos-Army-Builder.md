@@ -2,7 +2,7 @@
 ## Business
 * ✅ Add number of real models to database
 * ✅ Display number of real miniatures of main models
-* ✅ Add more troopers of dwarven army: ✅ Spearmen, ✅ Bugmans, ✅ Long Drongs
+* ✅ Add more troopers of dwarven army: ✅Spearmen, ✅Bugmans, ✅Long Drongs
 * ✅ Enter examples armies of army list books: high elves, dwarves
   * ✅ Scan example armies and add them to resources
 
@@ -15,8 +15,8 @@
 
 
 # To-Dos
-* Add example army of dwarves containing Long Drong (ExampleArmy_Dwarves_4.pdf)
 * Test if publish warning is fixed
+* DoD
 
 
 
@@ -27,6 +27,7 @@
 * Display additional attack of pistol in profile
 * What to do with drunken dwarfs minatures (Dwarf_DrunkenMiner.jpg)
 * Create class ArmyListMainModel and ArmyMainModel. Both inherit from MainModel
+* Add description of Bugmans Runenaxt and Bugmans Bierkrug
 
 
 # Know-How
