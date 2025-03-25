@@ -15,14 +15,14 @@
 
 
 # To-Dos
-* Add MainModel.NumberOfFigures
-* Display MainModel.NumberOfFigures below image: Anzahl der Figuren: 10
-* Update MainModel.Clone()
-* Add main_model.number_of_figures
-* Add army_main_model.number_of_figures
-* Update ORM: ArmyListRepositorySqlite, ArmyRepositorySqlite
-* Fill main_model.number_of_figures with data from excel or access file(s)
-
+* Add number of real models to database
+  * Add MainModel.NumberOfFigures
+  * Display MainModel.NumberOfFigures below image: Anzahl der Figuren: 10
+  * Update MainModel.Clone()
+  * Add main_model.number_of_figures
+  * Add army_main_model.number_of_figures
+  * Update ORM: ArmyListRepositorySqlite, ArmyRepositorySqlite
+  * Fill main_model.number_of_figures with data from excel or access file(s)
 * Add example army of dwarves containing Long Drong (ExampleArmy_Dwarves_4.pdf)
 * Test if publish warning is fixed
 
