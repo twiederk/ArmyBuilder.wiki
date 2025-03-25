@@ -16,7 +16,6 @@
 
 # To-Dos
 * Add number of real models to database
-  * Update MainModel.Clone()
   * Add main_model.number_of_figures
   * Add army_main_model.number_of_figures
   * Update ORM: ArmyListRepositorySqlite, ArmyRepositorySqlite
