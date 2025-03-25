@@ -50,7 +50,7 @@
   * Every unit belonging to another army list counts a ally
 
 ### ArmyListControl
-* Display MainModel Points in ArmyList listboxes
+* Display MainModel Points in ArmyList listboxes (2x)
 * Add filter to only display main models of army list where real tin models are owned
 * When I doulbe click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
 * When I double click on a main model in the army list and a unit is selected in the army tree the main model is added to the selected unit
@@ -62,6 +62,7 @@
 ## ArmyTreeControl
 * Replace expand and collapse buttons with one button for expand and one button for collapse. For each klick on the button the army tree is expanded/collapsed by one level
 * Change order of main models in unit by moving the main models inside the unit
+  * OR sord main models in get-method of MainModel.children with sort order characters first then MainModel.points
 * Display items in different foreground color
 * Display ArmyCategoryPoints
 * When I drop a main model on an empty space in the army tree a new unit is created.
