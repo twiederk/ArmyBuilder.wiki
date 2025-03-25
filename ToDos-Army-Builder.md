@@ -16,9 +16,9 @@
 
 # To-Dos
 * Add example army of dwarves containing Long Drong (ExampleArmy_Dwarves_4.pdf)
-* Find rules of drunken miner
 * Update SQL verfication statements
 * Test if publish warning is fixed
+
 
 
 # Ideas
