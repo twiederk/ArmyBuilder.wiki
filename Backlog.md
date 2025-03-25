@@ -81,17 +81,17 @@
 
 
 # Database
-|Army List|Points|Equip|Options|Images|
-|:--------|:----:|:---:|:-----:|:----:|
-|High Elves|✅|✅|✅|✅|
-|Dwarves|✅|✅|✅|✅|
-|Dark Elves|✅||||
-|Orcs & Goblins|||||
-|Empire|||||
-|Chaos|||||
-|Skaven|||||
-|Undead|||||
-|Wood Elves|||||
+|Army List|Points|Equip|Options|Images|Figures|
+|:--------|:----:|:---:|:-----:|:----:|:-----:|
+|High Elves|✅|✅|✅|✅|✅|
+|Dwarves|✅|✅|✅|✅|✅|
+|Dark Elves|✅|||||
+|Orcs & Goblins||||||
+|Empire||||||
+|Chaos||||||
+|Skaven||||||
+|Undead||||||
+|Wood Elves||||||
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
 * Add profile points to all army lists
