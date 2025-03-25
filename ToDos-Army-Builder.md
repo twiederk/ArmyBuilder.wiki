@@ -16,8 +16,6 @@
 
 # To-Dos
 * Add number of real models to database
-  * Add main_model.number_of_figures
-  * Add army_main_model.number_of_figures
   * Update ORM: ArmyListRepositorySqlite, ArmyRepositorySqlite
   * Fill main_model.number_of_figures with data from excel or access file(s)
 * Add example army of dwarves containing Long Drong (ExampleArmy_Dwarves_4.pdf)
