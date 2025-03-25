@@ -16,8 +16,6 @@
 
 # To-Dos
 * Add number of real models to database
-  * Add MainModel.NumberOfFigures
-  * Display MainModel.NumberOfFigures below image: Anzahl der Figuren: 10
   * Update MainModel.Clone()
   * Add main_model.number_of_figures
   * Add army_main_model.number_of_figures
