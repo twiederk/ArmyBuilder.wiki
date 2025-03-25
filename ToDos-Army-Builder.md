@@ -2,7 +2,7 @@
 ## Business
 * Add number of real models to database
   * Display number of real miniatures of main models
-* Add more troopers of dwarven army: ✅ Spearmen, ✅ Bugmans, ✅ Long Drongs, Drunken Miner, 
+* Add more troopers of dwarven army: ✅ Spearmen, ✅ Bugmans, ✅ Long Drongs, Drunken Miner
 * ✅ Enter examples armies of army list books: high elves, dwarves
   * ✅ Scan example armies and add them to resources
 * ✅ Delete duplicate profiles of dark elf army
