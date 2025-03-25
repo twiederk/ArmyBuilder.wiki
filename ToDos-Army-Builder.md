@@ -2,7 +2,7 @@
 ## Business
 * Add number of real models to database
   * Display number of real miniatures of main models
-* Add more troopers of dwarven army: ✅ Spearmen, ✅ Bugmans, ✅ Long Drongs, Drunken Miner
+* ✅ Add more troopers of dwarven army: ✅ Spearmen, ✅ Bugmans, ✅ Long Drongs
 * ✅ Enter examples armies of army list books: high elves, dwarves
   * ✅ Scan example armies and add them to resources
 * ✅ Delete duplicate profiles of dark elf army
@@ -26,7 +26,7 @@
 * Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 * Display additional attack of pistol in profile
-
+* What to do with drunken dwarfs minatures (Dwarf_DrunkenMiner.jpg)
 
 # Know-How
 
