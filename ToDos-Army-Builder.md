@@ -5,12 +5,12 @@
 * ✅ Add more troopers of dwarven army: ✅ Spearmen, ✅ Bugmans, ✅ Long Drongs
 * ✅ Enter examples armies of army list books: high elves, dwarves
   * ✅ Scan example armies and add them to resources
-* ✅ Delete duplicate profiles of dark elf army
-* ✅ Fix publish warning: Warning MSB3331: Unable to apply publish properties for item "db\armybuilder.db".
 
 
 
 ## Technical
+* ✅ Delete duplicate profiles of dark elf army
+* ✅ Fix publish warning: Warning MSB3331: Unable to apply publish properties for item "db\armybuilder.db".
 
 
 
