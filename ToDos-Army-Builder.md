@@ -17,9 +17,8 @@
 # To-Dos
 ## Image gallery
 * Allow to circle through the list of figures
-  * Add next and previous button
-  * Display index of current image and total number of image: "2 / 5"
   * Display number of figures
+  * Display index of current image and total number of image: "2 / 5"
 * Create table figure (see Zinnfigurenliste.accdb)
 * Fill figure table with data from Zinnfigurenliste.accdb
 * Create table main_model_figure with columns id, main_model_id, figure_id
