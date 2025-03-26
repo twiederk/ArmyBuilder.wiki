@@ -15,7 +15,6 @@
 
 
 # To-Dos
-* Test if publish warning is fixed
 * DoD
 
 
