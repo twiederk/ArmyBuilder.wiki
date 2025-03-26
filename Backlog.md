@@ -1,4 +1,10 @@
 # Domain
+* Zweihändige Waffe should display star (*) at initative value in profile instead of strength
+* Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
+* Display additional attack of pistol in profile
+* What to do with drunken dwarfs minatures (Dwarf_DrunkenMiner.jpg)
+* Create class ArmyListMainModel and ArmyMainModel. Both inherit from MainModel
+* Remove all warnings of publish process
 * Magic items can modify different values of a profile, one solution would be to add a profile to each item. This profile contains the values to modify the existing profile of the single model. By applying this item profile to the single profile all combination of bonus are supported.
 * The table main_model doesn't need the columns standard bearer and musician. This is only needed by the table army_main_model
 * Add ArmyList enum to simplify SQL statements and ORM mapping
@@ -92,6 +98,8 @@
 |Skaven||||||
 |Undead||||||
 |Wood Elves||||||
+* Add description of Bugmans Runenaxt and Bugmans Bierkrug
+* Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
 * Add profile points to all army lists
