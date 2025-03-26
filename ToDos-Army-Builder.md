@@ -3,6 +3,7 @@
 * ✅ Display MainModel Points in ArmyList listboxes
 * ✅ Add description of Bugmans Runenaxt and Bugmans Bierkrug
 * ✅ Display in different color when old and new points are different (MainModelControl)
+* Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 * Allow more than one image per main model (ImageGallery)
   * this would allow to add standard bearer, musician and specific champions to trooper
   * also characters with different equipment could be shown
