@@ -18,6 +18,7 @@
 
 
 # To-Dos
+## Image gallery
 * Create Figure class with properties: Id, Count, ImagePath
 * MainModel.Figures = List<Figure>
 * Display image of MainModel.Figures[0]
@@ -30,7 +31,33 @@
 * Update ORM mapping in ArmyListRepositorySql
 * What about main models belonging to an army, does it need image data?
 
+## Champions
+### Elfen
+* Bogenschützen
+* Drachenprinzen von Caledor
+* Ellyrianische Grenzreiter
+* Jungferngarde der Immerkönigin
+* Phönixgarde
+* Schattenkrieger
+* Schwertmeister von Hoeth
+* Seegarde von Lothern
+* Silberhelme
+* Speerträger
+* Weiße Löwen von Chrace
+* Zwillingsklinge
 
+### Zwerge
+* Armbrustschützen
+* Bergwerker
+* Bugman
+* Eisenbrecher
+* Hammerträger
+* Langbärte
+* Musketenschützen
+* Slayerpiraten
+* Speerträger
+* Trollslayer
+* Zwergenkrieger
 
 
 # Ideas
