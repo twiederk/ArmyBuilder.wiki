@@ -18,6 +18,18 @@
 
 
 # To-Dos
+* Create Figure class with properties: Id, Count, ImagePath
+* MainModel.Figures = List<Figure>
+* Display image of MainModel.Figures[0]
+* Allow to circle through the list of figures
+  * Add next and previous button
+* Create table figure (see Zinnfigurenliste.accdb)
+* Fill figure table with data from Zinnfigurenliste.accdb
+* Create table main_model_figure with columns id, main_model_id, figure_id
+* File main_model_figure for high elfs
+* Update ORM mapping in ArmyListRepositorySql
+* What about main models belonging to an army, does it need image data?
+
 
 
 
