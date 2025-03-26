@@ -16,14 +16,11 @@
 
 # To-Dos
 ## Image gallery
-* Allow to circle through the list of figures
-  * Display index of current image and total number of image: "2 / 5"
 * Create table figure (see Zinnfigurenliste.accdb)
 * Fill figure table with data from Zinnfigurenliste.accdb
 * Create table main_model_figure with columns id, main_model_id, figure_id
 * File main_model_figure for high elfs
 * Update ORM mapping in ArmyListRepositorySql
-* What about main models belonging to an army, does it need image data?
 
 
 
@@ -58,6 +55,7 @@
 
 # Ideas
 * Display equipment in MainModelControl
+* What about army main models, does they need figures?
 
 
 
