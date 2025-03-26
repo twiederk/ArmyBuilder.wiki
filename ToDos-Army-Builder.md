@@ -28,6 +28,7 @@
 * What to do with drunken dwarfs minatures (Dwarf_DrunkenMiner.jpg)
 * Create class ArmyListMainModel and ArmyMainModel. Both inherit from MainModel
 * Add description of Bugmans Runenaxt and Bugmans Bierkrug
+* Remove all warnings of publish process
 
 
 # Know-How
