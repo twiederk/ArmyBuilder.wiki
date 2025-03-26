@@ -3,7 +3,6 @@
 * ✅ Display MainModel Points in ArmyList listboxes
 * ✅ Add description of Bugmans Runenaxt and Bugmans Bierkrug
 * ✅ Display in different color when old and new points are different (MainModelControl)
-* Display equipment in MainModelControl
 
 
 ## Technical
@@ -15,6 +14,7 @@
 
 
 # Ideas
+* Display equipment in MainModelControl
 
 
 
