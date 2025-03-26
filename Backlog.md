@@ -56,14 +56,11 @@
   * Every unit belonging to another army list counts a ally
 
 ### ArmyListControl
-* Display MainModel Points in ArmyList listboxes (2x)
 * Add filter to only display main models of army list where real tin models are owned
 * When I doulbe click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
 * When I double click on a main model in the army list and a unit is selected in the army tree the main model is added to the selected unit
 
 ### MainModelControl
-* Display in different color when old and new points are different (MainModelControl)
-* Display equipment in MainModelControl
 
 ## ArmyTreeControl
 * Replace expand and collapse buttons with one button for expand and one button for collapse. For each klick on the button the army tree is expanded/collapsed by one level
@@ -98,7 +95,6 @@
 |Skaven||||||
 |Undead||||||
 |Wood Elves||||||
-* Add description of Bugmans Runenaxt and Bugmans Bierkrug
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
