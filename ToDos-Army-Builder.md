@@ -16,9 +16,7 @@
 
 # To-Dos
 ## Image gallery
-* Create Figure class with properties: Id, Count, ImagePath
-* MainModel.Figures = List<Figure>
-* Display image of MainModel.Figures[0]
+* Display number of figures from MainModel.Figures[0]
 * Allow to circle through the list of figures
   * Add next and previous button
   * Display index of current image and total number of image: "2 / 5"
