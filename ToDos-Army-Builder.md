@@ -16,9 +16,7 @@
 
 # To-Dos
 ## Image gallery
-* Create table figure (see Zinnfigurenliste.accdb)
 * Fill figure table with data from Zinnfigurenliste.accdb
-* Create table main_model_figure with columns id, main_model_id, figure_id
 * File main_model_figure for high elfs
 * Update ORM mapping in ArmyListRepositorySql
 * Delete the old solution
