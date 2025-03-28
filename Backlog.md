@@ -85,6 +85,7 @@
 |Orcs & Goblins||||||
 |Empire||||||
 |Chaos||||||
+|Chaos Dwarves ||||||
 |Skaven||||||
 |Undead||||||
 |Wood Elves||||||
