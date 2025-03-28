@@ -95,3 +95,14 @@
   * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * Check and fix equipment of army lists
 * Check and fix equipment options of army lists
+* Using wrong image, because correct images is missing
+
+|Id|Name|producer|
+|:--------|:----:|:---:|
+|96|Jungferngarde|Eigenproduktion|
+|98|Phönixgarde|Eigenproduktion|
+|100|Seegarde von Lothern|Eigenproduktion|
+|102|Schattenkrieger|Eigenproduktion|
+|104|Silberhelme|Eigenproduktion|
+|108|Zwillingsklinge|Eigenproduktion|
+|111|Standartenträger der Hochelfen|Fremdfirma|
