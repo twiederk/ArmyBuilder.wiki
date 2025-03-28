@@ -16,7 +16,6 @@
 
 # To-Dos
 ## Image gallery
-* Fill figure table with data from Zinnfigurenliste.accdb
 * File main_model_figure for high elfs
 * Update `ArmyViewModel.loadImage` line 116
   * `string filePath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "images", relativePath);`
