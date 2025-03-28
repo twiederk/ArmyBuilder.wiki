@@ -16,10 +16,9 @@
 
 # To-Dos
 ## Image gallery
-* File main_model_figure for high elfs
+* Update ORM mapping in ArmyListRepositorySql
 * Update `ArmyViewModel.loadImage` line 116
   * `string filePath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "images", relativePath);`
-* Update ORM mapping in ArmyListRepositorySql
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
