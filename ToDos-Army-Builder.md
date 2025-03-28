@@ -60,7 +60,7 @@
 # Ideas
 * Display equipment in MainModelControl
 * What about army main models, does they need figures?
-
+* Rename directory and image name from human to empire
 
 
 # Know-How
