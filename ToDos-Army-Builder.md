@@ -17,6 +17,7 @@
 # To-Dos
 ## Image gallery
 * Update ORM mapping in ArmyListRepositorySql
+  * Fix ArmyListRepositorySqlite.MainModel
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
