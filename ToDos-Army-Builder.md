@@ -54,7 +54,7 @@
 
 
 # Ideas
-* Display equipment in MainModelControl
+* Display equipment in MainModelControl as a single, read-only line like in print out
 * What about army main models, does they need figures?
 * Rename directory and image name from human to empire
 
