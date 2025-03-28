@@ -17,8 +17,6 @@
 # To-Dos
 ## Image gallery
 * Update ORM mapping in ArmyListRepositorySql
-* Update `ArmyViewModel.loadImage` line 116
-  * `string filePath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "images", relativePath);`
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
