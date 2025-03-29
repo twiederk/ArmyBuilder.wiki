@@ -71,6 +71,17 @@ INSERT INTO slot VALUES(4933,47369,41,0,0,3); -- Light Armor
 INSERT INTO slot VALUES(4934,47369,5,0,0,0); -- Spear
 ```
 
+## Add figure to main model
+```
+SELECT id, name, image_path FROM figure WHERE image_path LIKE '%HighElf_SeaGuardOfLothern_Musician.jpg';
+=> 86
+
+SELECT id, name FROM main_model WHERE name LIKE '%Lothern%' AND army_list_id = 7;
+=> 11905
+
+SELECT max(id) + 1 FROM main_model_figure;
+INSERT INTO main_model_figure VALUES(79,11905,86);
+```
 
 
 # SQL statements
