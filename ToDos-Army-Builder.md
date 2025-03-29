@@ -3,7 +3,6 @@
 * ✅ Display MainModel Points in ArmyList listboxes
 * ✅ Add description of Bugmans Runenaxt and Bugmans Bierkrug
 * ✅ Display in different color when old and new points are different (MainModelControl)
-* Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 * Allow more than one image per main model (ImageGallery)
   * this would allow to add standard bearer, musician and specific champions to trooper
   * also characters with different equipment could be shown
@@ -16,9 +15,6 @@
 
 # To-Dos
 ## Image gallery
-* Use all images of high elf army list
-  * Add colored images of Seegarde von Lothern
-  * Check if all images of high elf army list are in excel file
 * Use all images of dwarven army list
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
@@ -27,6 +23,14 @@
 
 
 
+
+
+# Ideas
+* Display equipment in MainModelControl as a single, read-only line like in print out
+* What about army main models, does they need figures?
+* Rename directory and image name from human to empire
+* What to do with image: `HighElf_Musician.jpg`
+* Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 ## Champions
 ### Elfen
 * Bogenschützen
@@ -54,13 +58,6 @@
 * Speerträger
 * Trollslayer
 * Zwergenkrieger
-
-
-# Ideas
-* Display equipment in MainModelControl as a single, read-only line like in print out
-* What about army main models, does they need figures?
-* Rename directory and image name from human to empire
-
 
 # Know-How
 
