@@ -17,6 +17,8 @@
 # To-Dos
 ## Image gallery
 * Use all images of high elf army list
+  * Add colored images of Seegarde von Lothern
+  * Check if all images of high elf army list are in excel file
 * Use all images of dwarven army list
 * Catch error if image can't be found
 * Sort figures by number of figures
