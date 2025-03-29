@@ -21,7 +21,6 @@
   * Check if all images of high elf army list are in excel file
 * Use all images of dwarven army list
 * Catch error if image can't be found
-* Sort figures by number of figures
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
