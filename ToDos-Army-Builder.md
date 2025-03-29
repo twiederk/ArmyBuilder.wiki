@@ -16,8 +16,8 @@
 
 # To-Dos
 ## Image gallery
-* Update ORM mapping in ArmyListRepositorySql
-  * Add test/asserts for main models with errors (Armeestandarte, Jungferngarde, PhoenixGarde)
+* Use all images of high elf army list
+* Use all images of dwarven army list
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
