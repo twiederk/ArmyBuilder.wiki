@@ -18,8 +18,6 @@
 ## Image gallery
 * Update ORM mapping in ArmyListRepositorySql
   * Add test/asserts for main models with errors (Armeestandarte, Jungferngarde, PhoenixGarde)
-  * Fix ArmyListRepositorySqlite.MainModel
-  * Try with inner join instead of left join
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
