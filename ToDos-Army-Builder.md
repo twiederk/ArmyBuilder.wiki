@@ -14,7 +14,6 @@
 
 
 # To-Dos
-## Image gallery
 * Use all images of dwarven army list
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
