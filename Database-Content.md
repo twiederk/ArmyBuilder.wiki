@@ -51,7 +51,13 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
   * The existing item must be added to slot selection
   * The new item(s) must be added to slot selection
 
-## Add new main model
+## Figures
+```
+-- displays images which are not assigned to a main model for high elf army list
+SELECT f.id AS figure_id, image_path, mmf.main_model_id FROM figure f LEFT JOIN main_model_figure mmf ON f.id = mmf.figure_id WHERE army_list_id = 7 ORDER BY mmf.main_model_id;
+```
+
+### Add new main model
 
 ```
 SELECT max(id) + 1 FROM main_model;
