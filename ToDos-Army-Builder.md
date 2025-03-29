@@ -18,6 +18,7 @@
 ## Image gallery
 * Use all images of high elf army list
 * Use all images of dwarven army list
+* Catch error if image can't be found
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
