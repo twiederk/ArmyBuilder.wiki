@@ -51,12 +51,6 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
   * The existing item must be added to slot selection
   * The new item(s) must be added to slot selection
 
-## Figures
-```
--- displays images which are not assigned to a main model for high elf army list
-SELECT f.id AS figure_id, image_path, mmf.main_model_id FROM figure f LEFT JOIN main_model_figure mmf ON f.id = mmf.figure_id WHERE army_list_id = 7 ORDER BY mmf.main_model_id;
-```
-
 ### Add new main model
 
 ```
@@ -77,7 +71,13 @@ INSERT INTO slot VALUES(4933,47369,41,0,0,3); -- Light Armor
 INSERT INTO slot VALUES(4934,47369,5,0,0,0); -- Spear
 ```
 
-## Add figure to main model
+## Figures
+```
+-- displays images which are not assigned to a main model for high elf army list
+SELECT f.id AS figure_id, image_path, mmf.main_model_id FROM figure f LEFT JOIN main_model_figure mmf ON f.id = mmf.figure_id WHERE army_list_id = 7 ORDER BY mmf.main_model_id;
+```
+
+### Add figure to main model
 ```
 SELECT id, name, image_path FROM figure WHERE image_path LIKE '%HighElf_SeaGuardOfLothern_Musician.jpg';
 => 86
