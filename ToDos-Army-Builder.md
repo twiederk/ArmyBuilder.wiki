@@ -12,7 +12,6 @@
 
 
 # To-Dos
-* Use all images of dwarven army list
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
@@ -27,6 +26,7 @@
 * What about army main models, does they need figures?
 * Rename directory and image name from human to empire
 * What to do with image: `HighElf_Musician.jpg`
+* Use all images of dwarven army list
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
 ## Champions
 ### Elfen
