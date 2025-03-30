@@ -1,7 +1,18 @@
+* Use all images of dwarven army list
+* Display equipment in MainModelControl as a single, read-only line like in print out
+* Display additional attack of pistol in profile
+* Allow to edit army name
+* Allow to edit unit name
+* Allow to edit author name
+
+
 # Domain
+* Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
+* What about army main models, does they need figures?
+* Rename directory and image name from human to empire
+* What to do with image: `HighElf_Musician.jpg`
 * Zweihändige Waffe should display star (*) at initative value in profile instead of strength
 * Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
-* Display additional attack of pistol in profile
 * What to do with drunken dwarfs minatures (Dwarf_DrunkenMiner.jpg)
 * Create class ArmyListMainModel and ArmyMainModel. Both inherit from MainModel
 * Remove all warnings of publish process
@@ -40,9 +51,6 @@
 
 ## ArmyView
 * Display description of (magic) items
-* Allow to edit army name
-* Allow to edit unit name
-* Allow to edit author name
 * Add icon in menu to each menu option
 * Allies
   * Display drop down containing allied army lists
