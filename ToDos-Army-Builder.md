@@ -14,6 +14,7 @@
 # To-Dos
 * Delete the old solution
   * Delete from database 
+* Update SQL verification statements
 * DoD
 
 
