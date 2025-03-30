@@ -81,9 +81,9 @@ SELECT COUNT(*) FROM slot;
 SELECT COUNT(*) FROM slot_selection;
 -- => 72
 SELECT count(*) FROM figure;
--- => 461
+-- => 463
 SELECT count(*) FROM main_model_figure;
--- => 70
+-- => 110
 ```
 
 ## Select statements
