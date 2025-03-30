@@ -13,10 +13,11 @@
 
 # To-Dos
 * Check all images of high elf army list
-  * Champion is missing `HighElf_Champion_with_Sword_bemalt.JPG`
+  * Champion: `HighElf_Champion_with_Sword_bemalt.JPG`
   * Grenzreiter Champion: `HighElf_BorderRider_Fighter.jpg`
   * Drachenprinzen Champion: `HighElf_Dragonprince_Fighter.jpg`
   * Drache, Großer Drache, Kaiserdrache: `HighElf_Dragon.jpg`
+  * Champion, Held, General: `HighElf_Fighter2_Sword_Dagger.jpg`
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
