@@ -13,8 +13,6 @@
 
 # To-Dos
 * Delete the old solution
-  * Delete MainModel.ImagePath, MainModel.NumberOfFigures
-  * Delete ORM in Repositories
   * Delete from database 
 * DoD
 
