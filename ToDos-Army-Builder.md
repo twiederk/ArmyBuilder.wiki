@@ -12,6 +12,7 @@
 
 
 # To-Dos
+* Check all images of high elf army list
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
