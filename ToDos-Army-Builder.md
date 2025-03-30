@@ -1,9 +1,9 @@
 # Requirements
 ## Business
+* ✅ Allow more than one image per main model (Figure Management, ImageGallery)
 * ✅ Display MainModel Points in ArmyList listboxes
 * ✅ Add description of Bugmans Runenaxt and Bugmans Bierkrug
 * ✅ Display in different color when old and new points are different (MainModelControl)
-* Allow more than one image per main model (ImageGallery)
 
 
 
@@ -12,7 +12,6 @@
 
 
 # To-Dos
-* Update SQL verification statements
 * DoD
 
 
