@@ -16,6 +16,7 @@
   * Grenzreiter Champion: `HighElf_BorderRider_Fighter.jpg`
   * Drachenprinzen Champion: `HighElf_Dragonprince_Fighter.jpg`
   * Seegarde von Lothern Champion: `HighElf_SeaGuardOfLothern_Champion_bemalt.JPG`
+  * Silberhelme Champion: `HighElf_SilverHelmFighter.jpg`
   * Drache, Großer Drache, Kaiserdrache: `HighElf_Dragon.jpg`
   * Champion, Held, General: `HighElf_Fighter2_Sword_Dagger.jpg`
   * Champion: `HighElf_Fighter3_Sword_Bow.jpg`
