@@ -15,6 +15,8 @@
 
 # To-Dos
 Check why the databases show different sum of all models. What what the two new models I added (dragon, champion with sword and dagger)
+* Is the champion with sword and dagger the same image as twin blade
+* New figure entries must have number_of_figures = 0
 
 
 # Ideas
