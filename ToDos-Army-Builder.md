@@ -26,7 +26,7 @@
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
   * Delete from database 
-
+* DoD
 
 
 
