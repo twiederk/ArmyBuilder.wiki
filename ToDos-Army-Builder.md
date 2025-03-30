@@ -14,7 +14,7 @@
 
 
 # To-Dos
-
+Check why the databases show different sum of all models. What what the two new models I added (dragon, champion with sword and dagger)
 
 
 # Ideas
