@@ -72,10 +72,18 @@ INSERT INTO slot VALUES(4934,47369,5,0,0,0); -- Spear
 ```
 
 ## Figures
+
+### How to check images
+
 ```
 -- displays images which are not assigned to a main model for high elf army list
 SELECT f.id AS figure_id, image_path, mmf.main_model_id FROM figure f LEFT JOIN main_model_figure mmf ON f.id = mmf.figure_id WHERE army_list_id = 7 ORDER BY mmf.main_model_id;
 ```
+
+* Copy all image files to separate directory. Open ArmyBuilder
+* Put separate directory and ArmyBuilder side-by-side
+* Check each image from the separate directory if it is shown by the right main model in the ArmyBuilder.
+
 
 ### Add figure to main model
 ```
