@@ -12,16 +12,6 @@
 
 
 # To-Dos
-* Check all images of high elf army list
-  * Grenzreiter Champion: `HighElf_BorderRider_Fighter.jpg`
-  * Drachenprinzen Champion: `HighElf_Dragonprince_Fighter.jpg`
-  * Seegarde von Lothern Champion: `HighElf_SeaGuardOfLothern_Champion_bemalt.JPG`
-  * Silberhelme Champion: `HighElf_SilverHelmFighter.jpg`
-  * Weiße Löwen Champion: `HighElf_WhiteLion_Fighter.jpg`
-  * Drache, Großer Drache, Kaiserdrache: `HighElf_Dragon.jpg`
-  * Champion, Held, General: `HighElf_Fighter2_Sword_Dagger.jpg`
-  * Champion: `HighElf_Fighter3_Sword_Bow.jpg`
-  * Champion: `HighElf_Champion_with_Sword_bemalt.JPG`
 * Delete the old solution
   * Delete MainModel.ImagePath, MainModel.NumberOfFigures
   * Delete ORM in Repositories
@@ -39,6 +29,11 @@
 * What to do with image: `HighElf_Musician.jpg`
 * Use all images of dwarven army list
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
+  * Grenzreiter Champion : HighElf_BorderRider_Fighter.jpg (79)
+  * Drachenprinzen Champion: HighElf_Dragonprince_Fighter.jpg (82)
+  * Seegarde von Lothern Champion: HighElf_SeaGuardOfLothern_Champion_bemalt.JPG (501)
+  * Silberhelme Champion: HighElf_SilverHelmFighter.jpg (84)
+  * Weiße Löwen Champion: HighElf_WhiteLion_Fighter.jpg (74)
 ## Champions
 ### Elfen
 * Bogenschützen
