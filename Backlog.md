@@ -2,7 +2,7 @@
 * Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
 * What about army main models, does they need figures?
 * Rename directory and image name from human to empire
-* What to do with image: `HighElf_Musician.jpg`
+* Images not assigned to any main model: `HighElf_Musician.jpg`, `Dwarf_Musician.jpg`, `Dwarf_DrunkenMiner.jpg`
 * Zweihändige Waffe should display star (*) at initative value in profile instead of strength
 * Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
 * What to do with drunken dwarfs minatures (Dwarf_DrunkenMiner.jpg)
