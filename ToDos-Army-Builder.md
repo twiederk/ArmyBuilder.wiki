@@ -18,6 +18,9 @@
 
 
 # Ideas
+* Assign common standard bearer to all units which don't have a specific standard bearer
+* Assing common musician to all units which don't have a specific musician
+
 
 # Know-How
 
