@@ -90,6 +90,26 @@
 |Undead||||||
 |Wood Elves||||||
 
+
+* Add equipment option to dragons to add wings
+* Checkout https://www.sqliteexpert.com/
+* Add profile points to all army lists
+  * When all profiles have correct points delete column main_model.points and property MainModel.Points
+* Check and fix equipment of army lists
+* Check and fix equipment options of army lists
+* Using wrong image, because correct images is missing
+
+|Id|Name|producer|
+|:--------|:----:|:---:|
+|96|Jungferngarde|Eigenproduktion|
+|98|Phönixgarde|Eigenproduktion|
+|100|Seegarde von Lothern|Eigenproduktion|
+|102|Schattenkrieger|Eigenproduktion|
+|104|Silberhelme|Eigenproduktion|
+|108|Zwillingsklinge|Eigenproduktion|
+|111|Standartenträger der Hochelfen|Fremdfirma|
+|216|Zwergen Champion mit Schwert|Games Workshop|
+
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
   * Grenzreiter Champion : HighElf_BorderRider_Fighter.jpg (79)
   * Drachenprinzen Champion: HighElf_Dragonprince_Fighter.jpg (82)
@@ -123,21 +143,3 @@
 * Speerträger
 * Trollslayer
 * Zwergenkrieger
-
-* Add equipment option to dragons to add wings
-* Checkout https://www.sqliteexpert.com/
-* Add profile points to all army lists
-  * When all profiles have correct points delete column main_model.points and property MainModel.Points
-* Check and fix equipment of army lists
-* Check and fix equipment options of army lists
-* Using wrong image, because correct images is missing
-
-|Id|Name|producer|
-|:--------|:----:|:---:|
-|96|Jungferngarde|Eigenproduktion|
-|98|Phönixgarde|Eigenproduktion|
-|100|Seegarde von Lothern|Eigenproduktion|
-|102|Schattenkrieger|Eigenproduktion|
-|104|Silberhelme|Eigenproduktion|
-|108|Zwillingsklinge|Eigenproduktion|
-|111|Standartenträger der Hochelfen|Fremdfirma|
