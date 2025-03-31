@@ -80,7 +80,7 @@
 |Army List|Points|Equip|Options|Images|Figures|
 |:--------|:----:|:---:|:-----:|:----:|:-----:|
 |High Elves|✅|✅|✅|✅|✅|
-|Dwarves|✅|✅|✅|✅||
+|Dwarves|✅|✅|✅|✅|✅|
 |Dark Elves|✅|||||
 |Orcs & Goblins||||||
 |Empire||||||
