@@ -23,6 +23,7 @@
 * Assign common standard bearer to all units which don't have a specific standard bearer
 * Assing common musician to all units which don't have a specific musician
 * Display more info of figure next to the image
+* Display points of mount in listbox of SelectMountWindow
 
 
 
