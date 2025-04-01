@@ -15,7 +15,8 @@
 
 
 # To-Dos
-
+* Display additional attack of pistol in profile
+  * Pistol is RangedWeapon, not a MeleeWeapon
 
 
 
