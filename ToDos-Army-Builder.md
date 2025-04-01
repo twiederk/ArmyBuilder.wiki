@@ -15,8 +15,6 @@
 
 # To-Dos
 * Bug: ArmyListMainModelViewModel.MainModel is null
-* Add image Dwarf_Fighter4_Sword.jpg to be "copied if newer"
-* Add image Dwarf_Fighter4_Sword.jpg to be include in publish
 
 
 
