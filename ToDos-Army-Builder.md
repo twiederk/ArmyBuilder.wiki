@@ -2,7 +2,7 @@
 ## Business
 * ✅ Use all images of dwarven army list
 * ✅ Display additional attack of pistol in profile
-* Zweihändige Waffe should display star (*) at initative value in profile instead of strength
+* ✅ Zweihändige Waffe should display star (*) at initative value in profile instead of strength
 * Display equipment in MainModelControl as a single, read-only line like in print out
 * Allow to edit army name
 * Allow to edit unit name
@@ -15,8 +15,6 @@
 
 
 # To-Dos
-* Display additional attack of pistol in profile
-  * Pistol is RangedWeapon, not a MeleeWeapon
 
 
 
