@@ -14,7 +14,7 @@
 
 
 # To-Dos
-* Bug: ArmyListMainModelViewModel.MainModel is null
+
 
 
 
