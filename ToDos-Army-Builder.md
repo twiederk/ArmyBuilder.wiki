@@ -15,7 +15,8 @@
 
 
 # To-Dos
-
+* Allow to edit army name
+* Allow to edit author name
 
 
 # Ideas
