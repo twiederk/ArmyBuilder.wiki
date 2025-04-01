@@ -4,7 +4,7 @@
 * Rename directory and image name from human to empire
 * Images not assigned to any main model: `HighElf_Musician.jpg`, `Dwarf_Musician.jpg`, `Dwarf_DrunkenMiner.jpg`
 * Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
-* What to do with drunken dwarfs minatures (Dwarf_DrunkenMiner.jpg)
+* What to do with drunken dwarfs minatures (`Dwarf_DrunkenMiner.jpg`)
 * Create class ArmyListMainModel and ArmyMainModel. Both inherit from MainModel
 * Remove all warnings of publish process
 * Magic items can modify different values of a profile, one solution would be to add a profile to each item. This profile contains the values to modify the existing profile of the single model. By applying this item profile to the single profile all combination of bonus are supported.
