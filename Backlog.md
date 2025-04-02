@@ -1,4 +1,11 @@
 # Domain
+* Fix publish warings for
+  * images\highelves\highelf_priceimrik.jpg
+  * images\highelves\highelf_repeatingbolder.jpg
+  * images\highelves\highelf_repeatingbolder_bemalt.jpg
+  * images\highelves\highelf_silverhelmstandardbearer.jpg
+  * images\highelves\highelf_twinblade2.jpg
+  * images\highelves\highelf_wizard1_horse.jpg
 * Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
 * What about army main models, does they need figures?
 * Rename directory and image name from human to empire
