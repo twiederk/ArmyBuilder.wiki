@@ -28,7 +28,10 @@
   * images\highelves\highelf_wizard1_horse.jpg
 
 
+
 # To-Dos
+* Display description of (magic) items
+  * Diplay also description in TextBox not only in Combo
 
 
 
