@@ -56,8 +56,6 @@
 
 ## ArmyTreeControl
 * ⭐ Replace expand and collapse buttons with one button for expand and one button for collapse. For each klick on the button the army tree is expanded/collapsed by one level
-* ⭐ Sort main models in get-method of MainModel.children with sort order characters first then MainModel.points
-* Change order of main models in unit by moving the main models inside the unit
 * Display items in different foreground color
 * Display ArmyCategoryPoints
 * When I drop a main model on an empty space in the army tree a new unit is created.
