@@ -1,11 +1,4 @@
 # Domain
-* Fix publish warings for
-  * images\highelves\highelf_priceimrik.jpg
-  * images\highelves\highelf_repeatingbolder.jpg
-  * images\highelves\highelf_repeatingbolder_bemalt.jpg
-  * images\highelves\highelf_silverhelmstandardbearer.jpg
-  * images\highelves\highelf_twinblade2.jpg
-  * images\highelves\highelf_wizard1_horse.jpg
 * Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
 * What about army main models, does they need figures?
 * Rename directory and image name from human to empire
@@ -48,7 +41,7 @@
 
 
 ## ArmyView
-* ⭐ Display description of (magic) items
+* Display description of (magic) items
 * Add icon in menu to each menu option
 * Allies
   * Display drop down containing allied army lists
@@ -59,7 +52,11 @@
 * When I double click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
 * When I double click on a main model in the army list and a unit is selected in the army tree the main model is added to the selected unit
 
+
 ### MainModelControl
+* Display more info of figure next to the image
+* Display points of single model in MainModelControl
+
 
 ## ArmyTreeControl
 * Display items in different foreground color
@@ -69,6 +66,7 @@
 
 
 ## SelectMountWindow
+* Display points of mount in listbox of SelectMountWindow
 * Display Profile in SelectMountWindow (see screenshot-000539 - 000541)
 
 
@@ -94,6 +92,8 @@
 |Wood Elves||||||
 
 
+* Assign common standard bearer to all units which don't have a specific standard bearer
+* Assing common musician to all units which don't have a specific musician
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
 * Add profile points to all army lists
