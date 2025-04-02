@@ -7,6 +7,8 @@
 * ✅ Allow to edit army name
 * ✅ Allow to edit author name
 * ✅ Allow to edit unit name
+* ✅ Sort main models in get-method of MainModel.children with sort order characters first then MainModel.points
+
 
 
 
