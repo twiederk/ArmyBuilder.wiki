@@ -41,7 +41,6 @@
 
 
 ## ArmyView
-* Display description of (magic) items
 * Add icon in menu to each menu option
 * Allies
   * Display drop down containing allied army lists
@@ -55,7 +54,6 @@
 
 ### MainModelControl
 * Display more info of figure next to the image
-* Display points of single model in MainModelControl
 
 
 ## ArmyTreeControl
@@ -66,7 +64,6 @@
 
 
 ## SelectMountWindow
-* Display points of mount in listbox of SelectMountWindow
 * Display Profile in SelectMountWindow (see screenshot-000539 - 000541)
 
 
@@ -113,12 +110,6 @@
 |111|Standartenträger der Hochelfen|Fremdfirma|
 |216|Zwergen Champion mit Schwert|Games Workshop|
 
-* ⭐ Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
-  * Grenzreiter Champion : HighElf_BorderRider_Fighter.jpg (79)
-  * Drachenprinzen Champion: HighElf_Dragonprince_Fighter.jpg (82)
-  * Seegarde von Lothern Champion: HighElf_SeaGuardOfLothern_Champion_bemalt.JPG (501)
-  * Silberhelme Champion: HighElf_SilverHelmFighter.jpg (84)
-  * Weiße Löwen Champion: HighElf_WhiteLion_Fighter.jpg (74)
 ## Champions
 ### Elfen
 * Bogenschützen
