@@ -4,8 +4,8 @@
 * ✅ Display additional attack of pistol in profile
 * ✅ Zweihändige Waffe should display star (*) at initative value in profile instead of strength
 * ✅ Display equipment in MainModelControl as a single, read-only line like in print out
-* Allow to edit army name
-* Allow to edit author name
+* ✅ Allow to edit army name
+* ✅ Allow to edit author name
 * Allow to edit unit name
 
 
@@ -16,8 +16,9 @@
 
 
 # To-Dos
-* Allow to edit army name
-* Allow to edit author name
+* Support Neu Button
+* Support Delete Button
+* Remove old Delete Button
 
 
 # Ideas
