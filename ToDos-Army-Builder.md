@@ -19,7 +19,7 @@
 
 
 ## Technical
-* Fix publish warings for
+* ✅ Fix publish warings for
   * images\highelves\highelf_priceimrik.jpg
   * images\highelves\highelf_repeatingbolder.jpg
   * images\highelves\highelf_repeatingbolder_bemalt.jpg
