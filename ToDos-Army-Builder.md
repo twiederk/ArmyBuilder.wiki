@@ -8,6 +8,7 @@
 * ✅ Allow to edit author name
 * ✅ Allow to edit unit name
 * ✅ Sort main models in get-method of MainModel.children with sort order characters first then MainModel.points
+* Replace expand and collapse buttons with one button for expand and one button for collapse. For each klick on the button the army tree is expanded/collapsed by one level
 
 
 
