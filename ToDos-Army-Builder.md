@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Change colors of nodes in army tree
+* ✅ Change colors of nodes in army tree
 * Complete dark elf army list
   * Equipment
   * Equipment options
