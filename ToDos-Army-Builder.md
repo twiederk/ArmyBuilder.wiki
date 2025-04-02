@@ -1,13 +1,13 @@
 # Requirements
 ## Business
 * ✅ Change colors of nodes in army tree
+* ✅ Display points of mount in listbox of SelectMountWindow
 * Complete dark elf army list
   * Equipment
   * Equipment options
   * Images
   * Figures
 * Display description of (magic) items
-* Display points of mount in listbox of SelectMountWindow
 * Display points of single model in MainModelControl
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
   * Grenzreiter Champion : HighElf_BorderRider_Fighter.jpg (79)
