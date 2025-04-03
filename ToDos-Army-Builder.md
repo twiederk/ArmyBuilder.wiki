@@ -2,12 +2,12 @@
 ## Business
 * ✅ Change colors of nodes in army tree
 * ✅ Display points of mount in listbox of SelectMountWindow
+* ✅ Display description of (magic) items
 * Complete dark elf army list
   * Equipment
   * Equipment options
   * Images
   * Figures
-* Display description of (magic) items
 * Display points of single model in MainModelControl
   * SingleModel.NamePoints
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
@@ -31,9 +31,6 @@
 
 
 # To-Dos
-* Display description of (magic) items
-  * Diplay also description in TextBox not only in Combo
-    * Item.Name => Name + Description
 
 
 
@@ -41,6 +38,5 @@
 * Support chaos mutations
 
 
+
 # Know-How
-
-
