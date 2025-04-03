@@ -9,6 +9,7 @@
   * Figures
 * Display description of (magic) items
 * Display points of single model in MainModelControl
+  * SingleModel.NamePoints
 * Add champions of regiments as main models, like Champion der Schwertmeister von Hoeth
   * Grenzreiter Champion : HighElf_BorderRider_Fighter.jpg (79)
   * Drachenprinzen Champion: HighElf_Dragonprince_Fighter.jpg (82)
@@ -32,11 +33,12 @@
 # To-Dos
 * Display description of (magic) items
   * Diplay also description in TextBox not only in Combo
+    * Item.Name => Name + Description
 
 
 
 # Ideas
-
+* Support chaos mutations
 
 
 # Know-How
