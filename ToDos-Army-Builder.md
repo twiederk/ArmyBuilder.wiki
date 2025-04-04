@@ -18,11 +18,21 @@
 
 
 # To-Dos
+* Armeestandarte
+  * Missing slot: Misc
+* General
+  * Missing slot: Misc (2x)
+* Großzauberer
+  * Missing slot: Misc (2x)
+* Held
+  * Missing slot: Misc
+
 
 
 
 # Ideas
 * Support chaos mutations
+* Increase size of button in toolbar of StartView
 
 
 
