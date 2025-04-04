@@ -2,7 +2,6 @@
 * Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
 * What about army main models, does they need figures?
 * Rename directory and image name from human to empire
-* Images not assigned to any main model: `HighElf_Musician.jpg`, `Dwarf_Musician.jpg`, `Dwarf_DrunkenMiner.jpg`
 * Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
 * What to do with drunken dwarfs minatures (`Dwarf_DrunkenMiner.jpg`)
 * Create class ArmyListMainModel and ArmyMainModel. Both inherit from MainModel
@@ -89,8 +88,7 @@
 |Wood Elves||||||
 
 
-* Assign common standard bearer to all units which don't have a specific standard bearer
-* Assing common musician to all units which don't have a specific musician
+* Images not assigned to any main model: `Dwarf_Musician.jpg`, `Dwarf_DrunkenMiner.jpg`
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
 * Add profile points to all army lists
@@ -110,18 +108,3 @@
 |111|Standartenträger der Hochelfen|Fremdfirma|
 |216|Zwergen Champion mit Schwert|Games Workshop|
 
-## Champions
-
-
-### Zwerge
-* Armbrustschützen
-* Bergwerker
-* Bugman
-* Eisenbrecher
-* Hammerträger
-* Langbärte
-* Musketenschützen
-* Slayerpiraten
-* Speerträger
-* Trollslayer
-* Zwergenkrieger
