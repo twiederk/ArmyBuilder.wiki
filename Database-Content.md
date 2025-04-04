@@ -87,6 +87,7 @@ Assign character figure with proper equipment to proper trooper
 Assign general standard bearer and musician to every trooper without proper command group. Movement type of command group and trooper must match.
 * Example: General standard bearer and musician to bowman when no proper command group exits for spearmen.
 
+
 ### How to check images
 
 ```
