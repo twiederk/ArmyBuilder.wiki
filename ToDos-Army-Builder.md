@@ -44,13 +44,31 @@
   * Missing slot: Shield: None, Shield
 * Dunkelelfenkrieger
   * Missing slot: Shield: None, Shield
-
+* Echsenritter
+  * Missing slot: Melee Weapon: None, Lanze
+  * Missing slot: Ranged Weapon: None, Repetierarmbrust
+* Hexenkriegerinnen
+  * Missing slot: Melee Weapon: Zweite Handwaffe
+  * Missing slot: Armor: None, leichte Rüstung
+* Kundschafter
+  * Missing slot: Armor: None, leichte Rüstung
+* Schwarze Korsaren
+  * Missing slot: Melee Weapon: Zweite Handwaffe
+  * Missing slot: Ranged Weapon: None, Repetierarmbrust
+* Schwarze Reiter
+  * Missing slot: Melee Weapon: None, Speer
+  * Missing slot: Ranged Weapon: None, Repetierarmbrust
+* Speerträger
+  * Missing slot: Shield: None, Shield
+* Stadtgarde
+  * Missing slot: Ranged Weapon: None, Repetierarmbrust
+  
 
 
 # Ideas
 * Support chaos mutations
 * Increase size of button in toolbar of StartView
-
+* Henkeraxt of dark elf trooper Henker does not modify profile properly
 
 
 # Know-How
