@@ -111,19 +111,7 @@
 |216|Zwergen Champion mit Schwert|Games Workshop|
 
 ## Champions
-### Elfen
-* Bogenschützen
-* Drachenprinzen von Caledor
-* Ellyrianische Grenzreiter
-* Jungferngarde der Immerkönigin
-* Phönixgarde
-* Schattenkrieger
-* Schwertmeister von Hoeth
-* Seegarde von Lothern
-* Silberhelme
-* Speerträger
-* Weiße Löwen von Chrace
-* Zwillingsklinge
+
 
 ### Zwerge
 * Armbrustschützen
