@@ -26,7 +26,24 @@
   * Missing slot: Misc (2x)
 * Held
   * Missing slot: Misc
-
+* Hexenheldin
+  * Missing slot: Misc
+* Malekith
+  * Remove slot: Ranged Weapon
+  * Remove slot: Misc (the empty one)
+* Meisterzauberer
+  * Missing slot: Misc (3x)
+* Morathi
+  * Remove slot: Ranged Weapon
+  * Remove slot: Shild
+  * Remove slot: Armor
+  * Remove slot: Misc (the empty one)
+* Oberzauberer
+  * Missing slot: Misc
+* Armbrustschützen
+  * Missing slot: Shield: None, Shield
+* Dunkelelfenkrieger
+  * Missing slot: Shield: None, Shield
 
 
 
