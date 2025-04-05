@@ -5,7 +5,6 @@
 * ✅ Display description of (magic) items
 * ✅ Display points of single model in MainModelControl
 * Complete dark elf army list
-  * Images
   * Figures
 
 
