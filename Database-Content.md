@@ -51,7 +51,7 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
   * The existing item must be added to slot selection
   * The new item(s) must be added to slot selection
 
-### Add new main model
+## Add new main model
 
 ```
 SELECT max(id) + 1 FROM main_model;
