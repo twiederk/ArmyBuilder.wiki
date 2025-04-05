@@ -67,9 +67,7 @@ SELECT id, name FROM item_class;
 SELECT max(id) + 1 FROM slot;
 -- id|single_model_id|item_id|editable|magic|item_class_id
 INSERT INTO slot VALUES(4941,46357,60,1,1,4);
-
 ```
-
 
 ### Slot Selection
 * Slots must be editable
@@ -78,6 +76,14 @@ INSERT INTO slot VALUES(4941,46357,60,1,1,4);
 * If an option adds an item to an already existing item, the Slot is used
   * The existing item must be added to slot selection
   * The new item(s) must be added to slot selection
+
+```
+SELECT max(id) + 1 FROM slot_selection;
+id|slot_id|item_id
+INSERT INTO slot_selection VALUES(1,4859,30);
+```
+
+
 
 ## Add new main model
 
