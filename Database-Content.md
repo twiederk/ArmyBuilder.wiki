@@ -143,6 +143,7 @@ SELECT id, name FROM main_model WHERE name LIKE '%Lothern%' AND army_list_id = 7
 => 11905
 
 SELECT max(id) + 1 FROM main_model_figure;
+-- id|main_model_id|figure_id
 INSERT INTO main_model_figure VALUES(79,11905,86);
 ```
 
