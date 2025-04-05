@@ -81,11 +81,11 @@
 |Dark Elves|✅|||
 |Orcs & Goblins||||
 |Empire||||
-|Chaos||||
-|Chaos Dwarves ||||
 |Skaven||||
-|Undead||||
 |Wood Elves||||
+|Chaos||||
+|Undead||||
+|Chaos Dwarves ||||
 
 
 * Images not assigned to any main model: `Dwarf_Musician.jpg`, `Dwarf_DrunkenMiner.jpg`
