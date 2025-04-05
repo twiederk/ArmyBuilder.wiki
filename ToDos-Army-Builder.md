@@ -5,7 +5,6 @@
 * ✅ Display description of (magic) items
 * ✅ Display points of single model in MainModelControl
 * Complete dark elf army list
-  * Figures
 
 
 
@@ -15,6 +14,7 @@
 
 
 # To-Dos
+* Assign figures to main models
 * Update sql verification statements
 * Insert dark elf example army
 
