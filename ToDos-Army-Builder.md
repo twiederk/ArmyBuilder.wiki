@@ -69,6 +69,10 @@
 * Support chaos mutations
 * Increase size of button in toolbar of StartView
 * Henkeraxt of dark elf trooper Henker does not modify profile properly
+* Figure management
+  * Display number of figures per army
+  * Display total number of figures
+  * Display each figure with image and detail data
 
 
 # Know-How
