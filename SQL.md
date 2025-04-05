@@ -84,6 +84,8 @@ SELECT count(*) FROM figure;
 -- => 463
 SELECT count(*) FROM main_model_figure;
 -- => 110
+SELECT sum(number_of_figures) FROM figure;
+-- => 2197
 ```
 
 ## Select statements
