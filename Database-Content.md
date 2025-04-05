@@ -41,6 +41,34 @@ SELECT al.id as army_list_id, al.name as army_list_name, mm.id as main_model_id,
   * Add equipment options (slot and/or slot_selection)
 * Check equipment of monster models of army list in ArmyBuilder
   * Add equipment options (slot and/or slot_selection)
+```
+-- display all main model and single models of army list with ids
+SELECT ac.category, mm.id AS main_model_id, mm.name, sm.id as single_model_id, sm.name FROM army_list al LEFT JOIN main_model mm ON al.id  = mm.army_list_id LEFT JOIN single_model sm ON mm.id = sm.main_model_id LEFT JOIN army_category ac ON mm.army_category_id = ac.id WHERE al.id = 5 ORDER BY mm.army_category_id, mm.name;
+
+SELECT id, name FROM item WHERE name IN ('kein', 'keine', 'keines', 'Handwaffe') ORDER BY id;
+-- 1|Handwaffe (Melee)
+-- 10|keine (Ranged)
+-- 30|keines (Shield)
+-- 40|keine (Armor)
+-- 60|kein (Misc)
+-- 90|keines (Instrument)
+-- 100|keine (Standard)
+
+SELECT id, name FROM item_class;
+-- 0|MeleeWeapon
+-- 1|Shield
+-- 2|RangedWeapon
+-- 3|Armor
+-- 4|Misc
+-- 5|Standard
+-- 6|Instrument
+
+-- Add empty misc slot to single model
+SELECT max(id) + 1 FROM slot;
+-- id|single_model_id|item_id|editable|magic|item_class_id
+INSERT INTO slot VALUES(4941,46357,60,1,1,4);
+
+```
 
 
 ### Slot Selection
