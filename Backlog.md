@@ -74,18 +74,18 @@
 
 
 # Database
-|Army List|Points|Equip|Options|Figures|
-|:--------|:----:|:---:|:-----:|:-----:|
-|High Elves|✅|✅|✅||✅|
-|Dwarves|✅|✅|✅||✅|
-|Dark Elves|✅||||
-|Orcs & Goblins|||||
-|Empire|||||
-|Chaos|||||
-|Chaos Dwarves |||||
-|Skaven|||||
-|Undead|||||
-|Wood Elves|||||
+|Army List|Points|Equipment|Figures|
+|:--------|:----:|:---:|:-----:|
+|High Elves|✅|✅|✅|
+|Dwarves|✅|✅|✅|
+|Dark Elves|✅|||
+|Orcs & Goblins||||
+|Empire||||
+|Chaos||||
+|Chaos Dwarves ||||
+|Skaven||||
+|Undead||||
+|Wood Elves||||
 
 
 * Images not assigned to any main model: `Dwarf_Musician.jpg`, `Dwarf_DrunkenMiner.jpg`
