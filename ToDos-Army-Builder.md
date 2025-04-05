@@ -63,7 +63,8 @@
 * Stadtgarde
   * Missing slot: Ranged Weapon: None, Repetierarmbrust
   
-
+* Update sql verification statements
+* Insert dark elf example army
 
 # Ideas
 * Support chaos mutations
