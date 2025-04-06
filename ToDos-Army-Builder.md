@@ -15,8 +15,6 @@
 
 # To-Dos
 * Insert dark elf example army
-  * Trooper missing slots for standard and instrument
-  * Check item type of Stärkungstrank
 * Update sql verification statements
 * DoD
 
@@ -35,6 +33,6 @@
 * What to do with the Bestienmeister minature in the dark elf army list (`DarkElf_Bestienmeister.jpg`)
   * The Bestienmeister was published in the same White Dwarf edition as the chariot of the dark elf army list was published. These White Dwarf edition was published at the same time as the dark elf army list book was published.
 * Allow to edit name of army main model
-
+* Check all unique items if they are really unique
 
 # Know-How
