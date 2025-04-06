@@ -89,8 +89,8 @@ INSERT INTO slot_selection VALUES(1,4859,30);
 
 ```
 SELECT max(id) + 1 FROM main_model;
--- id|army_list_id|army_category_id|name|description|uniquely|points|
-INSERT INTO main_model VALUES(12426,14,1,'Speerträger','',0,12.0);
+-- id|army_list_id|army_category_id|name|description|uniquely|points|standard_bearer|musician
+INSERT INTO main_model VALUES(12426,14,1,'Speerträger','',0,12.0,0,0);
 
 
 SELECT max(id) + 1 FROM single_model;
