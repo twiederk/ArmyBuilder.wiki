@@ -4,19 +4,18 @@
 * ✅ Display points of mount in listbox of SelectMountWindow
 * ✅ Display description of (magic) items
 * ✅ Display points of single model in MainModelControl
-* Complete dark elf army list
+* ✅ Complete dark elf army list
 
 
 
 ## Technical
-* ✅ Fix publish warings for
+* ✅ Fix publish warings for images
 * ✅ Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
 
 
 
 
 # To-Dos
-* Insert dark elf example army
 * Update sql verification statements
 * DoD
 
