@@ -39,6 +39,7 @@
 * Henkersaxt should display two stars(*) next to initiative value
 * Add description of Stärkungstrank
 * Change color of select node in ArmyTreeView, that the text stays readable
+* Sort MainModelTreeNode of UnitTreeNode to have characters, before troopers
 
 
 # Know-How
