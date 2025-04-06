@@ -15,7 +15,6 @@
 
 # To-Dos
 * Insert dark elf example army
-  * Stadtgarde Missing slot: None, Shield
 * Update sql verification statements
 * DoD
 
@@ -36,5 +35,8 @@
 * Allow to edit name of army main model
 * Check all unique items if they are really unique
 * Henkersaxt should display two stars(*) next to initiative value
+* Add description of Stärkungstrank
+* Dark Elf Stadtgarde missing slot: None, Shield
+
 
 # Know-How
