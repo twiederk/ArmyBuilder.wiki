@@ -38,6 +38,7 @@
 * Check all unique items if they are really unique
 * Henkersaxt should display two stars(*) next to initiative value
 * Add description of Stärkungstrank
+* Change color of select node in ArmyTreeView, that the text stays readable
 
 
 # Know-How
