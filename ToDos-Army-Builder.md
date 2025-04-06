@@ -16,7 +16,6 @@
 
 
 # To-Dos
-* Update sql verification statements
 * DoD
 
 
