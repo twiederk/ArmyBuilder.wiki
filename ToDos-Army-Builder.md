@@ -15,6 +15,7 @@
 
 # To-Dos
 * Insert dark elf example army
+  * Stadtgarde Missing slot: None, Shield
 * Update sql verification statements
 * DoD
 
