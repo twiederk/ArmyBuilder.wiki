@@ -16,6 +16,7 @@
 # To-Dos
 * Insert dark elf example army
   * Trooper missing slots for standard and instrument
+  * Check item type of Stärkungstrank
 * Update sql verification statements
 * DoD
 
