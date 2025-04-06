@@ -2,7 +2,6 @@
 * Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
 * What about army main models, does they need figures?
 * Rename directory and image name from human to empire
-* Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
 * What to do with drunken dwarfs minatures (`Dwarf_DrunkenMiner.jpg`)
 * Create class ArmyListMainModel and ArmyMainModel. Both inherit from MainModel
 * Remove all warnings of publish process
