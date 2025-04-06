@@ -57,9 +57,9 @@ SELECT COUNT(*) FROM movement_type;
 SELECT count(*) FROM profile;
 -- => 617
 SELECT count(*) FROM main_model;
--- => 858
+-- => 859
 SELECT count(*) FROM single_model;
--- => 1005
+-- => 1008
 SELECT count(*) FROM melee_weapon;
 -- => 201
 SELECT count(*) FROM ranged_weapon;
@@ -77,13 +77,13 @@ SELECT count(*) FROM misc;
 SELECT (SELECT COUNT(*) FROM melee_weapon) + (SELECT COUNT(*) FROM ranged_weapon) + (SELECT COUNT(*) FROM armor) + (SELECT COUNT(*) FROM shield) + (SELECT COUNT(*) FROM standard) + (SELECT COUNT(*) FROM instrument) + (SELECT COUNT(*) FROM misc) AS total_count;
 -- => 449
 SELECT COUNT(*) FROM slot;
--- => 1911
+-- => 1957
 SELECT COUNT(*) FROM slot_selection;
--- => 72
-SELECT count(*) FROM figure;
--- => 463
-SELECT count(*) FROM main_model_figure;
 -- => 110
+SELECT count(*) FROM figure;
+-- => 464
+SELECT count(*) FROM main_model_figure;
+-- => 222
 SELECT sum(number_of_figures) FROM figure;
 -- => 2197
 ```
