@@ -28,6 +28,6 @@
   * Display number of figures per army
   * Display total number of figures
   * Display each figure with image and detail data
-
+* Replace menu items with toolbar and buttons in ArmyView
 
 # Know-How
