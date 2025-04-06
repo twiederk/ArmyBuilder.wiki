@@ -30,5 +30,8 @@
   * Display each figure with image and detail data
 * Replace menu items with toolbar and buttons in ArmyView
 * Display number of figures to each army in NewArmyView
+* What to do with the Bestienmeister minature in the dark elf army list (`DarkElf_Bestienmeister.jpg`)
+
+
 
 # Know-How
