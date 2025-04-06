@@ -14,7 +14,6 @@
 
 
 # To-Dos
-* Check images of dark elf army
 * Insert dark elf example army
 * Update sql verification statements
 * DoD
