@@ -10,13 +10,13 @@
 
 ## Technical
 * ✅ Fix publish warings for
+* ✅ Bug: main_model is deleted bug single_model, slot and slot_selection is still "alive" in the tables
+
 
 
 
 # To-Dos
-* Dark Elf Stadtgarde missing slot: None, Shield
 * Insert dark elf example army
-  * Why is the database corrupt!!!
 * Update sql verification statements
 * DoD
 
