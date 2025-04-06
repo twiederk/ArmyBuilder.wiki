@@ -14,9 +14,10 @@
 
 
 # To-Dos
-* Assign figures to main models
-* Update sql verification statements
+* Check images of dark elf army
 * Insert dark elf example army
+* Update sql verification statements
+* DoD
 
 
 
