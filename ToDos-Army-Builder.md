@@ -32,6 +32,7 @@
 * Replace menu items with toolbar and buttons in ArmyView
 * Display number of figures to each army in NewArmyView
 * What to do with the Bestienmeister minature in the dark elf army list (`DarkElf_Bestienmeister.jpg`)
+  * The Bestienmeister was published in the same White Dwarf edition as the chariot of the dark elf army list was published. These White Dwarf edition was published at the same time as the dark elf army list book was published.
 
 
 
