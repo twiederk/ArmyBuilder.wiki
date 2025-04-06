@@ -89,7 +89,7 @@
 |:--------|:----:|:---:|:-----:|
 |High Elves|✅|✅|✅|
 |Dwarves|✅|✅|✅|
-|Dark Elves|✅|||
+|Dark Elves|✅|✅|✅|
 |Orcs & Goblins||||
 |Empire||||
 |Skaven||||
