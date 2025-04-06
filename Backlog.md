@@ -1,4 +1,7 @@
 # Domain
+* Support chaos mutations
+* Henkersaxt of dark elf trooper Henker does not modify profile properly
+* Henkersaxt should display two stars(*) next to initiative value
 * Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
 * What about army main models, does they need figures?
 * Rename directory and image name from human to empire
@@ -34,11 +37,17 @@
 
 
 ## StartView
+* Increase size of button in toolbar
 * Create colored bar to the left containing New icon to create new army
 * Add filter to filter armies by army list
 
 
+## NewArmyView
+* Display number of figures to each army in NewArmyView
+
+
 ## ArmyView
+* Replace menu items with toolbar and buttons in ArmyView
 * Add icon in menu to each menu option
 * Allies
   * Display drop down containing allied army lists
@@ -55,6 +64,9 @@
 
 
 ## ArmyTreeControl
+* Allow to edit name of army main model
+* Change color of select node in ArmyTreeView, that the text stays readable
+* Sort MainModelTreeNode of UnitTreeNode to have characters, before troopers
 * Display items in different foreground color
 * Display ArmyCategoryPoints
 * When I drop a main model on an empty space in the army tree a new unit is created.
@@ -87,6 +99,10 @@
 |Chaos Dwarves ||||
 
 
+* Check all unique items if they are really unique
+* Add description of Stärkungstrank
+* What to do with the Bestienmeister minature in the dark elf army list (`DarkElf_Bestienmeister.jpg`)
+  * The Bestienmeister was published in the same White Dwarf edition as the chariot of the dark elf army list was published. These White Dwarf edition was published at the same time as the dark elf army list book was published.
 * Images not assigned to any main model: `Dwarf_Musician.jpg`, `Dwarf_DrunkenMiner.jpg`
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
@@ -107,3 +123,7 @@
 |111|Standartenträger der Hochelfen|Fremdfirma|
 |216|Zwergen Champion mit Schwert|Games Workshop|
 
+# Figure management
+  * Display number of figures per army
+  * Display total number of figures
+  * Display each figure with image and detail data
