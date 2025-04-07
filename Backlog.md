@@ -30,7 +30,6 @@
 
 # GUI
 * Add example data to Gui components so layout can be viewed in Designer
-* Use only Menu or ToolBarTray in Views
 * Add info menu
 * Add preferences menu
 * Replace Labels with TextBoxes
@@ -46,7 +45,6 @@
 
 
 ## ArmyView
-* Add icon in menu to each menu option
 * Allies
   * Display drop down containing allied army lists
   * Every unit belonging to another army list counts a ally
