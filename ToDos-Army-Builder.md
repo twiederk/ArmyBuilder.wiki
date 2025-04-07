@@ -19,6 +19,7 @@
 
 
 # Ideas
+* Use FontAwesome to diplay icons in toolbar buttons
 
 
 
