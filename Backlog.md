@@ -62,9 +62,7 @@
 
 
 ## ArmyTreeControl
-* Change color of select node in ArmyTreeView, that the text stays readable
 * Sort MainModelTreeNode of UnitTreeNode to have characters, before troopers
-* Display items in different foreground color
 * Display ArmyCategoryPoints
 * When I drop a main model on an empty space in the army tree a new unit is created.
 * Display total point to right of TreeView, use whole width for each TreeNode
