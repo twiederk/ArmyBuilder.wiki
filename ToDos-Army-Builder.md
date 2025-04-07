@@ -5,11 +5,7 @@
 * Display Profile in SelectMountWindow (see screenshot-000539 - 000541)
 * Check all unique items if they are really unique
 * Add description of Stärkungstrank
-* Complete Orcs & Goblins army list
-  * profiles
-  * equipment
-  * figures
-  
+
 
 
 ## Technical
