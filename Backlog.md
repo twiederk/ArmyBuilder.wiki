@@ -7,9 +7,9 @@
 * Rename directory and image name from human to empire
 * What to do with drunken dwarfs minatures (`Dwarf_DrunkenMiner.jpg`)
 * Create class ArmyListMainModel and ArmyMainModel. Both inherit from MainModel
+* The table main_model doesn't need the columns standard bearer and musician. This is only needed by the table army_main_model
 * Remove all warnings of publish process
 * Magic items can modify different values of a profile, one solution would be to add a profile to each item. This profile contains the values to modify the existing profile of the single model. By applying this item profile to the single profile all combination of bonus are supported.
-* The table main_model doesn't need the columns standard bearer and musician. This is only needed by the table army_main_model
 * Add ArmyList enum to simplify SQL statements and ORM mapping
 * Create method SingleModel.Clone()
 * Create method Equipment.Clone()
@@ -37,7 +37,6 @@
 
 
 ## StartView
-* Increase size of button in toolbar
 * Create colored bar to the left containing New icon to create new army
 * Add filter to filter armies by army list
 
@@ -47,7 +46,6 @@
 
 
 ## ArmyView
-* Replace menu items with toolbar and buttons in ArmyView
 * Add icon in menu to each menu option
 * Allies
   * Display drop down containing allied army lists
@@ -64,7 +62,6 @@
 
 
 ## ArmyTreeControl
-* Allow to edit name of army main model
 * Change color of select node in ArmyTreeView, that the text stays readable
 * Sort MainModelTreeNode of UnitTreeNode to have characters, before troopers
 * Display items in different foreground color
@@ -74,7 +71,6 @@
 
 
 ## SelectMountWindow
-* Display Profile in SelectMountWindow (see screenshot-000539 - 000541)
 
 
 
@@ -99,8 +95,6 @@
 |Chaos Dwarves ||||
 
 
-* Check all unique items if they are really unique
-* Add description of Stärkungstrank
 * What to do with the Bestienmeister minature in the dark elf army list (`DarkElf_Bestienmeister.jpg`)
   * The Bestienmeister was published in the same White Dwarf edition as the chariot of the dark elf army list was published. These White Dwarf edition was published at the same time as the dark elf army list book was published.
 * Images not assigned to any main model: `Dwarf_Musician.jpg`, `Dwarf_DrunkenMiner.jpg`
