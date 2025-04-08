@@ -15,6 +15,7 @@
 
 
 # To-Dos
+* Rename main models of dark elf example army
 
 
 
