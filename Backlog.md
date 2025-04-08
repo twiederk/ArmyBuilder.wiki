@@ -113,7 +113,14 @@
 |111|Standartenträger der Hochelfen|Fremdfirma|
 |216|Zwergen Champion mit Schwert|Games Workshop|
 
+
 # Figure management
-  * Display number of figures per army
-  * Display total number of figures
-  * Display each figure with image and detail data
+* Display number of figures per army
+* Display total number of figures
+* Display each figure with image and detail data
+
+
+# Real World
+* Buy Warhammer Armeebuch Bretonia (German)
+* Buy Champion des Chaos (German)
+* Buy Warhammer Armies Chaos Dwarfs (English)
