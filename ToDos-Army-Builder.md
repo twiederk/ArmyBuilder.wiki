@@ -18,6 +18,8 @@
 
 # To-Dos
 * Check excel list of unique items
+* Create sql to select main model and single model who carries the item by name
+* `SELECT * FROM item WHERE uniquely = 1 ORDER BY item_type, name;`
 
 
 
