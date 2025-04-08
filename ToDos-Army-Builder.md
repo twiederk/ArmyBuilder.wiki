@@ -7,6 +7,8 @@
 * Check all unique items if they are really unique
 * Add description of Stärkungstrank
 * Check dark elf example army
+  * Check profiles of dark elf example army
+  * Rename main models of dark elf example army
 
 
 
@@ -15,8 +17,8 @@
 
 
 # To-Dos
-* Check profiles of dark elf example army
-* Rename main models of dark elf example army
+* Check excel list of unique items
+
 
 
 
