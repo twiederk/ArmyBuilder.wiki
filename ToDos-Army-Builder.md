@@ -19,6 +19,7 @@
 # To-Dos
 * Check excel list of unique items
 * Create sql to select main model and single model who carries the item by name
+`SELECT mm.id, mm.name, sm.id, sm.name, s.id AS slot_id, i.id AS item_id, i.name AS item_name FROM item i INNER JOIN slot s ON s.item_id = i.id INNER JOIN single_model sm ON sm.id = s.single_model_id INNER JOIN main_model mm ON mm.id = sm.main_model_id WHERE i.id = 6026;`
 * `SELECT * FROM item WHERE uniquely = 1 ORDER BY item_type, name;`
 
 
