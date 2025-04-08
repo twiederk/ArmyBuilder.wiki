@@ -6,6 +6,7 @@
 * Display Profile in SelectMountWindow (see screenshot-000539 - 000541)
 * Check all unique items if they are really unique
 * Add description of Stärkungstrank
+* Check dark elf example army
 
 
 
