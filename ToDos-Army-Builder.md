@@ -10,11 +10,11 @@
 
 
 ## Technical
-* Check profiles of dark elf example army
 
 
 
 # To-Dos
+* Check profiles of dark elf example army
 * Rename main models of dark elf example army
 
 
