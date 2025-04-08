@@ -49,6 +49,7 @@
   * Display drop down containing allied army lists
   * Every unit belonging to another army list counts a ally
 
+
 ### ArmyListControl
 * Add filter to only display main models of army list where real tin models are owned
 * When I double click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
@@ -67,7 +68,10 @@
 
 
 ## SelectMountWindow
-
+* Replace SingleModel with MountModel
+* Create mount_model table with, id, profile_id, description, image_path
+* Remove column main_model.mountable, army_main_model.mountable
+* Display image of mount
 
 
 # ArmyPrint
