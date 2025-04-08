@@ -26,6 +26,7 @@
 
 # Ideas
 * Use FontAwesome to diplay icons in toolbar buttons
+* Display modular windows in center of screen
 
 
 
