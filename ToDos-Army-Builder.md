@@ -9,6 +9,7 @@
 * Check dark elf example army
   * Check profiles of dark elf example army
   * Rename main models of dark elf example army
+  * Add missing Stärkungstrank
 
 
 
