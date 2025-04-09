@@ -18,6 +18,7 @@
 
 
 # To-Dos
+* Check Nagash with Book of Nagash in ArmyBuilder
 * Check excel list of unique items
 * Create sql to select main model and single model who carries the item by name
 ```
