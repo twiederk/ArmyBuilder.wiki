@@ -81,18 +81,18 @@
 
 
 # Database
-|Army List|Points|Equipment|Figures|
-|:--------|:----:|:---:|:-----:|
-|High Elves|✅|✅|✅|
-|Dwarves|✅|✅|✅|
-|Dark Elves|✅|✅|✅|
-|Orcs & Goblins||||
-|Empire||||
-|Skaven||||
-|Wood Elves||||
-|Chaos||||
-|Undead||||
-|Chaos Dwarves ||||
+|Army List|Points|Equipment|Figures|Unique|
+|:--------|:----:|:---:|:-----:|:-----:|
+|High Elves|✅|✅|✅||
+|Dwarves|✅|✅|✅||
+|Dark Elves|✅|✅|✅||
+|Orcs & Goblins|||||
+|Empire|||||
+|Skaven|||||
+|Wood Elves|||||
+|Chaos|||||
+|Undead|||||
+|Chaos Dwarves|||||
 
 
 * What to do with the Bestienmeister minature in the dark elf army list (`DarkElf_Bestienmeister.jpg`)
