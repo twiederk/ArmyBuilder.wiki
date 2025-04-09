@@ -27,7 +27,12 @@ SELECT i.item_type, al.name AS army_list_name, mm.id, mm.name, sm.id, sm.name, s
 
 SELECT * FROM item WHERE uniquely = 1 ORDER BY item_type, name;
 ```
-
+* Check dark elf example army
+  * Verzauberter Schild is missing RW Bonus (+2)
+  * How do the General and the Echsenritter get their RW?
+  * Check profiles of dark elf example army
+  * Rename main models of dark elf example army
+  * Add missing Stärkungstrank
 
 
 # Ideas
