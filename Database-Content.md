@@ -152,6 +152,15 @@ SELECT max(id) + 1 FROM main_model_figure;
 INSERT INTO main_model_figure VALUES(79,11905,86);
 ```
 
+## Unique items
+```
+SELECT mm.id, mm.name, sm.id, sm.name, s.id AS slot_id, i.id AS item_id, i.name AS item_name FROM item i INNER JOIN slot s ON s.item_id = i.id INNER JOIN single_model sm ON sm.id = s.single_model_id INNER JOIN main_model mm ON mm.id = sm.main_model_id WHERE i.id = 6026;`
+
+SELECT i.item_type, al.name AS army_list_name, mm.id, mm.name, sm.id, sm.name, s.id AS slot_id, i.id AS item_id, i.name AS item_name FROM item i INNER JOIN slot s ON s.item_id = i.id INNER JOIN single_model sm ON sm.id = s.single_model_id INNER JOIN main_model mm ON mm.id = sm.main_model_id INNER JOIN army_list al ON al.id = mm.army_list_id WHERE i.id IN (SELECT id FROM item WHERE uniquely = 1) ORDER BY i.item_type, army_list_name;
+
+SELECT * FROM item WHERE uniquely = 1 ORDER BY item_type, name;
+```
+
 
 # SQL statements
 ```
