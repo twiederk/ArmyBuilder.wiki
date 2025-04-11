@@ -16,17 +16,19 @@
 
 # To-Dos
 * Check dark elf example army
-  * Verzauberter Schild is missing RW Bonus (+2)
-  * How do the General and the Echsenritter get their RW?
-  * Check profiles of dark elf example army
-  * Rename main models of dark elf example army
-  * Add missing Stärkungstrank
+  * Kampfechse hat Initative 1 statt 4
+  * Check profile of Henker (Basis, Elite or Custom?)
+  * Check attacks of Hexenkriegerinnen (1+1)
+  * Check attacks of Hexenchampion (2+1)
+  * Hexenkriegerinnen always carry Zweite Handwaffe. Check slot_selection and army_slot_selection
+* Emphasize name of units
 
 
 # Ideas
 * Use FontAwesome to diplay icons in toolbar buttons
 * Display modular windows in center of screen
-
+* Kampfechsen give +2 to save
+* Schildstandarte give +1 to save for whole unit
 
 
 # Know-How
