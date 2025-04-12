@@ -15,9 +15,8 @@
 
 
 # To-Dos
-* Check dark elf example army
-  * Check profile of Henker (Basis, Elite or Custom?)
 * Emphasize name of units
+
 
 
 # Ideas
