@@ -25,6 +25,8 @@
 * Kampfechsen give +2 to save
 * Schildstandarte give +1 to save for whole unit
 * Add Hexenkönigin as main model to dark elf army list
+* Add description to normal items
+* Print description of normal items
 
 
 # Know-How
