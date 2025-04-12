@@ -18,8 +18,6 @@
 * Check dark elf example army
   * Kampfechse hat Initative 1 statt 4
   * Check profile of Henker (Basis, Elite or Custom?)
-  * Check attacks of Hexenkriegerinnen (1+1)
-  * Check attacks of Hexenchampion (2+1)
   * Hexenkriegerinnen always carry Zweite Handwaffe. Check slot_selection and army_slot_selection
 * Emphasize name of units
 
@@ -29,6 +27,7 @@
 * Display modular windows in center of screen
 * Kampfechsen give +2 to save
 * Schildstandarte give +1 to save for whole unit
+* Add Hexenkönigin as main model to dark elf army list
 
 
 # Know-How
