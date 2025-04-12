@@ -16,7 +16,6 @@
 
 # To-Dos
 * Check dark elf example army
-  * Kampfechse hat Initative 1 statt 4
   * Check profile of Henker (Basis, Elite or Custom?)
   * Hexenkriegerinnen always carry Zweite Handwaffe. Check slot_selection and army_slot_selection
 * Emphasize name of units
