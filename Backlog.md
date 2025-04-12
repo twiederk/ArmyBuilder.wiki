@@ -1,7 +1,5 @@
 # Domain
 * Support chaos mutations
-* Henkersaxt of dark elf trooper Henker does not modify profile properly
-* Henkersaxt should display two stars(*) next to initiative value
 * Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
 * What about army main models, does they need figures?
 * Rename directory and image name from human to empire
