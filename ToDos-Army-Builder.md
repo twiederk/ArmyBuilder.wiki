@@ -6,7 +6,7 @@
 * ✅ Display Profile in SelectMountWindow
 * ✅ Add description of Stärkungstrank
 * ✅ Check all unique items if they are really unique
-* Check dark elf example army
+* ✅ Check dark elf example army
 
 
 
