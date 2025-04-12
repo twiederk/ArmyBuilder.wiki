@@ -7,15 +7,17 @@
 * ✅ Add description of Stärkungstrank
 * ✅ Check all unique items if they are really unique
 * ✅ Check dark elf example army
+* ✅ Emphasize name of units
 
 
 
 ## Technical
+* DoD
 
 
 
 # To-Dos
-* Emphasize name of units
+
 
 
 
