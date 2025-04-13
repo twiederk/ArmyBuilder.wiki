@@ -1,4 +1,9 @@
 # Domain
+* Add Hexenkönigin as main model to dark elf army list
+* Add description to normal items
+* Print description of normal items
+* Kampfechsen give +2 to save
+* Schildstandarte give +1 to save for whole unit
 * Support chaos mutations
 * Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
 * What about army main models, does they need figures?
@@ -27,6 +32,8 @@
 
 
 # GUI
+* Use FontAwesome to diplay icons in toolbar buttons
+* Display modular windows in center of screen
 * Add example data to Gui components so layout can be viewed in Designer
 * Add info menu
 * Add preferences menu
