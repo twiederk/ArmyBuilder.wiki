@@ -16,13 +16,6 @@
 
 
 # To-Dos
-* Remove normal Henkersaxt, use Zweihändige Waffe instead
-  * Remove special code from MeleeWeapon
-  * Update slot, army_slot and selection, if necessary
-  * Add point(s) to Henkers profile
-  * Add extra damage to Henkers description 
-
-
 
 
 
