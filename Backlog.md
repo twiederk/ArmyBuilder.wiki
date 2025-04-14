@@ -56,8 +56,6 @@
 
 ### ArmyListControl
 * Add filter to only display main models of army list where real figures are owned
-* When I double click on a war machine in the army list and a unit with this war machine already exists the count of the war machine should increase.
-* When I double click on a main model in the army list and a unit is selected in the army tree the main model is added to the selected unit
 
 
 ### MainModelControl
