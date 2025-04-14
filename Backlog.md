@@ -72,7 +72,7 @@
 ## SelectMountWindow
 * Replace SingleModel with MountModel
 * Create mount_model table with, id, profile_id, description, image_path
-* Remove column main_model.mountable, army_main_model.mountable
+  * Remove column main_model.mountable, army_main_model.mountable
 * Display image of mount
 
 
