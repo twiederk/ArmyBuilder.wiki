@@ -85,9 +85,9 @@
 # Database
 |Army List|Points|Equipment|Figures|Unique|
 |:--------|:----:|:---:|:-----:|:-----:|
-|High Elves|✅|✅|✅||
-|Dwarves|✅|✅|✅||
-|Dark Elves|✅|✅|✅||
+|High Elves|✅|✅|✅|✅|
+|Dwarves|✅|✅|✅|✅|
+|Dark Elves|✅|✅|✅|✅|
 |Orcs & Goblins|||||
 |Empire|||||
 |Skaven|||||
