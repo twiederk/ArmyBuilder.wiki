@@ -41,7 +41,6 @@
 
 
 ## StartView
-* Create colored bar to the left containing New icon to create new army
 * Add filter to filter armies by army list
 
 
