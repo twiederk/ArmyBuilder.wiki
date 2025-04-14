@@ -99,7 +99,6 @@
 
 * What to do with the Bestienmeister minature in the dark elf army list (`DarkElf_Bestienmeister.jpg`)
   * The Bestienmeister was published in the same White Dwarf edition as the chariot of the dark elf army list was published. These White Dwarf edition was published at the same time as the dark elf army list book was published.
-* Images not assigned to any main model: `Dwarf_Musician.jpg`, `Dwarf_DrunkenMiner.jpg`
 * Add equipment option to dragons to add wings
 * Checkout https://www.sqliteexpert.com/
 * Add profile points to all army lists
