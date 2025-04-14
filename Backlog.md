@@ -1,4 +1,5 @@
 # Domain
+* When all profiles have correct points delete column main_model.points and property MainModel.Points
 * Add Hexenkönigin as main model to dark elf army list
 * Add description to normal items
 * Print description of normal items
@@ -83,6 +84,11 @@
 
 
 # Database
+* Check and fix profile points of all army lists
+* Check and fix equipment of all army lists
+* Check and fix figures of all army lists
+* Check and fix unique items of all army lists
+
 |Army List|Points|Equipment|Figures|Unique|
 |:--------|:----:|:---:|:-----:|:-----:|
 |High Elves|✅|✅|✅|✅|
@@ -100,11 +106,6 @@
 * What to do with the Bestienmeister minature in the dark elf army list (`DarkElf_Bestienmeister.jpg`)
   * The Bestienmeister was published in the same White Dwarf edition as the chariot of the dark elf army list was published. These White Dwarf edition was published at the same time as the dark elf army list book was published.
 * Add equipment option to dragons to add wings
-* Checkout https://www.sqliteexpert.com/
-* Add profile points to all army lists
-  * When all profiles have correct points delete column main_model.points and property MainModel.Points
-* Check and fix equipment of army lists
-* Check and fix equipment options of army lists
 * Using wrong image, because correct images is missing
 
 |Id|Name|producer|
