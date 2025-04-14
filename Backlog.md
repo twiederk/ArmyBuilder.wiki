@@ -1,6 +1,6 @@
 # Domain
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
-* Add Hexenkönigin as main model to dark elf army list
+* ⭐ Add Hexenkönigin as main model to dark elf army list
 * Add description to normal items
 * Print description of normal items
 * Kampfechsen give +2 to save
@@ -33,8 +33,8 @@
 
 
 # GUI
-* Use FontAwesome to diplay icons in toolbar buttons
-* Display modular windows in center of screen
+* ⭐ Use FontAwesome to diplay icons in toolbar buttons
+* ⭐ Display modular windows in center of screen
 * Add example data to Gui components so layout can be viewed in Designer
 * Add info menu
 * Add preferences menu
@@ -64,17 +64,18 @@
 
 
 ## ArmyTreeControl
-* Sort MainModelTreeNode of UnitTreeNode to have characters, before troopers
+* ⭐ Sort MainModelTreeNode of UnitTreeNode to have characters, before troopers
 * Display ArmyCategoryPoints
 * When I drop a main model on an empty space in the army tree a new unit is created.
 * Display total point to right of TreeView, use whole width for each TreeNode
 
 
 ## SelectMountWindow
-* Replace SingleModel with MountModel
-* Create mount_model table with, id, profile_id, description, image_path
-  * Remove column main_model.mountable, army_main_model.mountable
+* ⭐ Replace SingleModel with MountModel
+* ⭐ Create mount_model table with, id, profile_id, description, image_path
+  * ⭐ Remove column main_model.mountable, army_main_model.mountable
 * Display image of mount
+
 
 
 # ArmyPrint
@@ -84,6 +85,7 @@
 
 
 # Database
+* ⭐ Check and fix profile points, equipment, figures and unique items of Orcs & Goblins army lists
 * Check and fix profile points of all army lists
 * Check and fix equipment of all army lists
 * Check and fix figures of all army lists
