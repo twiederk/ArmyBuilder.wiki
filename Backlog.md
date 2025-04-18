@@ -1,4 +1,5 @@
 # Domain
+* Same item can be added twice to army
 * Bug: In MainModelControl the space is missing `Gotreks Axt (125)Felix Schwert (50)`
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * ⭐ Add Hexenkönigin as main model to dark elf army list
@@ -62,6 +63,7 @@
 
 ### MainModelControl
 * Display more info of figure next to the image
+* Rotate in image carussell vom end to start and vice versa
 
 
 ## ArmyTreeControl
@@ -69,6 +71,12 @@
 * Display ArmyCategoryPoints
 * When I drop a main model on an empty space in the army tree a new unit is created.
 * Display total point to right of TreeView, use whole width for each TreeNode
+* When I double click on a model in the army list, the model is added to the selected unit
+* Move main models from one unit to another
+* Move units in army
+* Mouse wheel should scroll items in drop down
+* When adding a champion to a unit the proper equipment is assigned
+* When adding a hero to a unit the user get asked if the proper eqiupment should be added
 
 
 ## SelectMountWindow
