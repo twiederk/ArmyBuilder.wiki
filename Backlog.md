@@ -86,6 +86,7 @@
 
 
 # Database
+* Add description of `Gotreks Axt` and `Felix Schwert`
 * ⭐ Check and fix profile points, equipment, figures and unique items of Orcs & Goblins army lists
 * Check and fix profile points of all army lists
 * Check and fix equipment of all army lists
