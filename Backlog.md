@@ -1,4 +1,5 @@
 # Domain
+* Bug: In MainModelControl the space is missing `Gotreks Axt (125)Felix Schwert (50)`
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * ⭐ Add Hexenkönigin as main model to dark elf army list
 * Add description to normal items
