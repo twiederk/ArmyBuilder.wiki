@@ -1,5 +1,5 @@
 # Domain
-* Same item can be added twice to army
+* 🧑‍🦰 Same item can be added twice to army
 * Bug: In MainModelControl the space is missing `Gotreks Axt (125)Felix Schwert (50)`
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * ⭐ Add Hexenkönigin as main model to dark elf army list
@@ -71,12 +71,12 @@
 * Display ArmyCategoryPoints
 * When I drop a main model on an empty space in the army tree a new unit is created.
 * Display total point to right of TreeView, use whole width for each TreeNode
-* When I double click on a model in the army list, the model is added to the selected unit
-* Move main models from one unit to another
-* Move units in army
-* Mouse wheel should scroll items in drop down
-* When adding a champion to a unit the proper equipment is assigned
-* When adding a hero to a unit the user get asked if the proper eqiupment should be added
+* 🧑‍🦰 When I double click on a model in the army list, the model is added to the selected unit
+* 🧑‍🦰 Move main models from one unit to another
+* 🧑‍🦰 Move units in army
+* 🧑‍🦰 Mouse wheel should scroll items in drop down
+* 🧑‍🦰 When adding a champion to a unit the proper equipment is assigned
+* 🧑‍🦰 When adding a hero to a unit the user get asked if the proper eqiupment should be added
 
 
 ## SelectMountWindow
@@ -88,14 +88,15 @@
 
 
 # ArmyPrint
-* Heading of profile must be in German
+* ⭐ Heading of profile must be in German
 * Print army category points in a table
 * Print allowed ranges of points for different army categories in percentages or calculated values based on army total points
 
 
 
 # Database
-* Add description of `Gotreks Axt` and `Felix Schwert`
+* ⭐ Add description of `Gotreks Axt` and `Felix Schwert`
+* ⭐ Add description of all magic items of High Elf, Dark Elv and Dwarf army lists.
 * ⭐ Check and fix profile points, equipment, figures and unique items of Orcs & Goblins army lists
 * Check and fix profile points of all army lists
 * Check and fix equipment of all army lists
