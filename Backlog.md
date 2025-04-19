@@ -88,6 +88,7 @@
 
 
 # ArmyPrint
+* Heading of profile must be in German
 * Print army category points in a table
 * Print allowed ranges of points for different army categories in percentages or calculated values based on army total points
 
