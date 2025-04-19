@@ -3,8 +3,6 @@
 * Bug: In MainModelControl the space is missing `Gotreks Axt (125)Felix Schwert (50)`
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * ⭐ Add Hexenkönigin as main model to dark elf army list
-* Add description to normal items
-* Print description of normal items
 * Kampfechsen give +2 to save
 * Schildstandarte give +1 to save for whole unit
 * Support chaos mutations
@@ -91,10 +89,13 @@
 * ⭐ Heading of profile must be in German
 * Print army category points in a table
 * Print allowed ranges of points for different army categories in percentages or calculated values based on army total points
+* Print description of normal items
 
 
 
 # Database
+* Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
+* Add description to normal items, like range to Armbrust
 * ⭐ Add description of `Gotreks Axt` and `Felix Schwert`
 * ⭐ Add description of all magic items of High Elf, Dark Elv and Dwarf army lists.
 * ⭐ Check and fix profile points, equipment, figures and unique items of Orcs & Goblins army lists
