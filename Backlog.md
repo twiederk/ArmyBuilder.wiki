@@ -61,7 +61,6 @@
 
 ### MainModelControl
 * Display more info of figure next to the image
-* Rotate in image carussell vom end to start and vice versa
 
 
 ## ArmyTreeControl
@@ -86,7 +85,6 @@
 
 
 # ArmyPrint
-* ⭐ Heading of profile must be in German
 * Print army category points in a table
 * Print allowed ranges of points for different army categories in percentages or calculated values based on army total points
 * Print description of normal items
@@ -96,9 +94,7 @@
 # Database
 * Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
 * Add description to normal items, like range to Armbrust
-* ⭐ Add description of `Gotreks Axt` and `Felix Schwert`
 * ⭐ Add description of all magic items of High Elf, Dark Elv and Dwarf army lists.
-* ⭐ Check and fix profile points, equipment, figures and unique items of Orcs & Goblins army lists
 * Check and fix profile points of all army lists
 * Check and fix equipment of all army lists
 * Check and fix figures of all army lists
