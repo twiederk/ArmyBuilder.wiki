@@ -13,7 +13,9 @@
 
 
 # To-Dos
-
+* Add main model Streitwagen to Grom
+* Add profile points to Riesenwolf of Grom
+* Add main model Wildschwein to Morglum
 
 
 # Ideas
