@@ -13,7 +13,7 @@
 
 
 # To-Dos
-* Add points to profiles of Orcs and Goblins army list
+* Remove duplicate profiles
 * Add main model Streitwagen to Grom
 * Add profile points to Riesenwolf of Grom
 * Add main model Wildschwein to Morglum
