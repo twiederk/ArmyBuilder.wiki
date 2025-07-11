@@ -13,14 +13,12 @@
 
 
 # To-Dos
-* Remove duplicate profiles
-```
-SELECT profile_name, count(*) as num FROM army_list_profile WHERE army_list_id = 9 GROUP BY profile_name having num > 1 ORDER BY num DESC;
-```
 
 * Add main model Streitwagen to Grom
 * Add profile points to Riesenwolf of Grom
 * Add main model Wildschwein to Morglum
+* Remove duplicate profiles
+* Update results of verification sql statements
 
 
 # Ideas
