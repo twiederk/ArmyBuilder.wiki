@@ -20,6 +20,7 @@
 * Add profile points to Riesenwolf of Grom
 * Add main model Wildschwein to Morglum
 * Remove duplicate profiles
+* Remove warning in NewArmyView
 * Update results of verification sql statements
 
 
