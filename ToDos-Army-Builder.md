@@ -13,7 +13,9 @@
 
 
 # To-Dos
-
+* Profile points of special characters are the difference between expected points and points of equipment
+* Profile points of war machines needs update number of single models for the crew
+* Profile points of monsters are the same a the expected points
 * Add main model Streitwagen to Grom
 * Add profile points to Riesenwolf of Grom
 * Add main model Wildschwein to Morglum
