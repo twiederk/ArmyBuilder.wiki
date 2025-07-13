@@ -17,10 +17,12 @@
   * Add main model Streitwagen to Grom
   * Add profile points to Riesenwolf of Grom
   * Add main model Wildschwein to Morglum
+
 * Profile points of war machines needs update number of single models for the crew
 * Profile points of monsters are the same a the expected points
 * Remove duplicate profiles
-* Remove warning in NewArmyView
+* Add Leichte Rüstung to Azhag
+* Add Schild to Azhag
 * Update results of verification sql statements
 
 
