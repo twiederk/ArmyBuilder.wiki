@@ -18,6 +18,7 @@
   * Add Schild to Azhag
   * Add Streitwagen to Grom
   * Add 3x Riesenwolf of Grom
+  * Add Wildschwein to Gorbad
   * Add main model Wildschwein to Morglum
 
 * Profile points of war machines needs update number of single models for the crew
