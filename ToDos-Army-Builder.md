@@ -14,15 +14,15 @@
 
 # To-Dos
 * Profile points of special characters are the difference between expected points and points of equipment
-  * Add main model Streitwagen to Grom
-  * Add profile points to Riesenwolf of Grom
+  * Add Leichte Rüstung to Azhag
+  * Add Schild to Azhag
+  * Add Streitwagen to Grom
+  * Add 3x Riesenwolf of Grom
   * Add main model Wildschwein to Morglum
 
 * Profile points of war machines needs update number of single models for the crew
 * Profile points of monsters are the same a the expected points
 * Remove duplicate profiles
-* Add Leichte Rüstung to Azhag
-* Add Schild to Azhag
 * Add Wildschein as mount to Orcs & Goblins army list
 * Update results of verification sql statements
 
