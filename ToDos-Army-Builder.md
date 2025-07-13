@@ -23,6 +23,7 @@
 * Remove duplicate profiles
 * Add Leichte Rüstung to Azhag
 * Add Schild to Azhag
+* Add Wildschein as mount to Orcs & Goblins army list
 * Update results of verification sql statements
 
 
