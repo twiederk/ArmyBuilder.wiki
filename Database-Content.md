@@ -63,6 +63,9 @@ SELECT id, name FROM item_class;
 -- 5|Standard
 -- 6|Instrument
 
+-- Select id of specific single model
+SELECT id, name FROM single_model WHERE name LIKE 'Azhag%';
+
 -- Add empty misc slot to single model
 SELECT max(id) + 1 FROM slot;
 -- id|single_model_id|item_id|editable|magic|item_class_id
