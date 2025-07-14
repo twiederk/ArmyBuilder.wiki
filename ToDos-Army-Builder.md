@@ -23,6 +23,7 @@
 * Add Wildschein as mount to Orcs & Goblins army list
 * Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
+* Add example armies of Orcs & Goblins army list
 
 
 # Ideas
