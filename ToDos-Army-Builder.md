@@ -14,7 +14,7 @@
 
 # To-Dos
 * Profile points of war machines needs update number of single models for the crew
-  * Goblin Streitwagen: 2x Goblin
+  * Goblin Streitwagen: ???
   * Ork Streitwagen: ???
 * Add equipment options (slot and/or slot_selection)
   * Check equipment of character models of army list in ArmyBuilder
