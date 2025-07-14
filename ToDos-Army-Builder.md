@@ -14,11 +14,8 @@
 
 # To-Dos
 * Profile points of war machines needs update number of single models for the crew
-  * Goblin Streitwagen: 2x Riesenwolf
-  * Ork Streitwagen: 2x Wildschwein
-  * Menschenfetza: 3x Ork
-  * Schädelquetscha: 3x Ork
-  * Speerschleider: 2x Ork
+  * Goblin Streitwagen: 2x Goblin
+  * Ork Streitwagen: ???
 * Add equipment options (slot and/or slot_selection)
   * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
