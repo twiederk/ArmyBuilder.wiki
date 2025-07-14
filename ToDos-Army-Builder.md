@@ -13,6 +13,7 @@
 
 
 # To-Dos
+* Only halp price for equipment of single models with base cost <= 5
 * Profile points of war machines needs update number of single models for the crew
   * Goblin Streitwagen: ???
   * Ork Streitwagen: ???
