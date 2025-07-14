@@ -14,7 +14,6 @@
 
 # To-Dos
 * Profile points of special characters are the difference between expected points and points of equipment
-  * Add Wildschwein to Gorbad
   * Add Streitwagen to Grom
   * Add 3x Riesenwolf of Grom
 
