@@ -13,9 +13,11 @@
 
 
 # To-Dos
-* Profile points of special characters are the difference between expected points and points of equipment
 * Profile points of war machines needs update number of single models for the crew
-* Profile points of monsters are the same a the expected points
+* Add equipment options (slot and/or slot_selection)
+  * Check equipment of character models of army list in ArmyBuilder
+  * Check equipment of trooper models of army list in ArmyBuilder
+  * Check equipment of trooper models of army list in ArmyBuilder
 * Add Wildschein as mount to Orcs & Goblins army list
 * Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
