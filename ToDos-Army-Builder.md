@@ -14,8 +14,6 @@
 
 # To-Dos
 * Profile points of special characters are the difference between expected points and points of equipment
-  * Add Leichte Rüstung to Azhag
-  * Add Schild to Azhag
   * Add Streitwagen to Grom
   * Add 3x Riesenwolf of Grom
   * Add Wildschwein to Gorbad
