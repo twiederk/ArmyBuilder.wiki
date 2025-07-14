@@ -14,9 +14,6 @@
 
 # To-Dos
 * Profile points of special characters are the difference between expected points and points of equipment
-  * Add Streitwagen to Grom
-  * Add 3x Riesenwolf of Grom
-
 * Profile points of war machines needs update number of single models for the crew
 * Profile points of monsters are the same a the expected points
 * Add Wildschein as mount to Orcs & Goblins army list
