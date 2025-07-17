@@ -14,9 +14,6 @@
 
 # To-Dos
 * Only halp price for equipment of single models with base cost <= 5
-* Profile points of war machines needs update number of single models for the crew
-  * Goblin Streitwagen: ???
-  * Ork Streitwagen: ???
 * Add equipment options (slot and/or slot_selection)
   * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
