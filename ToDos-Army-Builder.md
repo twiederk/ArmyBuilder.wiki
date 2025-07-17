@@ -72,7 +72,7 @@
     * New editable misc slot
     * New editable misc slot
     * New editable misc slot
-* Same with Nachtgoblins, Waldgoblins, Orks, Schwarzorks, and Wildorks
+  * Same with Nachtgoblins, Waldgoblins, Orks, Schwarzorks, and Wildorks
 * Assign images to main model of Orcs & Goblins army list
 * Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
