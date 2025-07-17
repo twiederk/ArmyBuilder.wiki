@@ -18,6 +18,27 @@
   * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
+  * Gorfang Rotzahn
+    * Editable shield slot
+    * Editable armor slot
+    * New editable melee weapon slot
+    * New editable ranged weapon slot
+    * New editable misc slot
+    * New editable misc slot
+  * Grom der Fettsack
+    * Editable melee weapon slot
+    * Editable armor slot
+    * New editable ranged weapon slot
+    * New editable shield slot
+    * New editable misc slot
+    * New editable misc slot
+  * Niblit
+    * New editable melee weapon slot
+    * New editable shield slot
+    * New editable ranged weapon slot
+    * New editable armor weapon slot
+    * New editable misc slot
+    * New editable standard slot
 * Assign images to main model of Orcs & Goblins army list
 * Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
