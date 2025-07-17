@@ -39,6 +39,25 @@
     * New editable armor weapon slot
     * New editable misc slot
     * New editable standard slot
+  * Gorbad Eisenfaust
+    * Editable armor weapon slot
+    * New editable shield slot
+    * New editable ranged weapon slot
+    * New editable misc slot
+    * New editable misc slot
+  * Oglok der Fürchtaliche
+    * Editable shield slot
+    * Editable armor slot
+    * New editable melee weapon slot
+    * New editable ranged weapon slot
+    * New editable misc slot
+    * New editable misc slot
+  * Skarsnik
+    * Editable armor slot
+    * New editable shield slot
+    * New editable ranged weapon slot
+    * New editable misc slot
+    * New editable misc slot
 * Assign images to main model of Orcs & Goblins army list
 * Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
