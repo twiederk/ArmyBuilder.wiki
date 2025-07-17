@@ -18,6 +18,7 @@
   * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
+* Assign images to main model of Orcs & Goblins army list
 * Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
 * Add example armies of Orcs & Goblins army list
