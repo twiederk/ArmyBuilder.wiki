@@ -58,6 +58,21 @@
     * New editable ranged weapon slot
     * New editable misc slot
     * New editable misc slot
+  * Goblin Oberboss
+    * New editable misc slot    
+  * Goblin Chefoberboss
+    * New editable misc slot
+    * New editable misc slot
+  * Goblin Oberschamene
+    * New editable misc slot
+  * Goblin Großschamane
+    * New editable misc slot
+    * New editable misc slot
+  * Goblin Meisterschame
+    * New editable misc slot
+    * New editable misc slot
+    * New editable misc slot
+* Same with Nachtgoblins, Waldgoblins, Orks, Schwarzorks, and Wildorks
 * Assign images to main model of Orcs & Goblins army list
 * Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
