@@ -13,7 +13,7 @@
 
 
 # To-Dos
-* Only halp price for equipment of single models with base cost <= 5
+* Only half price for equipment of single models with base cost <= 5
 * Add equipment options (slot and/or slot_selection)
   * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
