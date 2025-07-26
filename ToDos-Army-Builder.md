@@ -18,13 +18,6 @@
   * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
-  * Gorfang Rotzahn
-    * Editable shield slot
-    * Editable armor slot
-    * New editable melee weapon slot
-    * New editable ranged weapon slot
-    * New editable misc slot
-    * New editable misc slot
   * Grom der Fettsack
     * Editable melee weapon slot
     * Editable armor slot
