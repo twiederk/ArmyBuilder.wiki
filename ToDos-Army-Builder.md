@@ -18,9 +18,6 @@
   * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
-  * Goblin Chefoberboss
-    * New editable misc slot
-    * New editable misc slot
   * Goblin Oberschamene
     * New editable misc slot
   * Goblin Großschamane
