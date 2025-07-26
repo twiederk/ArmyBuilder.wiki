@@ -18,12 +18,6 @@
   * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
-  * Skarsnik
-    * Editable armor slot
-    * New editable shield slot
-    * New editable ranged weapon slot
-    * New editable misc slot
-    * New editable misc slot
   * Goblin Oberboss
     * New editable misc slot    
   * Goblin Chefoberboss
