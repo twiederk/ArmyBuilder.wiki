@@ -18,8 +18,6 @@
   * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
-  * Goblin Oberboss
-    * New editable misc slot    
   * Goblin Chefoberboss
     * New editable misc slot
     * New editable misc slot
