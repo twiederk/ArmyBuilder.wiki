@@ -18,13 +18,6 @@
   * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
-  * Niblit
-    * New editable melee weapon slot
-    * New editable shield slot
-    * New editable ranged weapon slot
-    * New editable armor weapon slot
-    * New editable misc slot
-    * New editable standard slot
   * Gorbad Eisenfaust
     * Editable armor weapon slot
     * New editable shield slot
