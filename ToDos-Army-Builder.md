@@ -17,17 +17,6 @@
 * Add equipment options (slot and/or slot_selection)
   * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
-  * Check equipment of trooper models of army list in ArmyBuilder
-  * Goblin Oberschamene
-    * New editable misc slot
-  * Goblin Großschamane
-    * New editable misc slot
-    * New editable misc slot
-  * Goblin Meisterschame
-    * New editable misc slot
-    * New editable misc slot
-    * New editable misc slot
-  * Same with Nachtgoblins, Waldgoblins, Orks, Schwarzorks, and Wildorks
 * Assign images to main model of Orcs & Goblins army list
 * Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
