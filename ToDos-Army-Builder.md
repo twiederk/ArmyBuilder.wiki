@@ -28,78 +28,78 @@
       * New editable ranged weapon slot with Keine and Kurzbogen
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung
-   * Waldgoblin Spinnenreiter
+    * Waldgoblin Spinnenreiter
       * New editable meele weapon slot with Handwaffe and Speer
       * New editable ranged weapon slot with Keine and Kurzbogen
       * New editable shield slot with Keines and Schild
-   * Grobgitz
+    * Grobgitz
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe
       * New editable ranged weapon slot with Keine and Bogen
       * New editable, magic standard slot
       * New editable, magic instrument slot
-   * Orks
+    * Orks
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
       * New editable, magic standard slot
       * New editable, magic instrument slot
-   * Ork Bogenschützen
+    * Ork Bogenschützen
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung      
       * Existing editable ranged weapon slot with Bogen, Armbrust
-   * Schwarzorks
+    * Schwarzorks
       * New editable shield slot with Keines and Schild
       * New editable meele weapon slot with Handwaffe, Speer, zweite Handwaffe, Zweihändige Waffe, Hellebarde
       * New editable, magic standard slot
       * New editable, magic instrument slot
-   * Wildworks
+    * Wildworks
       * New editable shield slot with Keines and Schild
       * New editable melee weapon slot Handwaffe, zweite Handwaffe, Zweihändige Waffe
       * New editable ranged weapon slot with Keine and Bogen
       * New editable, magic standard slot
       * New editable, magic instrument slot
-   * Goblins
+    * Goblins
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
       * New editable ranged weapon slot with Keine and Bogen
       * New editable, magic standard slot
       * New editable, magic instrument slot
-   * Waldgoblins
+    * Waldgoblins
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe
       * New editable ranged weapon slot with Keine and Kurzbogen
       * New editable, magic standard slot
       * New editable, magic instrument slot
-   * Nachtgoblins
+    * Nachtgoblins
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
       * New editable ranged weapon slot with Keine and Kurzbogen
       * New editable, magic standard slot
       * New editable, magic instrument slot
-   * Squigjäger
+    * Squigjäger
       * Check if single model of Höhlensquig has number of 3
       * Check if single model of Nachgoblin has number of 2
       * Check if Prodder as melee weapon is needed
-   * Netzgitz
+    * Netzgitz
       * New editable meele weapon slot with Netz
       * Check if Netz (2) as melee weapon is needed
-   * Squigreiter
+    * Squigreiter
       * The Squig is a mount which doubles the points of the Nachtgoblin!!!
-   * Oger
+    * Oger
       * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Zweite Handwaffe, Zweihändige Waffe, Hellebard
      
-   * Orks Streitwagen
+    * Orks Streitwagen
       * New editable shield slot with Keines, Schild
       * New editable ranged weapon slot with Keine, Kurzbogen
       * New editable melee weapon(?) slot with Sichelräder
       * New editable, magic standard slot with Keine
-   * Goblin Wolfsstreitwagen
+    * Goblin Wolfsstreitwagen
       * New editable shield slot with Keines, Schild
       * New editable ranged weapon slot with Keine, Kurzbogen
       * New editable melee weapon(?) slot with Sichelräder
