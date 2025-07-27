@@ -17,8 +17,7 @@
 * Add equipment options (slot and/or slot_selection)
   * Check equipment of trooper models of army list in ArmyBuilder
     * Wildork Schweinereiter
-      * New editable meele weapon slot with Handwaffe and Speer
-      * New editable ranged weapon slot with Keine and Bogen
+      * Old: 25, New 15,5 => Check for mounted trooper
     * Ork Schweinereiter
       * New editable meele weapon slot with Handwaffe and Speer
     * Goblin Wolfsreiter
