@@ -23,12 +23,6 @@
     * Ork Schweinereiter
       * Old: 27, New 25
       * Save: 4+, instead of 3+
-    * Orks
-      * New editable shield slot with Keines and Schild
-      * New editable armor slot with Keine and Leichte Rüstung      
-      * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
-      * New editable, magic standard slot
-      * New editable, magic instrument slot
     * Ork Bogenschützen
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung      
