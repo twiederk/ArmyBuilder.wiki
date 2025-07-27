@@ -24,9 +24,6 @@
       * Old: 27, New 25
       * Save: 4+, instead of 3+
     * Waldgoblin Spinnenreiter
-      * New editable meele weapon slot with Handwaffe and Speer
-      * New editable ranged weapon slot with Keine and Kurzbogen
-      * New editable shield slot with Keines and Schild
     * Grobgitz
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung
@@ -100,9 +97,6 @@
       * New editable melee weapon(?) slot with Sichelräder
       * New editable, magic standard slot with Keine
 
-      
-
-  * Check equipment of war machine models of army list in ArmyBuilder
 * Assign images to main model of Orcs & Goblins army list
 * Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
