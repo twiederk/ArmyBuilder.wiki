@@ -17,7 +17,25 @@
 * Add equipment options (slot and/or slot_selection)
   * Check equipment of trooper models of army list in ArmyBuilder
     * Wildork Schweinereiter
-      * 
+      * New editable meele weapon slot with Handwaffe and Speer
+      * New editable ranged weapon slot with Keine and Bogen
+    * Ork Schweinereiter
+      * New editable meele weapon slot with Handwaffe and Speer
+    * Goblin Wolfsreiter
+      * New editable meele weapon slot with Handwaffe and Speer
+      * New editable ranged weapon slot with Keine and Kurzbogen
+      * New editable shield slot with Keines and Schild
+      * New editable armor slot with Keine and Leichte Rüstung
+   * Waldgoblin Spinnenreiter
+      * New editable meele weapon slot with Handwaffe and Speer
+      * New editable ranged weapon slot with Keine and Kurzbogen
+      * New editable shield slot with Keines and Schild
+   * Grobgitz
+      * New editable shield slot with Keines and Schild
+      * New editable armor slot with Keine and Leichte Rüstung
+      * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe
+      * New editable ranged weapon slot with Keine and Bogen
+      
 
   * Check equipment of war machine models of army list in ArmyBuilder
 * Assign images to main model of Orcs & Goblins army list
