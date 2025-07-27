@@ -17,9 +17,14 @@
 * Add equipment options (slot and/or slot_selection)
   * Check equipment of trooper models of army list in ArmyBuilder
     * Wildork Schweinereiter
-      * Old: 25, New 15,5 => Check for mounted trooper
+      * Old: 25, New 23 => Magische Kriegsbemalung
+      * Save: 5+ statt 3+
+      * New editable, magic standard slot
+      * New editable, magic instrument slot 
     * Ork Schweinereiter
       * New editable meele weapon slot with Handwaffe and Speer
+      * New editable, magic standard slot
+      * New editable, magic instrument slot
     * Goblin Wolfsreiter
       * New editable meele weapon slot with Handwaffe and Speer
       * New editable ranged weapon slot with Keine and Kurzbogen
@@ -34,10 +39,14 @@
       * New editable armor slot with Keine and Leichte Rüstung
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe
       * New editable ranged weapon slot with Keine and Bogen
+      * New editable, magic standard slot
+      * New editable, magic instrument slot
    * Orks
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
+      * New editable, magic standard slot
+      * New editable, magic instrument slot
    * Ork Bogenschützen
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung      
@@ -45,25 +54,35 @@
    * Schwarzorks
       * New editable shield slot with Keines and Schild
       * New editable meele weapon slot with Handwaffe, Speer, zweite Handwaffe, Zweihändige Waffe, Hellebarde
+      * New editable, magic standard slot
+      * New editable, magic instrument slot
    * Wildworks
       * New editable shield slot with Keines and Schild
       * New editable melee weapon slot Handwaffe, zweite Handwaffe, Zweihändige Waffe
       * New editable ranged weapon slot with Keine and Bogen
+      * New editable, magic standard slot
+      * New editable, magic instrument slot
    * Goblins
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
       * New editable ranged weapon slot with Keine and Bogen
+      * New editable, magic standard slot
+      * New editable, magic instrument slot
    * Waldgoblins
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe
       * New editable ranged weapon slot with Keine and Kurzbogen
+      * New editable, magic standard slot
+      * New editable, magic instrument slot
    * Nachtgoblins
       * New editable shield slot with Keines and Schild
       * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
       * New editable ranged weapon slot with Keine and Kurzbogen
+      * New editable, magic standard slot
+      * New editable, magic instrument slot
    * Squigjäger
       * Check if single model of Höhlensquig has number of 3
       * Check if single model of Nachgoblin has number of 2
