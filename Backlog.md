@@ -1,4 +1,5 @@
 # Domain
+* Scan characters, troopers, war machines, monsters and special characters of all army lists and store them in resources/db folder, like Orcs & Goblins army list. 
 * 🧑‍🦰 Same item can be added twice to army
 * Bug: In MainModelControl the space is missing `Gotreks Axt (125)Felix Schwert (50)`
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
