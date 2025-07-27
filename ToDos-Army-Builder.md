@@ -19,8 +19,6 @@
     * Wildork Schweinereiter
       * Old: 25, New 23 => Magische Kriegsbemalung
       * Save: 5+ statt 3+
-      * New editable, magic standard slot
-      * New editable, magic instrument slot 
     * Ork Schweinereiter
       * New editable meele weapon slot with Handwaffe and Speer
       * New editable, magic standard slot
