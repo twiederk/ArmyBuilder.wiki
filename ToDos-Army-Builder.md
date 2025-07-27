@@ -15,8 +15,11 @@
 # To-Dos
 * Only half price for equipment of single models with base cost <= 5
 * Add equipment options (slot and/or slot_selection)
-  * Check equipment of character models of army list in ArmyBuilder
   * Check equipment of trooper models of army list in ArmyBuilder
+    * Wildork Schweinereiter
+      * 
+
+  * Check equipment of war machine models of army list in ArmyBuilder
 * Assign images to main model of Orcs & Goblins army list
 * Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
