@@ -14,6 +14,7 @@
 
 # To-Dos
 * Only half price for equipment of single models with base cost <= 5
+* Boar (Wildschwein) give save +2 instead of +1 like normal mounts
 * Add equipment options (slot and/or slot_selection)
   * Check equipment of trooper models of army list in ArmyBuilder
     * Wildork Schweinereiter
