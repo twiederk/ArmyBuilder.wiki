@@ -17,12 +17,11 @@
 * Add equipment options (slot and/or slot_selection)
   * Check equipment of trooper models of army list in ArmyBuilder
     * Wildork Schweinereiter
-      * Old: 25, New 23 => Magische Kriegsbemalung
-      * Save: 5+ statt 3+
+      * Old: 25, New 23 => Magische Kriegsbemalung?
+      * Save: 5+, instead of 3+
     * Ork Schweinereiter
-      * New editable meele weapon slot with Handwaffe and Speer
-      * New editable, magic standard slot
-      * New editable, magic instrument slot
+      * Old: 27, New 25
+      * Save: 4+, instead of 3+
     * Goblin Wolfsreiter
       * New editable meele weapon slot with Handwaffe and Speer
       * New editable ranged weapon slot with Keine and Kurzbogen
