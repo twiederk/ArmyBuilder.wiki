@@ -78,8 +78,22 @@
       * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Zweite Handwaffe, Zweihändige Waffe, Hellebard
      
-     
-            
+   * Schädelquetscha
+      * New editable armor slot with Keine and Leichte Rüstung      
+   * Menschenfetza
+      * New editable armor slot with Keine and Leichte Rüstung        
+   * Speerschleuder
+      * New editable armor slot with Keine and Leichte Rüstung        
+   * Orks Streitwagen
+      * New editable shield slot with Keines, Schild
+      * New editable ranged weapon slot with Keine, Kurzbogen
+      * New editable melee weapon(?) slot with Sichelräder
+      * New editable, magic standard slot with Keine
+   * Goblin Wolfsstreitwagen
+      * New editable shield slot with Keines, Schild
+      * New editable ranged weapon slot with Keine, Kurzbogen
+      * New editable melee weapon(?) slot with Sichelräder
+      * New editable, magic standard slot with Keine
 
       
 
