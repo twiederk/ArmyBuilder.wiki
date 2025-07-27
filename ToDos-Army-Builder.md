@@ -35,6 +35,52 @@
       * New editable armor slot with Keine and Leichte Rüstung
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe
       * New editable ranged weapon slot with Keine and Bogen
+   * Orks
+      * New editable shield slot with Keines and Schild
+      * New editable armor slot with Keine and Leichte Rüstung      
+      * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
+   * Ork Bogenschützen
+      * New editable shield slot with Keines and Schild
+      * New editable armor slot with Keine and Leichte Rüstung      
+      * Existing editable ranged weapon slot with Bogen, Armbrust
+   * Schwarzorks
+      * New editable shield slot with Keines and Schild
+      * New editable meele weapon slot with Handwaffe, Speer, zweite Handwaffe, Zweihändige Waffe, Hellebarde
+   * Wildworks
+      * New editable shield slot with Keines and Schild
+      * New editable melee weapon slot Handwaffe, zweite Handwaffe, Zweihändige Waffe
+      * New editable ranged weapon slot with Keine and Bogen
+   * Goblins
+      * New editable shield slot with Keines and Schild
+      * New editable armor slot with Keine and Leichte Rüstung      
+      * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
+      * New editable ranged weapon slot with Keine and Bogen
+   * Waldgoblins
+      * New editable shield slot with Keines and Schild
+      * New editable armor slot with Keine and Leichte Rüstung      
+      * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe
+      * New editable ranged weapon slot with Keine and Kurzbogen
+   * Nachtgoblins
+      * New editable shield slot with Keines and Schild
+      * New editable armor slot with Keine and Leichte Rüstung      
+      * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
+      * New editable ranged weapon slot with Keine and Kurzbogen
+   * Squigjäger
+      * Check if single model of Höhlensquig has number of 3
+      * Check if single model of Nachgoblin has number of 2
+      * Check if Prodder as melee weapon is needed
+   * Netzgitz
+      * New editable meele weapon slot with Netz
+      * Check if Netz (2) as melee weapon is needed
+   * Squigreiter
+      * The Squig is a mount which doubles the points of the Nachtgoblin!!!
+   * Oger
+      * New editable armor slot with Keine and Leichte Rüstung      
+      * New editable meele weapon slot with Handwaffe, Zweite Handwaffe, Zweihändige Waffe, Hellebard
+     
+     
+            
+
       
 
   * Check equipment of war machine models of army list in ArmyBuilder
