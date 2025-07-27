@@ -23,11 +23,6 @@
     * Ork Schweinereiter
       * Old: 27, New 25
       * Save: 4+, instead of 3+
-    * Goblin Wolfsreiter
-      * New editable meele weapon slot with Handwaffe and Speer
-      * New editable ranged weapon slot with Keine and Kurzbogen
-      * New editable shield slot with Keines and Schild
-      * New editable armor slot with Keine and Leichte Rüstung
     * Waldgoblin Spinnenreiter
       * New editable meele weapon slot with Handwaffe and Speer
       * New editable ranged weapon slot with Keine and Kurzbogen
