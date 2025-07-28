@@ -24,11 +24,8 @@
       * Old: 27, New 25
       * Save: 4+, instead of 3+
     * Wildworks
-      * New editable melee weapon slot Handwaffe, zweite Handwaffe, Zweihändige Waffe
-      * New editable shield slot with Keines and Schild
-      * New editable ranged weapon slot with Keine and Bogen
-      * New editable, magic standard slot
-      * New editable, magic instrument slot
+      * Old: 7,5, New 6,5 => Magische Kriegsbemalung?
+      * Save: -, instead of 6+
     * Goblins
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
       * New editable shield slot with Keines and Schild
