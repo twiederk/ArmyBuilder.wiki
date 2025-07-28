@@ -15,19 +15,10 @@
 # To-Dos
 * Only half price for equipment of single models with base cost <= 5
 * Boar (Wildschwein) give save +2 instead of +1 like normal mounts
-* Add equipment options (slot and/or slot_selection)
-  * Add melee weapons:
-    * Prodder (Points 3)
-    * Netz (Points 2)
-  * Check equipment of trooper models of army list in ArmyBuilder
-    * Ork Schweinereiter
-      * Old: 27, New 25
-    * Squigjäger
-      * Add Prodder(3) as melee weapon
-    * Netzgitz
-      * New editable meele weapon slot with Netz
-      * Check if Netz (2) as melee weapon is needed
-     
+* Check equipment of trooper models of army list in ArmyBuilder
+  * Netzgitz: Old: 3.5, New: 4.5 => Halve price rule
+  * Ork Schweinereiter: Old: 27, New 25 => ???
+  * Squigjäger: Old: 68, New: 71 => Halve price rule
 * Assign images to main model of Orcs & Goblins army list
 * Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
