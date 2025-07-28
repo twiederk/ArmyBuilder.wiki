@@ -72,7 +72,12 @@ SELECT id, name FROM single_model WHERE name LIKE 'Azhag%';
 -- Add empty misc slot to single model
 SELECT max(id) + 1 FROM slot;
 -- id|single_model_id|item_id|editable|magic|item_class_id
-INSERT INTO slot VALUES(4941,46357,60,1,1,4);
+INSERT INTO slot VALUES(5113,46769,1,1,0,0); -- melee weapon (None)
+INSERT INTO slot VALUES(5114,46769,30,1,0,1); -- shield (None)
+INSERT INTO slot VALUES(5115,46769,10,1,0,2); -- ranged weapon (None)
+INSERT INTO slot VALUES(5116,46766,40,1,0,3); -- armor (None)
+INSERT INTO slot VALUES(5117,46769,100,1,1,5); -- standard (None)
+INSERT INTO slot VALUES(5118,46769,90,1,1,6); -- instrument (None)
 ```
 
 ### Slot Selection
@@ -86,7 +91,20 @@ INSERT INTO slot VALUES(4941,46357,60,1,1,4);
 ```
 SELECT max(id) + 1 FROM slot_selection;
 id|slot_id|item_id
-INSERT INTO slot_selection VALUES(1,4859,30);
+INSERT INTO slot_selection VALUES(239,5113,1); -- Handwaffe
+INSERT INTO slot_selection VALUES(240,5113,2); -- Zweihändige Waffe
+INSERT INTO slot_selection VALUES(241,5113,4); -- Hellebarde
+INSERT INTO slot_selection VALUES(242,5113,5); -- Speer
+INSERT INTO slot_selection VALUES(243,5113,8); -- Zweite Handwaffe
+
+INSERT INTO slot_selection VALUES(244,5114,30); -- keines
+INSERT INTO slot_selection VALUES(245,5114,31); -- Schild
+
+INSERT INTO slot_selection VALUES(246,5115,10); -- kein 
+INSERT INTO slot_selection VALUES(247,5115,12); -- Bogen
+
+INSERT INTO slot_selection VALUES(248,5116,40); -- keine
+INSERT INTO slot_selection VALUES(249,5116,41); -- Leichte Rüstung
 ```
 
 
