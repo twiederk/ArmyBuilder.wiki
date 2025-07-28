@@ -75,7 +75,7 @@ SELECT max(id) + 1 FROM slot;
 INSERT INTO slot VALUES(5113,46769,1,1,0,0); -- melee weapon (None)
 INSERT INTO slot VALUES(5114,46769,30,1,0,1); -- shield (None)
 INSERT INTO slot VALUES(5115,46769,10,1,0,2); -- ranged weapon (None)
-INSERT INTO slot VALUES(5116,46766,40,1,0,3); -- armor (None)
+INSERT INTO slot VALUES(5116,46769,40,1,0,3); -- armor (None)
 INSERT INTO slot VALUES(5117,46769,100,1,1,5); -- standard (None)
 INSERT INTO slot VALUES(5118,46769,90,1,1,6); -- instrument (None)
 ```
