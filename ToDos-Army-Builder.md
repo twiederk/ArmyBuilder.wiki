@@ -20,16 +20,14 @@
     * Wildork Schweinereiter
       * Old: 25, New 23 => Magische Kriegsbemalung?
       * Save: 5+, instead of 3+
-    * Ork Schweinereiter
-      * Old: 27, New 25
-      * Save: 4+, instead of 3+
     * Wildworks
       * Old: 7,5, New 6,5 => Magische Kriegsbemalung?
       * Save: -, instead of 6+
+    * Ork Schweinereiter
+      * Old: 27, New 25
+      * Save: 4+, instead of 3+
     * Squigjäger
-      * Check if single model of Höhlensquig has number of 3
-      * Check if single model of Nachgoblin has number of 2
-      * Check if Prodder as melee weapon is needed
+      * Add Prodder(3) as melee weapon
     * Netzgitz
       * New editable meele weapon slot with Netz
       * Check if Netz (2) as melee weapon is needed
