@@ -100,6 +100,9 @@
 * Check and fix equipment of all army lists
 * Check and fix figures of all army lists
 * Check and fix unique items of all army lists
+* Add index on single_model(main_model_id)
+* Add index on main_model_figure(main_model_id)
+* Add index on slot_selection(slot_id)
 
 |Army List|Points|Equipment|Figures|Unique|
 |:--------|:----:|:---:|:-----:|:-----:|
