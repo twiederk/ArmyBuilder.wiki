@@ -23,36 +23,31 @@
     * Ork Schweinereiter
       * Old: 27, New 25
       * Save: 4+, instead of 3+
-    * Schwarzorks
-      * New editable shield slot with Keines and Schild
-      * New editable meele weapon slot with Handwaffe, Speer, zweite Handwaffe, Zweihändige Waffe, Hellebarde
-      * New editable, magic standard slot
-      * New editable, magic instrument slot
     * Wildworks
-      * New editable shield slot with Keines and Schild
       * New editable melee weapon slot Handwaffe, zweite Handwaffe, Zweihändige Waffe
+      * New editable shield slot with Keines and Schild
       * New editable ranged weapon slot with Keine and Bogen
       * New editable, magic standard slot
       * New editable, magic instrument slot
     * Goblins
-      * New editable shield slot with Keines and Schild
-      * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
+      * New editable shield slot with Keines and Schild
       * New editable ranged weapon slot with Keine and Bogen
+      * New editable armor slot with Keine and Leichte Rüstung      
       * New editable, magic standard slot
       * New editable, magic instrument slot
     * Waldgoblins
-      * New editable shield slot with Keines and Schild
-      * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe
+      * New editable shield slot with Keines and Schild
       * New editable ranged weapon slot with Keine and Kurzbogen
+      * New editable armor slot with Keine and Leichte Rüstung      
       * New editable, magic standard slot
       * New editable, magic instrument slot
     * Nachtgoblins
-      * New editable shield slot with Keines and Schild
-      * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Speer, Zweihändige Waffe, Hellebarde
+      * New editable shield slot with Keines and Schild
       * New editable ranged weapon slot with Keine and Kurzbogen
+      * New editable armor slot with Keine and Leichte Rüstung      
       * New editable, magic standard slot
       * New editable, magic instrument slot
     * Squigjäger
@@ -65,18 +60,18 @@
     * Squigreiter
       * The Squig is a mount which doubles the points of the Nachtgoblin!!!
     * Oger
-      * New editable armor slot with Keine and Leichte Rüstung      
       * New editable meele weapon slot with Handwaffe, Zweite Handwaffe, Zweihändige Waffe, Hellebard
+      * New editable armor slot with Keine and Leichte Rüstung      
      
     * Orks Streitwagen
+      * New editable melee weapon(?) slot with Sichelräder
       * New editable shield slot with Keines, Schild
       * New editable ranged weapon slot with Keine, Kurzbogen
-      * New editable melee weapon(?) slot with Sichelräder
       * New editable, magic standard slot with Keine
     * Goblin Wolfsstreitwagen
+      * New editable melee weapon(?) slot with Sichelräder
       * New editable shield slot with Keines, Schild
       * New editable ranged weapon slot with Keine, Kurzbogen
-      * New editable melee weapon(?) slot with Sichelräder
       * New editable, magic standard slot with Keine
 
 * Assign images to main model of Orcs & Goblins army list
