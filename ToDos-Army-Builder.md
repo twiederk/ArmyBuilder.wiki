@@ -19,18 +19,9 @@
   * Add melee weapons:
     * Prodder (Points 3)
     * Netz (Points 2)
-  * Add armor:
-    * Magische Kriegsbemalung (Points 2, magisch, Save: +1)
   * Check equipment of trooper models of army list in ArmyBuilder
-    * Wildork Schweinereiter
-      * Old: 25, New 23 => Magische Kriegsbemalung (Points 2, magisch, Save: +1)
-      * Save: 5+, instead of 3+
-    * Wildworks
-      * Old: 7,5, New 6,5 => Magische Kriegsbemalung?
-      * Save: -, instead of 6+
     * Ork Schweinereiter
       * Old: 27, New 25
-      * Save: 4+, instead of 3+
     * Squigjäger
       * Add Prodder(3) as melee weapon
     * Netzgitz
