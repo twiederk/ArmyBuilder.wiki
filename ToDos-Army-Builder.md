@@ -16,9 +16,14 @@
 * Only half price for equipment of single models with base cost <= 5
 * Boar (Wildschwein) give save +2 instead of +1 like normal mounts
 * Add equipment options (slot and/or slot_selection)
+  * Add melee weapons:
+    * Prodder (Points 3)
+    * Netz (Points 2)
+  * Add armor:
+    * Magische Kriegsbemalung (Points 2, magisch, Save: +1)
   * Check equipment of trooper models of army list in ArmyBuilder
     * Wildork Schweinereiter
-      * Old: 25, New 23 => Magische Kriegsbemalung?
+      * Old: 25, New 23 => Magische Kriegsbemalung (Points 2, magisch, Save: +1)
       * Save: 5+, instead of 3+
     * Wildworks
       * Old: 7,5, New 6,5 => Magische Kriegsbemalung?
