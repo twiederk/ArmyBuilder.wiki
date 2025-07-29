@@ -94,7 +94,7 @@
 * Digitalize all cards of magic items
 * Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
 * Add description to normal items, like range to Armbrust
-* ⭐ Add description of all magic items of High Elf, Dark Elv and Dwarf army lists.
+* ⭐ Add description of all magic items of High Elf, Dark Elf, Orc & Goblin and Dwarf army lists.
 * Check and fix profile points of all army lists
 * Check and fix equipment of all army lists
 * Check and fix figures of all army lists
