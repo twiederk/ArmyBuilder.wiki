@@ -12,10 +12,10 @@
 
 
 ## Technical
-* Check equipment of trooper models of army list in ArmyBuilder
+* ✅ Check equipment of trooper models of army list in ArmyBuilder
   * ✅ Netzgitz: Old: 3.5, New: 4.5 => Halve price rule
   * ✅ Squigjäger: Old: 68, New: 71 => Halve price rule
-  * Ork Schweinereiter: Old: 27, New 25 => ???
+  * ✅ Ork Schweinereiter: Old: 27, New 25 => 25
 
 
 
