@@ -1,10 +1,11 @@
 # Requirements
 ## Business
+* ✅ Bug: Images of Orcs & Goblisn are missing
 * Only half price for equipment of single models with base cost <= 5
 * Wildschwein give +2 to save
 * Kampfechsen give +2 to save
 * Add example armies of Orcs & Goblins army list
-* Bug: Images of Orcs & Goblisn are missing
+
 
 
 
