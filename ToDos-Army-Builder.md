@@ -1,7 +1,7 @@
 # Requirements
 ## Business
-* ✅ Bug: Images of Orcs & Goblisn are missing
-* Only half price for equipment of single models with base cost <= 5
+* ✅ Bug: Images of Orcs & Goblins are missing
+* ✅ Only half price for equipment of single models with base cost <= 5
 * Wildschwein give +2 to save
 * Kampfechsen give +2 to save
 * Add example armies of Orcs & Goblins army list
@@ -12,9 +12,10 @@
 
 ## Technical
 * Check equipment of trooper models of army list in ArmyBuilder
-  * Netzgitz: Old: 3.5, New: 4.5 => Halve price rule
+  * ✅ Netzgitz: Old: 3.5, New: 4.5 => Halve price rule
+  * ✅ Squigjäger: Old: 68, New: 71 => Halve price rule
   * Ork Schweinereiter: Old: 27, New 25 => ???
-  * Squigjäger: Old: 68, New: 71 => Halve price rule
+
 
 
 
