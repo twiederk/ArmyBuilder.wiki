@@ -91,6 +91,7 @@
 
 
 # Database
+* Wild orc boss profile points are the same as orc boss, but in all other character models wild orc profile is more expensiven than orc profile
 * Digitalize all cards of magic items
 * Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
 * Add description to normal items, like range to Armbrust
