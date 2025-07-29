@@ -1,10 +1,8 @@
 # Domain
 * Scan characters, troopers, war machines, monsters and special characters of all army lists and store them in resources/db folder, like Orcs & Goblins army list. 
 * 🧑‍🦰 Same item can be added twice to army
-* Bug: In MainModelControl the space is missing `Gotreks Axt (125)Felix Schwert (50)`
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * ⭐ Add Hexenkönigin as main model to dark elf army list
-* Kampfechsen give +2 to save
 * Schildstandarte give +1 to save for whole unit
 * Support chaos mutations
 * Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
@@ -93,6 +91,7 @@
 
 
 # Database
+* Digitalize all cards of magic items
 * Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
 * Add description to normal items, like range to Armbrust
 * ⭐ Add description of all magic items of High Elf, Dark Elv and Dwarf army lists.
@@ -109,7 +108,7 @@
 |High Elves|✅|✅|✅|✅|
 |Dwarves|✅|✅|✅|✅|
 |Dark Elves|✅|✅|✅|✅|
-|Orcs & Goblins|||||
+|Orcs & Goblins|✅|✅|✅|✅|
 |Empire|||||
 |Skaven|||||
 |Wood Elves|||||
