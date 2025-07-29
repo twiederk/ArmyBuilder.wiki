@@ -5,6 +5,7 @@
 * Wildschwein give +2 to save
 * Kampfechsen give +2 to save
 * Add example armies of Orcs & Goblins army list
+* Bug: In MainModelControl the space is missing `Gotreks Axt (125)Felix Schwert (50)`
 
 
 
@@ -14,7 +15,6 @@
   * Netzgitz: Old: 3.5, New: 4.5 => Halve price rule
   * Ork Schweinereiter: Old: 27, New 25 => ???
   * Squigjäger: Old: 68, New: 71 => Halve price rule
-* Bug: In MainModelControl the space is missing `Gotreks Axt (125)Felix Schwert (50)`
 
 
 
