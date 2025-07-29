@@ -4,6 +4,7 @@
 * Wildschwein give +2 to save
 * Kampfechsen give +2 to save
 * Add example armies of Orcs & Goblins army list
+* Bug: Images of Orcs & Goblisn are missing
 
 
 
