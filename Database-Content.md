@@ -187,7 +187,6 @@ SELECT i.item_type, al.name AS army_list_name, mm.id, mm.name, sm.id, sm.name, s
 -- Display all unique items with the main model carrying it of High Elf army list
 SELECT i.item_type, al.name AS army_list_name, mm.id, mm.name, sm.id, sm.name, s.id AS slot_id, i.id AS item_id, i.name AS item_name FROM item i INNER JOIN slot s ON s.item_id = i.id INNER JOIN single_model sm ON sm.id = s.single_model_id INNER JOIN main_model mm ON mm.id = sm.main_model_id INNER JOIN army_list al ON al.id = mm.army_list_id WHERE i.id IN (SELECT id FROM item WHERE uniquely = 1) AND al.id = 7 ORDER BY i.item_type, army_list_name;
 
-
 -- Display all unique items ordered by item type
 SELECT * FROM item WHERE uniquely = 1 ORDER BY item_type, name;
 ```
