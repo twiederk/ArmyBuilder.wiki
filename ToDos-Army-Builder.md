@@ -25,6 +25,7 @@
   * Ork Schweinereiter: Old: 27, New 25 => ???
   * Squigjäger: Old: 68, New: 71 => Halve price rule
 * Add example armies of Orcs & Goblins army list
+* Digitalize all cards of magic items
 
 
 
