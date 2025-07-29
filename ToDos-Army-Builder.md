@@ -13,7 +13,6 @@
 
 
 # To-Dos
-* Check unique items of Orcs & Goblins army list
 * Update results of verification sql statements
 
 
