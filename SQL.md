@@ -55,13 +55,13 @@ SELECT COUNT(*) FROM item_class;
 SELECT COUNT(*) FROM movement_type;
 -- => 2
 SELECT count(*) FROM profile;
--- => 618
+-- => 603
 SELECT count(*) FROM main_model;
 -- => 859
 SELECT count(*) FROM single_model;
--- => 1008
+-- => 1010
 SELECT count(*) FROM melee_weapon;
--- => 200
+-- => 202
 SELECT count(*) FROM ranged_weapon;
 -- => 21
 SELECT count(*) FROM armor;
@@ -75,15 +75,15 @@ SELECT count(*) FROM instrument;
 SELECT count(*) FROM misc;
 -- => 88
 SELECT count(*) FROM item;
--- => 446
+-- => 448
 SELECT COUNT(*) FROM slot;
--- => 1957
+-- => 2107
 SELECT COUNT(*) FROM slot_selection;
--- => 108
+-- => 218
 SELECT count(*) FROM figure;
--- => 464
+-- => 466
 SELECT count(*) FROM main_model_figure;
--- => 222
+-- => 342
 SELECT sum(number_of_figures) FROM figure;
 -- => 2197
 ```
