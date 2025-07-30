@@ -5,7 +5,6 @@
 * ✅ Bug: In MainModelControl the space is missing `Gotreks Axt (125)Felix Schwert (50)`
 * ✅ Wildschwein give +2 to save
 * ✅ Kampfechsen give +2 to save
-* Add example armies of Orcs & Goblins army list
 
 
 
@@ -28,11 +27,12 @@
 * Delete MovementType
 * Replace logic in SingleModel.isMounted() with SingleModel.MountSave > 0
 * Delete single_model.movement_type from database
-* Check if solution works for character models places on a mount (Horse, Boar, Kampfechse)
-* Clean up all mount columns in single_model and army_single_model table: movement_type_id, mount, mountable
+
 
 
 # Ideas
+* Add example armies of Orcs & Goblins army list
+* Clean up all mount columns in single_model and army_single_model table: movement_type_id, mount, mountable
 
 
 
