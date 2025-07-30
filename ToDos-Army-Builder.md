@@ -20,17 +20,15 @@
 
 
 # To-Dos
-* ✅ Create tests to calculate save based on new property SingleMode.Save
-* ✅ Implement business logic
-* Bug: Save is wrong when putting a character model on a mount
-* Replace SingleModel.MovementType == Movement.OnMount with SingleModel.isMounted()
+* Check for use of MovementType.OnMount and MovementType.OnFoot
 * Delete MovementType
-* Replace logic in SingleModel.isMounted() with SingleModel.MountSave > 0
-* Delete single_model.movement_type from database
+  * Replace logic in SingleModel.isMounted() with SingleModel.MountSave > 0
+  * Delete single_model.movement_type from database
 
 
 
 # Ideas
+* Bug: Save is wrong when putting a character model on a mount
 * Add example armies of Orcs & Goblins army list
 * Clean up all mount columns in single_model and army_single_model table: movement_type_id, mount, mountable
 
