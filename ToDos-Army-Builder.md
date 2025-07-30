@@ -21,14 +21,16 @@
 
 
 # To-Dos
-* Create tests to calculate save based on new property SingleMode.Save
-* Implement business logic
+* ✅ Create tests to calculate save based on new property SingleMode.Save
+* ✅ Implement business logic
 * Update database
 * Update ORM (load and save)
+* Check saves of Drachenprinzen in example army
 * Replace SingleModel.MovementType == Movement.OnMount with SingleModel.isMounted()
 * Delete MovementType
 * Replace logic in SingleModel.isMounted() with SingleModel.MountSave > 0
 * Delete single_model.movement_type from database
+* Check if solution works for character models places on a mount (Horse, Boar, Kampfechse)
 
 
 # Ideas
