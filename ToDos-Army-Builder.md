@@ -23,12 +23,8 @@
 # To-Dos
 * ✅ Create tests to calculate save based on new property SingleMode.Save
 * ✅ Implement business logic
-* Update database
-  * update schemas.sql
-  * update data.sql
-  * update army.sql
-  * update mount_save depending on Movement.Type in single_model and army_single_model table
 * Update ORM (load and save)
+  * find all methods to update (single_model and army_single_model)
 * Check saves of Drachenprinzen in example army
 * Replace SingleModel.MovementType == Movement.OnMount with SingleModel.isMounted()
 * Delete MovementType
