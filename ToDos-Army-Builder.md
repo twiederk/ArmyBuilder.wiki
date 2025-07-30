@@ -21,13 +21,11 @@
 
 # To-Dos
 * Delete MovementType
-  * Remove usage of MovementType.OnMount
-  * Remove usage of MovementType.OnFoot
   * remove movement_type from ORM
-  * Delete table movement_type from database
-  * Delete single_model.movement_type from database
   * Remove SingleModel.MovementType
   * Remove enum MovementType
+  * Delete table movement_type from database
+  * Delete single_model.movement_type from database
 
 
 
