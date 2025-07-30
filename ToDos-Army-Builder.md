@@ -31,6 +31,7 @@
 * Replace logic in SingleModel.isMounted() with SingleModel.MountSave > 0
 * Delete single_model.movement_type from database
 * Check if solution works for character models places on a mount (Horse, Boar, Kampfechse)
+* Clean up all mount columns in single_model and army_single_model table: movement_type_id, mount, mountable
 
 
 # Ideas
