@@ -20,9 +20,9 @@
 
 
 # To-Dos
-* Check for use of MovementType.OnMount and MovementType.OnFoot
 * Delete MovementType
-  * Replace logic in SingleModel.isMounted() with SingleModel.MountSave > 0
+  * Remove usage of MovementType.OnMount
+  * Remove usage of MovementType.OnFoot
   * remove movement_type from ORM
   * Delete table movement_type from database
   * Delete single_model.movement_type from database
