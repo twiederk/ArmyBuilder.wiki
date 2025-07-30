@@ -24,6 +24,9 @@
 * ✅ Create tests to calculate save based on new property SingleMode.Save
 * ✅ Implement business logic
 * Update database
+  * update schemas.sql
+  * update data.sql
+  * update army.sql
 * Update ORM (load and save)
 * Check saves of Drachenprinzen in example army
 * Replace SingleModel.MovementType == Movement.OnMount with SingleModel.isMounted()
