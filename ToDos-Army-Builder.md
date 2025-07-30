@@ -27,6 +27,7 @@
   * update schemas.sql
   * update data.sql
   * update army.sql
+  * update mount_save depending on Movement.Type in single_model and army_single_model table
 * Update ORM (load and save)
 * Check saves of Drachenprinzen in example army
 * Replace SingleModel.MovementType == Movement.OnMount with SingleModel.isMounted()
