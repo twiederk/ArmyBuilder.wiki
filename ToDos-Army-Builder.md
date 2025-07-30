@@ -3,8 +3,8 @@
 * ✅ Bug: Images of Orcs & Goblins are missing
 * ✅ Only half price for equipment of single models with base cost <= 5
 * ✅ Bug: In MainModelControl the space is missing `Gotreks Axt (125)Felix Schwert (50)`
-* Wildschwein give +2 to save
-* Kampfechsen give +2 to save
+* ✅ Wildschwein give +2 to save
+* ✅ Kampfechsen give +2 to save
 * Add example armies of Orcs & Goblins army list
 
 
