@@ -8,8 +8,6 @@
 
 
 
-
-
 ## Technical
 * ✅ Check equipment of trooper models of army list in ArmyBuilder
   * ✅ Netzgitz: Old: 3.5, New: 4.5 => Halve price rule
@@ -18,15 +16,14 @@
 
 
 
-
 # To-Dos
-* Clean up all mount columns in single_model and army_single_model table: mount, mountable
-* Add example armies of Orcs & Goblins army list
 
 
 
 # Ideas
+* Clean up all mount columns in single_model and army_single_model table: mount, mountable
 * Bug: Save is wrong when putting a character model on a mount
+* Add example armies of Orcs & Goblins army list
 
 
 
