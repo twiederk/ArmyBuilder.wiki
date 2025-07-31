@@ -17,7 +17,8 @@
 
 
 # To-Dos
-
+* DoD
+* Release
 
 
 # Ideas
