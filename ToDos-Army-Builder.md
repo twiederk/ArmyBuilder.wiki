@@ -20,9 +20,6 @@
 
 
 # To-Dos
-* Delete MovementType
-  * Delete table movement_type from database
-  * Delete single_model.movement_type from database
 
 
 
