@@ -21,8 +21,8 @@
 
 
 # Ideas
-* Clean up all mount columns in single_model and army_single_model table: mount, mountable
 * Bug: Save is wrong when putting a character model on a mount
+  * Implement [solution form mounts](https://github.com/twiederk/ArmyBuilder/wiki/Mounts)
 * Add example armies of Orcs & Goblins army list
 
 
