@@ -21,9 +21,6 @@
 
 # To-Dos
 * Delete MovementType
-  * remove movement_type from ORM
-  * Remove SingleModel.MovementType
-  * Remove enum MovementType
   * Delete table movement_type from database
   * Delete single_model.movement_type from database
 
