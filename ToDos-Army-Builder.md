@@ -26,7 +26,7 @@
 # Ideas
 * Bug: Save is wrong when putting a character model on a mount
 * Add example armies of Orcs & Goblins army list
-* Clean up all mount columns in single_model and army_single_model table: movement_type_id, mount, mountable
+* Clean up all mount columns in single_model and army_single_model table: mount, mountable
 
 
 
