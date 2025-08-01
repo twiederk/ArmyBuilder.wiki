@@ -21,9 +21,9 @@
 * ✅ MountModel.toSingleModel() => creates SingleModel with MountSave = 0
 * ✅ Update `MainModel.AddMount()`
 * ✅ Create table mount
-* Insert all single models with mountable = 1 AND mount = 0; => 246
-* Insert all single models with mountable = 1 AND mount = 1; => 3
-  * Set mount_save > 0
+* ✅Insert all single models with mountable = 1 AND mount = 0; => 246
+* ✅ Insert all single models with mountable = 1 AND mount = 1; => 3
+  * ✅ Set mount_save > 0
 * Update ORM: ```public List<MountModel> Mounts(int armyListId)```
 * Delete SingleModel.Mountable
 * Delete SingleModel.Mount
