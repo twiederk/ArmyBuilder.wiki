@@ -19,7 +19,7 @@
 * Support rune system of dwarfs
 * Add damage to Melee Weapon
 * Add methods to return all army categories and all kind of items to ArmyList class
-* Add Armor Roßharnisch to selectable items only when allowed (Filter armor by MovementType)
+* Add Armor Roßharnisch to selectable items only when allowed
 * Remove MainModel.OldPoints and MainModel.NewPoints
 * Separate ArmyLoader from ArmyListLoader. Use inheritance to reuse shared code.
 * Movement of mount/horse is decreased by carried armor
@@ -75,9 +75,6 @@
 
 
 ## SelectMountWindow
-* ⭐ Replace SingleModel with MountModel
-* ⭐ Create mount_model table with, id, profile_id, description, image_path
-  * ⭐ Remove column main_model.mountable, army_main_model.mountable
 * Display image of mount
 
 
