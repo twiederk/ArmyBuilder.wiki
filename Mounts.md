@@ -21,6 +21,7 @@ public void AddMount(MountModel mountModel)
 * Update ORM: ```public List<MountModel> Mounts(int armyListId)```
 * Delete SingleModel.Mountable
 * Delete SingleModel.Mount
+* Delete MainModels which are only mounts, like Runenamboß and Runenthron, maybe more
 
 
 ## Data
