@@ -8,6 +8,10 @@
 
 
 ## Technical
+* Replace SingleModel with MountModel
+* Create mount_model table with, id, profile_id, description, image_path
+  * Remove column single_model.mountable, army_single_model.mountable
+  * Remove column single_model.mount, army_single_model.mount
 
 
 
