@@ -214,5 +214,6 @@ INSERT INTO slot_selection VALUES(105, 4884, 60);
 * Trianoc Streitwagen doesn't support Roßharnisch as equipment option
 ## Dark Elves
 * New Points of Schwarze Reiter doesn't match old points.
-
+## Orcs & Goblins
+* New Points of Ork Schweinereiter doesn't mach old points. Old: 27, New 25
 
