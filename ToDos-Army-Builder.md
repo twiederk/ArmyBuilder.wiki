@@ -17,15 +17,8 @@
 
 # To-Dos
 ## Business Logic
-* Create class MountModel
-  * id
-  * name
-  * profile_id
-  * mount_save
-  * army_list_id
-* MountModel.MountSave > 0, for mount (riding animal) => IsMounted == true => providing mount_save and double cost
-* MountModel.MountSave == 0, for monster => IsMounted == false => providing mount_save and double cost
-* MountModel.toSingleModel() => creates SingleModel with MountSave = 0
+* ✅ Create class MountModel
+* ✅ MountModel.toSingleModel() => creates SingleModel with MountSave = 0
 * Update `MainModel.AddMount()`
 ```
 public void AddMount(MountModel mountModel)
@@ -43,6 +36,11 @@ public void AddMount(MountModel mountModel)
 
 ## Data
 * Create table mount
+  * id
+  * name
+  * profile_id
+  * mount_save
+  * army_list_id
 * Insert all single models with mountable = 1 AND mount = 0; => 246
 * Insert all single models with mountable = 1 AND mount = 1; => 3
   * Set mount_save > 0
