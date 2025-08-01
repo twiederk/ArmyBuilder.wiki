@@ -36,6 +36,7 @@
 
 
 # Ideas
+* Add description and image to mount models
 
 
 
