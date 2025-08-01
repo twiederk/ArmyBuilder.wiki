@@ -20,24 +20,16 @@
 * ✅ Create class MountModel
 * ✅ MountModel.toSingleModel() => creates SingleModel with MountSave = 0
 * ✅ Update `MainModel.AddMount()`
-* Update ORM: ```public List<MountModel> Mounts(int armyListId)```
-* Delete SingleModel.Mountable
-* Delete SingleModel.Mount
-* Delete MainModels which are only mounts, like Runenamboß and Runenthron, maybe more
-
-
-## Data
-* Create table mount
-  * id
-  * name
-  * profile_id
-  * mount_save
-  * army_list_id
+* ✅ Create table mount
 * Insert all single models with mountable = 1 AND mount = 0; => 246
 * Insert all single models with mountable = 1 AND mount = 1; => 3
   * Set mount_save > 0
+* Update ORM: ```public List<MountModel> Mounts(int armyListId)```
+* Delete SingleModel.Mountable
+* Delete SingleModel.Mount
 * Delete single_model.mount
 * Delete single_model.mountable
+* Delete MainModels which are only mounts, like Runenamboß and Runenthron, maybe more
 
 
 
