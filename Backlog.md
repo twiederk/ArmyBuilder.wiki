@@ -6,7 +6,6 @@
 * Schildstandarte give +1 to save for whole unit
 * Support chaos mutations
 * Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
-* What about army main models, does they need figures?
 * Rename directory and image name from human to empire
 * What to do with drunken dwarfs minatures (`Dwarf_DrunkenMiner.jpg`)
 * Create class ArmyListMainModel and ArmyMainModel. Both inherit from MainModel
