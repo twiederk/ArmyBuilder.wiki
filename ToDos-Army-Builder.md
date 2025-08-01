@@ -19,15 +19,7 @@
 ## Business Logic
 * ✅ Create class MountModel
 * ✅ MountModel.toSingleModel() => creates SingleModel with MountSave = 0
-* Update `MainModel.AddMount()`
-```
-public void AddMount(MountModel mountModel)
-{
-    SingleModels[0].MountSave = mountModel.MountSave;
-    SingleModel singleModel = mountModel.toSingleModel();
-    AddSingleModel(singleModel);
-}
-```  
+* ✅ Update `MainModel.AddMount()`
 * Update ORM: ```public List<MountModel> Mounts(int armyListId)```
 * Delete SingleModel.Mountable
 * Delete SingleModel.Mount
