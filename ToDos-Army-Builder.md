@@ -1,30 +1,22 @@
 # Requirements
 ## Business
-* ✅ Bug: Images of Orcs & Goblins are missing
-* ✅ Only half price for equipment of single models with base cost <= 5
-* ✅ Bug: In MainModelControl the space is missing `Gotreks Axt (125)Felix Schwert (50)`
-* ✅ Wildschwein give +2 to save
-* ✅ Kampfechsen give +2 to save
+* Bug: Save is wrong when putting a character model on a mount
+  * Implement [solution form mounts](https://github.com/twiederk/ArmyBuilder/wiki/Mounts)
+* Add example armies of Orcs & Goblins army list
+
 
 
 
 ## Technical
-* ✅ Check equipment of trooper models of army list in ArmyBuilder
-  * ✅ Netzgitz: Old: 3.5, New: 4.5 => Halve price rule
-  * ✅ Squigjäger: Old: 68, New: 71 => Halve price rule
-  * ✅ Ork Schweinereiter: Old: 27, New 25 => 25
 
 
 
 # To-Dos
-* DoD
-* Release
+* DoR
+
 
 
 # Ideas
-* Bug: Save is wrong when putting a character model on a mount
-  * Implement [solution form mounts](https://github.com/twiederk/ArmyBuilder/wiki/Mounts)
-* Add example armies of Orcs & Goblins army list
 
 
 
