@@ -26,7 +26,12 @@
   * ✅ Set mount_save > 0
 * ✅ Update ORM: ```public List<MountModel> Mounts(int armyListId)```
 * Remove Manticore as mount from army lists except undead
-* Add wolf as riding animal to Orcs & Goblins army list
+* Check mounts of completed army lists
+  * High Elf
+  * Dark Elf
+  * Dwarf
+  * Orcs & Goblins
+    * Add wolf
 * Delete SingleModel.Mountable
 * Delete SingleModel.Mount
 * Delete single_model.mount
