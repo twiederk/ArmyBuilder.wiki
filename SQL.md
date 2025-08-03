@@ -80,6 +80,8 @@ SELECT COUNT(*) FROM slot;
 -- => 2107
 SELECT COUNT(*) FROM slot_selection;
 -- => 218
+SELECT count(*) FROM mount_model;
+-- => 97
 SELECT count(*) FROM figure;
 -- => 466
 SELECT count(*) FROM main_model_figure;
