@@ -1,5 +1,5 @@
 # Domain
-* Scan characters, troopers, war machines, monsters and special characters of all army lists and store them in resources/db folder, like Orcs & Goblins army list. 
+* Scan characters, troopers, war machines, monsters and special characters of all army lists and store them in resources/armylists folder
 * 🧑‍🦰 Same item can be added twice to army
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
 * ⭐ Add Hexenkönigin as main model to dark elf army list
