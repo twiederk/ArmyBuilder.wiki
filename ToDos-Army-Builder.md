@@ -25,6 +25,7 @@
 * ✅ Insert all single models with mountable = 1 AND mount = 1; => 3
   * ✅ Set mount_save > 0
 * ✅ Update ORM: ```public List<MountModel> Mounts(int armyListId)```
+* ✅ Check mounts of Dark Elf, High Elf, Dwarf and Orc & Goblin army list
 * Delete SingleModel.Mountable
 * Delete SingleModel.Mount
 * Delete single_model.mount
