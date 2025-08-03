@@ -26,11 +26,12 @@
   * ✅ Set mount_save > 0
 * ✅ Update ORM: ```public List<MountModel> Mounts(int armyListId)```
 * ✅ Check mounts of Dark Elf, High Elf, Dwarf and Orc & Goblin army list
+* ✅ Delete MainModels which are only mounts, like Runenamboß and Runenthron
 * Delete SingleModel.Mountable
 * Delete SingleModel.Mount
 * Delete single_model.mount
 * Delete single_model.mountable
-* Delete MainModels which are only mounts, like Runenamboß and Runenthron, maybe more
+
 
 
 
