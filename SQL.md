@@ -52,8 +52,6 @@ SELECT count(*) FROM army_category;
 -- => 4
 SELECT COUNT(*) FROM item_class;
 -- => 7
-SELECT COUNT(*) FROM movement_type;
--- => 2
 SELECT count(*) FROM profile;
 -- => 603
 SELECT count(*) FROM main_model;
