@@ -25,13 +25,6 @@
 * ✅ Insert all single models with mountable = 1 AND mount = 1; => 3
   * ✅ Set mount_save > 0
 * ✅ Update ORM: ```public List<MountModel> Mounts(int armyListId)```
-* Remove Manticore as mount from army lists except undead
-* Check mounts of completed army lists
-  * High Elf
-  * Dark Elf
-  * Dwarf
-  * Orcs & Goblins
-    * Add wolf
 * Delete SingleModel.Mountable
 * Delete SingleModel.Mount
 * Delete single_model.mount
@@ -42,7 +35,7 @@
 
 # Ideas
 * Add description and image to mount models
-
+* Add Chariot as selectable mount
 
 
 # Know-How
