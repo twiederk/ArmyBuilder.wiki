@@ -55,9 +55,9 @@ SELECT COUNT(*) FROM item_class;
 SELECT count(*) FROM profile;
 -- => 603
 SELECT count(*) FROM main_model;
--- => 859
+-- => 857
 SELECT count(*) FROM single_model;
--- => 1010
+-- => 1008
 SELECT count(*) FROM melee_weapon;
 -- => 202
 SELECT count(*) FROM ranged_weapon;
