@@ -10,28 +10,15 @@
 ## Technical
 * ✅ Replace SingleModel with MountModel
 * ✅ Create mount_model table
-* Remove column single_model.mountable, army_single_model.mountable
-* Remove column single_model.mount, army_single_model.mount
+* ✅ Remove column single_model.mountable, army_single_model.mountable
+* ✅ Remove column single_model.mount, army_single_model.mount
 
 
 
 # To-Dos
-## Business Logic
-* ✅ Create class MountModel
-* ✅ MountModel.toSingleModel() => creates SingleModel with MountSave = 0
-* ✅ Update `MainModel.AddMount()`
-* ✅ Create table mount
-* ✅Insert all single models with mountable = 1 AND mount = 0; => 246
-* ✅ Insert all single models with mountable = 1 AND mount = 1; => 3
-  * ✅ Set mount_save > 0
-* ✅ Update ORM: ```public List<MountModel> Mounts(int armyListId)```
-* ✅ Check mounts of Dark Elf, High Elf, Dwarf and Orc & Goblin army list
-* ✅ Delete MainModels which are only mounts, like Runenamboß and Runenthron
-* ✅ Delete SingleModel.Mountable
-* ✅ Delete SingleModel.Mount
-* Delete single_model.mount
-* Delete single_model.mountable
-
+* Add example armies of Orcs & Goblins army list
+* DoD
+* Release
 
 
 
