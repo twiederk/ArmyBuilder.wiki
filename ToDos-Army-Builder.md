@@ -16,6 +16,7 @@
 
 
 # To-Dos
+* Add new figure and images of Ork Streitwagen
 * Add example armies of Orcs & Goblins army list
 * DoD
 * Release
