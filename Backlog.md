@@ -1,4 +1,6 @@
 # Domain
+* Add description and image to mount models
+* Add Chariot as selectable mount
 * Scan characters, troopers, war machines, monsters and special characters of all army lists and store them in resources/armylists folder
 * 🧑‍🦰 Same item can be added twice to army
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
