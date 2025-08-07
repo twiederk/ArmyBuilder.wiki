@@ -12,12 +12,12 @@
 
 ## Import
 ### Create and import
-* Create empty database: `sqlite3 armybuilder.db`
+* Create empty database: `sqlite3 ArmyBuilderTest.db`
 * Create schema and import data
 ```
-.read schema.sql
-.read data.sql
-.read army.sql 
+.read 0001_schema.sql
+.read 0002_data.sql
+.read 0003_army.sql 
 ```
 ## Copy
 * Create table and copy data
