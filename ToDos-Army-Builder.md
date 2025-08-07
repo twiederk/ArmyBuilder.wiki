@@ -2,7 +2,7 @@
 ## Business
 * ✅ Bug: Save is wrong when putting a character model on a mount
   * ✅Implement [solution form mounts](https://github.com/twiederk/ArmyBuilder/wiki/Mounts)
-* Add example armies of Orcs & Goblins army list
+* ✅ Add example armies of Orcs & Goblins army list
 
 
 
@@ -16,15 +16,16 @@
 
 
 # To-Dos
-* Add example armies of Orcs & Goblins army list
 * DoD
 * Release
 
 
 
 # Ideas
+* Compare Orcs & Goblins example army with army in Army Builder
 * Add description and image to mount models
 * Add Chariot as selectable mount
+
 
 
 # Know-How
