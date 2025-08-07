@@ -135,7 +135,7 @@ SELECT MAX(id) + 1 FROM slot_selection;
 
 ## Figures
 * Copy all images to project.
-* In Visual Studio set property `Copy to Ouput Directoryof` of all images to `Copy if newer`
+* In Visual Studio set property `Copy to Ouput Directory` of all images to `Copy if newer`
 *  Add all images to publish settings
 
 ## Assignment Guidelines
