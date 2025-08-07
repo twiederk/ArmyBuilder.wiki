@@ -1,13 +1,13 @@
 # SQLite
 ## Export
 * Export database
-  * `sqlite3 your_database_name.db .dump > output.sql`
+  * `sqlite3 ArmyBuilderTest.db .dump > output.sql`
 * Export only the schema without data:
-  * `sqlite3 your_database_name.db ".schema" > schema.sql`
+  * `sqlite3 ArmyBuilderTest.db ".schema" > schema.sql`
 * Export a specific table:
-  * `sqlite3 your_database_name.db ".dump table_name --data-only" > output.sql`
+  * `sqlite3 ArmyBuilderTest.db ".dump table_name --data-only" > output.sql`
 * Export all tables with prefix `army`
-  * `sqlite3 armybuilder.db ".dump army% --data-only" > output.sql`
+  * `sqlite3 ArmyBuilderTest.db ".dump army% --data-only" > output.sql`
 
 
 ## Import
