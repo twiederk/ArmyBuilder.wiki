@@ -18,8 +18,8 @@
 
 
 ## Technical
+* ✅ Rename directory and image name from human to empire
 * Compare Orcs & Goblins example army with army in Army Builder
-* Rename directory and image name from human to empire
 * Create method SingleModel.Clone()
 * Create method Equipment.Clone()
 
