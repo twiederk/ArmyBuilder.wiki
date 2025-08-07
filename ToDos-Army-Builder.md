@@ -26,10 +26,29 @@
 
 
 # To-Dos
+* Compare Orcs & Goblins example army with army in Army Builder
+  * Skarsniks Prodder: Reichweite: 24“, Stärke: 4, Rettwungswurf: keiner
+  * Bogen: RW: 24“ Stärke: 3
+  * Kurzbogen: RW: 24“ Stärke: 3
+  * Langbogen: RW: 30“ Stärke: 3
+  * Armbrust: RW: 30 Stärke: 4
+  * Description: Speer, Schild, Magische Kriegsbemalung, Sichelräder
+  * Profile Schädelquetscha KG der Besatzung ist falsch: 4 statt 3
+  * Schädelquetscha: Reichweite: 48 Zoll, Stärke: 7, Schaden: W3; Save: keiner
+  * Menschenfetza: Reichweite: 60 Zoll, Stärke: 10, Schaden: W6; Save: keiner
+  * Kamikaze Katapult: Direkter Treffer: Reichweite: gesamtes Spielfeld, Stärke: 10, Schaden: W6; Save: keiner // Indirekter Treffer: Reichweite: gesamtes Spielfeld, Stärke: 5, Schaden: 1; Save: -2
+  * Schwarzorks Generalseinheit: Musiker fehlt
+  * Description: Flusstrolle, Steintrolle, normale Trolle?
+  * Check points of Wildork Schweinereiter Boss
+  * Check points of Wildork Schweinereiter mit Speer
+  * Check points of Wildork Schweinereiter mit Keule
+  * Moral value of Wildork must be 7 instead of 6
+
 
 
 
 # Ideas
+* Display proper costs for equipment for single models with cost <= 5
 
 
 
