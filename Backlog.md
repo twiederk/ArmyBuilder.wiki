@@ -2,21 +2,16 @@
 * Add description and image to mount models
 * Add Chariot as selectable mount
 * Scan characters, troopers, war machines, monsters and special characters of all army lists and store them in resources/armylists folder
-* 🧑‍🦰 Same item can be added twice to army
 * When all profiles have correct points delete column main_model.points and property MainModel.Points
-* ⭐ Add Hexenkönigin as main model to dark elf army list
 * Schildstandarte give +1 to save for whole unit
 * Support chaos mutations
 * Create and apply naming convention for images: <army_list_name>_<main_model_name>_???.jpg
-* Rename directory and image name from human to empire
 * What to do with drunken dwarfs minatures (`Dwarf_DrunkenMiner.jpg`)
 * Create class ArmyListMainModel and ArmyMainModel. Both inherit from MainModel
 * The table main_model doesn't need the columns standard bearer and musician. This is only needed by the table army_main_model
 * Remove all warnings of publish process
 * Magic items can modify different values of a profile, one solution would be to add a profile to each item. This profile contains the values to modify the existing profile of the single model. By applying this item profile to the single profile all combination of bonus are supported.
 * Add ArmyList enum to simplify SQL statements and ORM mapping
-* Create method SingleModel.Clone()
-* Create method Equipment.Clone()
 * Improve quality of images
 * Support rune system of dwarfs
 * Add damage to Melee Weapon
@@ -25,6 +20,7 @@
 * Remove MainModel.OldPoints and MainModel.NewPoints
 * Separate ArmyLoader from ArmyListLoader. Use inheritance to reuse shared code.
 * Movement of mount/horse is decreased by carried armor
+* 🧑‍🦰 Same item can be added twice to army
 * Add army validation rules
   * Check army points
   * Check number of magic items per single model
@@ -33,8 +29,8 @@
 
 
 # GUI
-* ⭐ Use FontAwesome to diplay icons in toolbar buttons
-* ⭐ Display modular windows in center of screen
+* Use FontAwesome to diplay icons in toolbar buttons
+* Display modular windows in center of screen
 * Add example data to Gui components so layout can be viewed in Designer
 * Add info menu
 * Add preferences menu
