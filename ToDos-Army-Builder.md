@@ -31,8 +31,9 @@
     * ✅ Moral value of Wildork must be 7 instead of 6
     * Profile Orks Ork Basis KG der Besatzung ist falsch: 4 statt 3
       * ✅ Set profile 11851 to KG 3
-      * Create new Orks Ork Elite Profile with KG 4
+      * Create new Orks Ork Elite Profile with KG 4 and points 6,5
       * Assign Orks Ork Elite Profile to Ork Schweinereiter
+      * Check: New Points of Ork Schweinereiter doesn't mach old points. Old: 27, New 25
   * Item description
     * Skarsniks Prodder: Reichweite: 24“, Stärke: 4, Rettwungswurf: keiner
     * Bogen: RW: 24“ Stärke: 3
