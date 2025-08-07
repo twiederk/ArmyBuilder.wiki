@@ -29,6 +29,9 @@
 * Compare Orcs & Goblins example army with army in Army Builder
   * Profile errors
     * Profile Schädelquetscha KG der Besatzung ist falsch: 4 statt 3
+      * Set profile 11851 to KG 3
+      * Create new Orks Ork Elite Profile with KG 4
+      * Assign Orks Ork Elite Profile to Ork Schweinereiter
     * Moral value of Wildork must be 7 instead of 6
   * Item description
     * Skarsniks Prodder: Reichweite: 24“, Stärke: 4, Rettwungswurf: keiner
