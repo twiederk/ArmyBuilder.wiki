@@ -4,10 +4,10 @@
   * Assign profile points
     * Delete duplicates
   * Equipment
-    * Check equipment of characters
-    * Check equipment of troopers
-    * Check equipment of war machines
-    * Check equipment of monsters
+    * Characters
+    * Troopers
+    * War machines
+    * Monsters
   * Images
     * Copy all images to project.
     * In Visual Studio set property `Copy to Ouput Directory` of all images to `Copy if newer`
