@@ -6,6 +6,8 @@
 
 ## Technical
 * Compare Orcs & Goblins example army with army in Army Builder
+* Rename directory and image name from human to empire
+
 
 
 
