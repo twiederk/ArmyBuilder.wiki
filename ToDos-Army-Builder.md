@@ -30,6 +30,11 @@
 * Compare Orcs & Goblins example army with army in Army Builder
   * Points check
     * Magische Kriegsbemalung: are they different for trooper and characters
+    * Add magische Kriegsbemalung as Description to Wildork and Wildorkschweinereiter
+    * Modify Points and save in profile of Wildorks
+    * Check Magische Kriegsbemalung as magic item
+      * 5 points
+      * Who is using it? Who can use it?
     * Check points of Wildork Schweinereiter Boss
     * Check points of Wildork Schweinereiter mit Speer
     * Check points of Wildork Schweinereiter mit Keule
