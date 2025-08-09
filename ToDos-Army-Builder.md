@@ -36,7 +36,6 @@
     * Armbrust: RW: 30 Stärke: 4
     * Description: Speer, Schild, Magische Kriegsbemalung, Sichelräder
   * MainModel description
-    * Kamikaze Katapult: Direkter Treffer: Reichweite: gesamtes Spielfeld, Stärke: 10, Schaden: W6; Save: keiner // Indirekter Treffer: Reichweite: gesamtes Spielfeld, Stärke: 5, Schaden: 1; Save: -2
     * Description: Flusstrolle, Steintrolle, normale Trolle?
   * Points check
     * Check points of Wildork Schweinereiter Boss
