@@ -26,6 +26,7 @@
 
 
 # To-Dos
+* Scan missing pages of army lists
 * Compare Orcs & Goblins example army with army in Army Builder
   * Item description
     * Skarsniks Prodder: Reichweite: 24“, Stärke: 4, Rettwungswurf: keiner
