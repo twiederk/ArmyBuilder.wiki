@@ -26,14 +26,8 @@
 
 
 # To-Dos
-* Scan missing pages of army lists
 * Compare Orcs & Goblins example army with army in Army Builder
   * Item description
-    * Skarsniks Prodder: Reichweite: 24“, Stärke: 4, Rettwungswurf: keiner
-    * Bogen: RW: 24“ Stärke: 3
-    * Kurzbogen: RW: 24“ Stärke: 3
-    * Langbogen: RW: 30“ Stärke: 3
-    * Armbrust: RW: 30 Stärke: 4
     * Description: Speer, Schild, Magische Kriegsbemalung, Sichelräder
   * MainModel description
     * Description: Flusstrolle, Steintrolle, normale Trolle?
