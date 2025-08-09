@@ -27,11 +27,8 @@
 
 # To-Dos
 * Compare Orcs & Goblins example army with army in Army Builder
-  * Item description
-    * Description: Speer, Schild, Magische Kriegsbemalung, Sichelräder
-  * MainModel description
-    * Description: Flusstrolle, Steintrolle, normale Trolle?
   * Points check
+    * Magische Kriegsbemalung: are they different for trooper and characters
     * Check points of Wildork Schweinereiter Boss
     * Check points of Wildork Schweinereiter mit Speer
     * Check points of Wildork Schweinereiter mit Keule
