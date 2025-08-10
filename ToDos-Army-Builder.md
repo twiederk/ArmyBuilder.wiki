@@ -48,6 +48,8 @@
 
 # Ideas
 * Display proper costs for equipment for single models with cost <= 5
+* Create separate private repository for ArmyBuilder resources
+* Display descriptor of normal items in print out
 
 
 
