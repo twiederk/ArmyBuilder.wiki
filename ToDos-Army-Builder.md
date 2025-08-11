@@ -1,5 +1,8 @@
 # Requirements
 ## Business
+* ✅ Bug: ArmyMainModelViewModel.equipment displays wrong comma
+* Compare Orcs & Goblins example army with army in Army Builder
+* Add Hexenkönigin as main model to dark elf army list
 * Add empire army list
   * Assign profile points
     * Delete duplicates
@@ -13,7 +16,6 @@
     * In Visual Studio set property `Copy to Ouput Directory` of all images to `Copy if newer`
     * Add all images to publish settings
   * Unique items
-* Add Hexenkönigin as main model to dark elf army list
 
 
 
@@ -21,7 +23,6 @@
 * ✅ Rename directory and image name from human to empire
 * ✅ Create method SingleModel.Clone()
 * ✅ Create method Equipment.Clone()
-* Compare Orcs & Goblins example army with army in Army Builder
 
 
 
@@ -39,9 +40,6 @@
     * Check points of Wildork Schweinereiter mit Speer
     * Check points of Wildork Schweinereiter mit Keule
   * Schwarzorks Generalseinheit: Musiker fehlt
-* Bug: ArmyMainModelViewModel.equipment displays wrong comma
-  * Goblin Wolfsreiter: ","
-  * Goblin Wolfsstreitwagen: ", Leichte Rüstung, "
   
 
 
