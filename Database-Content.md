@@ -118,8 +118,8 @@ INSERT INTO main_model VALUES(12426,14,1,'Speerträger','',0,12.0,0,0);
 
 
 SELECT max(id) + 1 FROM single_model;
--- id|profile_id|name|main_model_id|movement_type_id|mount|mountable|count
-INSERT INTO single_model VALUES(47369,11893,'Speerträger',12426,0,0,0,1);
+-- id|profile_id|name|main_model_id|count|mount_save
+INSERT INTO single_model VALUES(47369,11893,'Speerträger',12426,1,0);
 
 
 SELECT max(id) + 1 FROM slot;
