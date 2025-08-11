@@ -27,7 +27,6 @@
 
 
 # To-Dos
-* Turn pages of dwarves army list properly
 * Compare Orcs & Goblins example army with army in Army Builder
   * Points check
     * Magische Kriegsbemalung: are they different for trooper and characters
