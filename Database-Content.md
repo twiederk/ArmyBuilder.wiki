@@ -131,6 +131,11 @@ INSERT INTO slot VALUES(4934,47369,5,0,0,0); -- Spear
 
 SELECT MAX(id) + 1 FROM slot_selection;
 -- id|slot_id|item_id
+
+
+SELECT MAX(id) + 1 FROM main_model_figure;
+-- id|main_model_id|figure_id
+INSERT INTO main_model_figure VALUES(345,12431,11);
 ```
 
 ## Figures
