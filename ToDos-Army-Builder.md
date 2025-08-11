@@ -3,7 +3,7 @@
 * ✅ Bug: ArmyMainModelViewModel.equipment displays wrong comma
 * ✅ Bug: Units are missing musician in print out
 * ✅ Compare Orcs & Goblins example army with army in Army Builder
-* Add Hexenkönigin as main model to dark elf army list
+* ✅ Add Hexenkönigin as main model to dark elf army list
 * Add empire army list
   * Assign profile points
     * Delete duplicates
