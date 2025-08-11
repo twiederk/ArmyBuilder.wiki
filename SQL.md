@@ -53,11 +53,11 @@ SELECT count(*) FROM army_category;
 SELECT COUNT(*) FROM item_class;
 -- => 7
 SELECT count(*) FROM profile;
--- => 603
+-- => 605
 SELECT count(*) FROM main_model;
--- => 857
+-- => 858
 SELECT count(*) FROM single_model;
--- => 1008
+-- => 1009
 SELECT count(*) FROM melee_weapon;
 -- => 202
 SELECT count(*) FROM ranged_weapon;
@@ -75,7 +75,7 @@ SELECT count(*) FROM misc;
 SELECT count(*) FROM item;
 -- => 448
 SELECT COUNT(*) FROM slot;
--- => 2107
+-- => 2114
 SELECT COUNT(*) FROM slot_selection;
 -- => 218
 SELECT count(*) FROM mount_model;
@@ -83,7 +83,7 @@ SELECT count(*) FROM mount_model;
 SELECT count(*) FROM figure;
 -- => 467
 SELECT count(*) FROM main_model_figure;
--- => 343
+-- => 344
 SELECT sum(number_of_figures) FROM figure;
 -- => 2198
 ```
