@@ -37,8 +37,6 @@
       * 5 points
       * Who is using it? Who can use it?
     * Check points of Wildork Schweinereiter Boss
-    * Check points of Wildork Schweinereiter mit Speer
-    * Check points of Wildork Schweinereiter mit Keule 
 
 
 
