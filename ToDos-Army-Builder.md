@@ -5,18 +5,7 @@
 * ✅ Compare Orcs & Goblins example army with army in Army Builder
 * ✅ Add Hexenkönigin as main model to dark elf army list
 * Add empire army list
-  * Assign profile points
-    * Delete duplicates
-  * Equipment
-    * Characters
-    * Troopers
-    * War machines
-    * Monsters
-  * Images
-    * Copy all images to project.
-    * In Visual Studio set property `Copy to Ouput Directory` of all images to `Copy if newer`
-    * Add all images to publish settings
-  * Unique items
+
 
 
 
@@ -28,7 +17,18 @@
 
 
 # To-Dos
-
+* [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
+  * Delete duplicates
+* [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
+  * Characters
+  * Troopers
+  * War machines
+  * Monsters
+* [Figures](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#figures)
+  * Copy all images to project.
+  * In Visual Studio set property `Copy to Ouput Directory` of all images to `Copy if newer`
+  * Add all images to publish settings
+* [Unique items](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#unique-items)
 
 
 
