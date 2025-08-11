@@ -1,6 +1,7 @@
 # Requirements
 ## Business
 * ✅ Bug: ArmyMainModelViewModel.equipment displays wrong comma
+* ✅ Bug: Units are missing musician in print out
 * Compare Orcs & Goblins example army with army in Army Builder
 * Add Hexenkönigin as main model to dark elf army list
 * Add empire army list
@@ -37,9 +38,7 @@
       * Who is using it? Who can use it?
     * Check points of Wildork Schweinereiter Boss
     * Check points of Wildork Schweinereiter mit Speer
-    * Check points of Wildork Schweinereiter mit Keule
-  * Schwarzorks Generalseinheit: Musiker fehlt
-  
+    * Check points of Wildork Schweinereiter mit Keule 
 
 
 
