@@ -18,8 +18,6 @@
 
 # To-Dos
 * [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
-  * Set names and points of profiles
-  * Set mount save to 1 for Pistoliere, Schützenreiter and Bogenschützenreiter
   * Set number of single models for war machines
   * Check profile of Todesklaue and Greif
   * Check profiles of Kurfürsten
