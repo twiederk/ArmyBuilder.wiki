@@ -32,7 +32,14 @@
   * In Visual Studio set property `Copy to Ouput Directory` of all images to `Copy if newer`
   * Add all images to publish settings
 * [Unique items](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#unique-items)
-
+* New items
+  * Bündelmuskete
+  * Pfefferbüchse
+  * Hochland-Langbüchse
+  * Donnerbüchse
+  * Todeskragen
+  * Hakenhellebarde
+  * Morgenstern
 
 
 # Ideas
