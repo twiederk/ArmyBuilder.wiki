@@ -18,7 +18,6 @@
 
 # To-Dos
 * [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
-  * Set number of single models for war machines
   * Check profile of Todesklaue and Greif
   * Check profiles of Kurfürsten
   * Delete duplicates
