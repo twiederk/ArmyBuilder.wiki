@@ -22,6 +22,22 @@
   * Delete duplicates
 * [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
   * Characters
+    * General
+      * New misc slot: None
+      * New misc slot: None
+    * Armeestandarte
+      * New misc slot: None
+    * Held
+      * New misc slot: None
+    * Oberzauberer
+      * New misc slot: None
+    * Großzauberer
+      * New misc slot: None
+      * New misc slot: None
+    * Meisterzauberer
+      * New misc slot: None
+      * New misc slot: None
+      * New misc slot: None
   * Troopers
   * War machines
   * Monsters
