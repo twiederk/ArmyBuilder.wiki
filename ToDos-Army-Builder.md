@@ -18,6 +18,10 @@
 
 # To-Dos
 * [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
+  * Imperator Karl Franz profile.points = 107
+  * Magnus der Fromme profile.points = 206
+  * Ludwig Schwarzhelm profile.points = 67
+  * Grosstheogonist Volkmar profile.points = 47
   * Check profiles of Kurfürsten
   * Delete duplicates
 * [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
@@ -38,6 +42,16 @@
       * New misc slot: None
       * New misc slot: None
       * New misc slot: None
+    * Imperator Karl Franz
+      * New misc slot: None
+      * New misc slot: None
+      * New shield slot: None
+      * New ranged_weapon slot: None
+      * Existing armor slot: editable + Schwere Rüstung
+    * Ludwig Schwarzhelm
+      * Existing armor slot: Schwere Rüstung, Roßharnisch
+    * Grosstheogonist Volkmar
+      * New armor slot: Roßharnisch
   * Troopers
   * War machines
   * Monsters
