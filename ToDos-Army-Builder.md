@@ -18,8 +18,6 @@
 
 # To-Dos
 * [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
-  * Check strength in Empire Elite profiles!!!
-  * Check profiles of Kurfürsten
   * Delete duplicates
 * [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
   * Characters
