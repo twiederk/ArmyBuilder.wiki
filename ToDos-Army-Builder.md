@@ -22,6 +22,11 @@
   * Magnus der Fromme profile.points = 206
   * Ludwig Schwarzhelm profile.points = 67
   * Grosstheogonist Volkmar profile.points = 47
+  * Boris Wüterich profile.points = 79
+  * Alderand Ludenhor profile.points = 79
+  * Valmir von Raukov profile.points = 79
+  * Marius Leitdorf profile.points = 79
+  * Fix name of Feldmarschall Kurt Helbrog
   * Check profiles of Kurfürsten
   * Delete duplicates
 * [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
@@ -52,6 +57,28 @@
       * Existing armor slot: Schwere Rüstung, Roßharnisch
     * Grosstheogonist Volkmar
       * New armor slot: Roßharnisch
+    * Heiliger Patriarch der Magieorden
+      * Remove armor Slot
+      * New misc slot: None
+      * New misc slot: None
+    * Feldmarschall Kurt Helborg
+      * Existing armor slot: editable, Schwere Rüstung, Roßharnisch
+      * New shield slot: None
+      * New ranged_weapon slot: None
+      * New misc slot: None
+      * New misc slot: None
+    * Boris Wüterich
+      * Existing armor slot: Schwere Rüstung, Roßharnisch
+    * Aldebrand Ludenhof
+      * Existing armor slot: Schwere Rüstung, Roßharnisch
+    * Valadimir Raukov
+      * Existing armor slot: Schwere Rüstung, Roßharnisch
+    * Marius Leitdorf
+      * Existing armor slot: Schwere Rüstung, Roßharnisch
+    * Tzarin Katarina 
+      * Remove armor Slot
+      * New misc slot: None
+
   * Troopers
   * War machines
   * Monsters
