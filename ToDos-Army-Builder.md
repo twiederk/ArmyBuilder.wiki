@@ -18,15 +18,6 @@
 
 # To-Dos
 * [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
-  * Imperator Karl Franz profile.points = 107
-  * Magnus der Fromme profile.points = 206
-  * Ludwig Schwarzhelm profile.points = 67
-  * Grosstheogonist Volkmar profile.points = 47
-  * Boris Wüterich profile.points = 79
-  * Alderand Ludenhor profile.points = 79
-  * Valmir von Raukov profile.points = 79
-  * Marius Leitdorf profile.points = 79
-  * Fix name of Feldmarschall Kurt Helbrog
   * Check strength in Empire Elite profiles!!!
   * Check profiles of Kurfürsten
   * Delete duplicates
