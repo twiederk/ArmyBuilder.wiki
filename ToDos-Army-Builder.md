@@ -23,34 +23,34 @@
     * Imperator Karl Franz
       * ✅ New misc slot: None
       * ✅ New misc slot: None
-      * New shield slot: None
-      * New ranged_weapon slot: None
-      * Existing armor slot: editable + Schwere Rüstung
+      * ✅ New shield slot: None
+      * ✅ New ranged_weapon slot: None
+      * ✅ Existing armor slot: editable + Schwere Rüstung
     * Ludwig Schwarzhelm
-      * Existing armor slot: Schwere Rüstung, Roßharnisch
-    * Grosstheogonist Volkmar
-      * New armor slot: Roßharnisch
+      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
     * Heiliger Patriarch der Magieorden
       * Remove armor Slot
       * ✅ New misc slot: None
       * ✅ New misc slot: None
     * Feldmarschall Kurt Helborg
-      * Existing armor slot: editable, Schwere Rüstung, Roßharnisch
-      * New shield slot: None
-      * New ranged_weapon slot: None
+      * ✅ Existing armor slot: editable, Schwere Rüstung, Roßharnisch
+      * ✅ New shield slot: None
+      * ✅ New ranged_weapon slot: None
       * ✅ New misc slot: None
       * ✅ New misc slot: None
     * Boris Wüterich
-      * Existing armor slot: Schwere Rüstung, Roßharnisch
+      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
     * Aldebrand Ludenhof
-      * Existing armor slot: Schwere Rüstung, Roßharnisch
+      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
     * Valadimir Raukov
-      * Existing armor slot: Schwere Rüstung, Roßharnisch
+      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
     * Marius Leitdorf
-      * Existing armor slot: Schwere Rüstung, Roßharnisch
+      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
     * Tzarin Katarina 
-      * Remove armor Slot
+      * ✅ Remove armor Slot
       * ✅ New misc slot: None
+    * Grosstheogonist Volkmar
+      * New armor slot: Roßharnisch
   * Troopers
     * Ritter des Weißen Wolfes
       * Existing armor slot: Schwere Rüstung, Roßharnisch
