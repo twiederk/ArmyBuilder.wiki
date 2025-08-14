@@ -20,25 +20,9 @@
 * ✅ [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
 * [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
   * Characters
-    * General
-      * New misc slot: None
-      * New misc slot: None
-    * Armeestandarte
-      * New misc slot: None
-    * Held
-      * New misc slot: None
-    * Oberzauberer
-      * New misc slot: None
-    * Großzauberer
-      * New misc slot: None
-      * New misc slot: None
-    * Meisterzauberer
-      * New misc slot: None
-      * New misc slot: None
-      * New misc slot: None
     * Imperator Karl Franz
-      * New misc slot: None
-      * New misc slot: None
+      * ✅ New misc slot: None
+      * ✅ New misc slot: None
       * New shield slot: None
       * New ranged_weapon slot: None
       * Existing armor slot: editable + Schwere Rüstung
@@ -48,14 +32,14 @@
       * New armor slot: Roßharnisch
     * Heiliger Patriarch der Magieorden
       * Remove armor Slot
-      * New misc slot: None
-      * New misc slot: None
+      * ✅ New misc slot: None
+      * ✅ New misc slot: None
     * Feldmarschall Kurt Helborg
       * Existing armor slot: editable, Schwere Rüstung, Roßharnisch
       * New shield slot: None
       * New ranged_weapon slot: None
-      * New misc slot: None
-      * New misc slot: None
+      * ✅ New misc slot: None
+      * ✅ New misc slot: None
     * Boris Wüterich
       * Existing armor slot: Schwere Rüstung, Roßharnisch
     * Aldebrand Ludenhof
@@ -66,7 +50,7 @@
       * Existing armor slot: Schwere Rüstung, Roßharnisch
     * Tzarin Katarina 
       * Remove armor Slot
-      * New misc slot: None
+      * ✅ New misc slot: None
   * Troopers
     * Ritter des Weißen Wolfes
       * Existing armor slot: Schwere Rüstung, Roßharnisch
@@ -108,7 +92,6 @@
     * Oger
       * new melee weapon slot: None, zweite Handwaffe, zweihändige Waffe, Hellebarde
       * New armor slot: None, Leichte Rüstung
-
   * War machines
     * Mörser: Add description: Reichweite: 12-48", S: 7, Schaden: W3, RW: -4
     * Grosskanone: Add description: Reichweite: 60", S: 10, Schaden: W6, RW: keiner
