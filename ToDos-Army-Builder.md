@@ -78,9 +78,12 @@
     * Tzarin Katarina 
       * Remove armor Slot
       * New misc slot: None
-
   * Troopers
   * War machines
+    * Mörser: Add description: Reichweite: 12-48", S: 7, Schaden: W3, RW: -4
+    * Grosskanone: Add description: Reichweite: 60", S: 10, Schaden: W6, RW: keiner
+    * Salvenkanone: Add description: 0-12": Artilleriewürfel, S: 5; 12-24": Halber Artilleriewürfel, S: 4 
+
   * Monsters
 * [Figures](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#figures)
   * Copy all images to project.
