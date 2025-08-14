@@ -53,7 +53,7 @@ SELECT count(*) FROM army_category;
 SELECT COUNT(*) FROM item_class;
 -- => 7
 SELECT count(*) FROM profile;
--- => 605
+-- => 586
 SELECT count(*) FROM main_model;
 -- => 858
 SELECT count(*) FROM single_model;
