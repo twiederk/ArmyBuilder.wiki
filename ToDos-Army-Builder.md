@@ -18,7 +18,14 @@
 
 # To-Dos
 * *** UPDATE TEST DATABASE ***
-* ✅ [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
+* [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
+  * Fix name of single model Helburg => Helborg
+  * Fix profile.points of Helborg 110 => 107
+  * Fix profile.points of Volkmar 47 => 45
+  * Fix profile.points of Tazarin 200 => 197
+  * Create separate profile for Raukov with profile points 79 -> 80
+  * Create separate profile for Marius with profile points 79 -> 100
+* Check save of all mounted character models!!!
 * [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
   * Characters
     * Imperator Karl Franz
@@ -30,7 +37,7 @@
     * Ludwig Schwarzhelm
       * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
     * Heiliger Patriarch der Magieorden
-      * Remove armor Slot
+      * ✅ Remove armor Slot
       * ✅ New misc slot: None
       * ✅ New misc slot: None
     * Feldmarschall Kurt Helborg
@@ -51,7 +58,7 @@
       * ✅ Remove armor Slot
       * ✅ New misc slot: None
     * Grosstheogonist Volkmar
-      * New armor slot: Roßharnisch
+      * ✅ New armor slot: Roßharnisch
   * Troopers
     * Ritter des Weißen Wolfes
       * Existing armor slot: Schwere Rüstung, Roßharnisch
@@ -93,6 +100,7 @@
     * Oger
       * new melee weapon slot: None, zweite Handwaffe, zweihändige Waffe, Hellebarde
       * New armor slot: None, Leichte Rüstung
+  * Check save of all mounted trooper models!!!
   * War machines
     * Mörser: Add description: Reichweite: 12-48", S: 7, Schaden: W3, RW: -4
     * Grosskanone: Add description: Reichweite: 60", S: 10, Schaden: W6, RW: keiner
