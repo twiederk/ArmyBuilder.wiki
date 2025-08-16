@@ -68,7 +68,6 @@
     * Grosskanone: Add description: Reichweite: 60", S: 10, Schaden: W6, RW: keiner
     * Salvenkanone: Add description: 0-12": Artilleriewürfel, S: 5; 12-24": Halber Artilleriewürfel, S: 4 
   * ✅ Monsters
-* Check save of all mounted trooper models
 * [Figures](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#figures)
   * Copy all images to project.
   * In Visual Studio set property `Copy to Ouput Directory` of all images to `Copy if newer`
