@@ -19,12 +19,6 @@
 # To-Dos
 * *** UPDATE TEST DATABASE ***
 * [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
-  * Fix name of single model Helburg => Helborg
-  * Fix profile.points of Helborg 110 => 107
-  * Fix profile.points of Volkmar 47 => 45
-  * Fix profile.points of Tazarin 200 => 197
-  * Create separate profile for Raukov with profile points 79 -> 80
-  * Create separate profile for Marius with profile points 79 -> 100
 * Check save of all mounted character models!!!
 * [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
   * Characters
