@@ -17,42 +17,10 @@
 
 
 # To-Dos
-* *** UPDATE TEST DATABASE ***
 * [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
-* Check save of all mounted character models!!!
+
 * [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
-  * Characters
-    * Imperator Karl Franz
-      * ✅ New misc slot: None
-      * ✅ New misc slot: None
-      * ✅ New shield slot: None
-      * ✅ New ranged_weapon slot: None
-      * ✅ Existing armor slot: editable + Schwere Rüstung
-    * Ludwig Schwarzhelm
-      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
-    * Heiliger Patriarch der Magieorden
-      * ✅ Remove armor Slot
-      * ✅ New misc slot: None
-      * ✅ New misc slot: None
-    * Feldmarschall Kurt Helborg
-      * ✅ Existing armor slot: editable, Schwere Rüstung, Roßharnisch
-      * ✅ New shield slot: None
-      * ✅ New ranged_weapon slot: None
-      * ✅ New misc slot: None
-      * ✅ New misc slot: None
-    * Boris Wüterich
-      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
-    * Aldebrand Ludenhof
-      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
-    * Valadimir Raukov
-      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
-    * Marius Leitdorf
-      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
-    * Tzarin Katarina 
-      * ✅ Remove armor Slot
-      * ✅ New misc slot: None
-    * Grosstheogonist Volkmar
-      * ✅ New armor slot: Roßharnisch
+  * ✅ Characters
   * Troopers
     * Ritter des Weißen Wolfes
       * Existing armor slot: Schwere Rüstung, Roßharnisch
@@ -100,6 +68,7 @@
     * Grosskanone: Add description: Reichweite: 60", S: 10, Schaden: W6, RW: keiner
     * Salvenkanone: Add description: 0-12": Artilleriewürfel, S: 5; 12-24": Halber Artilleriewürfel, S: 4 
   * ✅ Monsters
+* Check save of all mounted trooper models
 * [Figures](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#figures)
   * Copy all images to project.
   * In Visual Studio set property `Copy to Ouput Directory` of all images to `Copy if newer`
