@@ -45,15 +45,15 @@
     * Musketenschüzten
       * ✅ New armor slot: None, Leichte Rüstung
     * Bogenschützen
-      * New armor slot: None, Leichte Rüstung
-      * New shield slot: None, Shield
+      * ✅ New armor slot: None, Leichte Rüstung
+      * ✅ New shield slot: None, Shield
     * Armbrustschützen
-      * New armor slot: None, Leichte Rüstung
-      * New shield slot: None, Shield
+      * ✅ New armor slot: None, Leichte Rüstung
+      * ✅ New shield slot: None, Shield
     * Zwerge
       * New melee weapon slot: None, Speer
-      * New ranged weapon slot: None, Armbrust
       * New shield slot: None, Shield
+      * New ranged weapon slot: None, Armbrust
     * Halblinge
       * New melee weapon slot: None, Speer
       * New shield slot: None, Shield
