@@ -22,9 +22,8 @@
 * [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
   * ✅ Characters
   * Troopers
-  * Check points of all trooper models!!!
-  * Check save of all mounted trooper models!!!
-  * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
+    * Check points of all trooper models!!!
+    * Check save of all mounted trooper models!!!
   * War machines
     * Mörser: Add description: Reichweite: 12-48", S: 7, Schaden: W3, RW: -4
     * Grosskanone: Add description: Reichweite: 60", S: 10, Schaden: W6, RW: keiner
@@ -36,6 +35,7 @@
   * Add all images to publish settings
 * [Unique items](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#unique-items)
 * New items
+  * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
   * Bündelmuskete
   * Pfefferbüchse
   * Hochland-Langbüchse
