@@ -5,7 +5,7 @@
 * ✅ Compare Orcs & Goblins example army with army in Army Builder
 * ✅ Add Hexenkönigin as main model to dark elf army list
 * Add empire army list
-
+* Add example army of empire
 
 
 
