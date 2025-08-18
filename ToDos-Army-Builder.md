@@ -34,16 +34,16 @@
       * ✅ Existing armor slot: Leichte Rüstung, Roßharnisch
       * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
     * Hellebardenträger
-      * New armor slot: None, Leichte Rüstung
-      * New shild slot: None, Shield
+      * ✅ New armor slot: None, Leichte Rüstung
+      * ✅ New shild slot: None, Shield
     * Speerträger
-      * New armor slot: None, Leichte Rüstung
+      * ✅ New armor slot: None, Leichte Rüstung
     * Bihandkämpfer
-      * New armor slot: None, Leichte Rüstung
+      * ✅ New armor slot: None, Leichte Rüstung
     * Schwertkämpfer
-      * New armor slot: None, Leichte Rüstung
+      * ✅ New armor slot: None, Leichte Rüstung
     * Musketenschüzten
-      * New armor slot: None, Leichte Rüstung
+      * ✅ New armor slot: None, Leichte Rüstung
     * Bogenschützen
       * New armor slot: None, Leichte Rüstung
       * New shield slot: None, Shield
