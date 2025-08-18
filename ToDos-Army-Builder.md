@@ -22,15 +22,13 @@
 * [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
   * ✅ Characters
   * Troopers
-    * Check points of all trooper models!!!
-      * Bogenschützenreiter aus Kislev: Old 16 => New 20
-      * Schützenreiter: Old 28 => New 32
     * Check save of all mounted trooper models!!!
   * War machines
     * Mörser: Add description: Reichweite: 12-48", S: 7, Schaden: W3, RW: -4
     * Grosskanone: Add description: Reichweite: 60", S: 10, Schaden: W6, RW: keiner
     * Salvenkanone: Add description: 0-12": Artilleriewürfel, S: 5; 12-24": Halber Artilleriewürfel, S: 4 
   * ✅ Monsters
+  * Update ArmyBuilderTest.db
 * [Figures](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#figures)
   * Copy all images to project.
   * In Visual Studio set property `Copy to Ouput Directory` of all images to `Copy if newer`
