@@ -88,9 +88,11 @@
 * Create separate private repository for ArmyBuilder resources
 * Display descriptor of normal items in print out
 * Add description to normal items: Sichelräder, Magische Kriegsbemalung
+* Check [versions of army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
 
 
 
 
 # Know-How
 * https://whfb.lexicanum.com/wiki/Army_Books_4th_Edition#google_vignette
+
