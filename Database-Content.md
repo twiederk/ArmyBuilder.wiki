@@ -93,7 +93,8 @@ INSERT INTO slot VALUES(5115,46769,10,1,0,2); -- ranged weapon (None)
 INSERT INTO slot VALUES(5116,46769,40,1,0,3); -- armor (None)
 INSERT INTO slot VALUES(5117,46769,60,1,0,4); -- misc (None)
 INSERT INTO slot VALUES(5118,46769,100,1,1,5); -- standard (None)
-INSERT INTO slot VALUES(5119,46769,90,1,1,6); -- instrument (None)```
+INSERT INTO slot VALUES(5119,46769,90,1,1,6); -- instrument (None)
+```
 
 ### Slot Selection
 * Slots must be editable
