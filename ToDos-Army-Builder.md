@@ -51,14 +51,14 @@
       * ✅ New armor slot: None, Leichte Rüstung
       * ✅ New shield slot: None, Shield
     * Zwerge
-      * New melee weapon slot: None, Speer
-      * New shield slot: None, Shield
-      * New ranged weapon slot: None, Armbrust
+      * ✅ New melee weapon slot: None, Speer
+      * ✅ New shield slot: None, Shield
+      * ✅ New ranged weapon slot: None, Armbrust
     * Halblinge
-      * New melee weapon slot: None, Speer
-      * New shield slot: None, Shield
-      * New ranged weapon slot: None, Bogen
-      * New armor slot: None, Leichte Rüstung
+      * ✅ New melee weapon slot: None, Speer
+      * ✅ New shield slot: None, Shield
+      * ✅ New ranged weapon slot: None, Bogen
+      * ✅ New armor slot: None, Leichte Rüstung
     * Oger
       * new melee weapon slot: None, zweite Handwaffe, zweihändige Waffe, Hellebarde
       * New armor slot: None, Leichte Rüstung
