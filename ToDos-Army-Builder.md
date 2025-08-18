@@ -24,6 +24,8 @@
   * Troopers
     * Check points of all trooper models!!!
       * Bogenschützen: Langbogen statt Bogen
+      * Bogenschützenreiter aus Kislev: Old 16 => New 20
+      * Schützenreiter: Old 28 => New 32
     * Check save of all mounted trooper models!!!
   * War machines
     * Mörser: Add description: Reichweite: 12-48", S: 7, Schaden: W3, RW: -4
