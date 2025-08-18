@@ -23,6 +23,7 @@
   * ✅ Characters
   * Troopers
     * Check points of all trooper models!!!
+      * Bogenschützen: Langbogen statt Bogen
     * Check save of all mounted trooper models!!!
   * War machines
     * Mörser: Add description: Reichweite: 12-48", S: 7, Schaden: W3, RW: -4
