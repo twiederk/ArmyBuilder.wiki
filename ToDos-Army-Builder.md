@@ -22,47 +22,9 @@
 * [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
   * ✅ Characters
   * Troopers
-    * Ritter des Weißen Wolfes
-      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
-    * Pantherritter
-      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
-    * Ritter der Reichsgard
-      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
-    * Ritter des Sonnenordens
-      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
-    * Schützenreiter
-      * ✅ Existing armor slot: Leichte Rüstung, Roßharnisch
-      * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
-    * Hellebardenträger
-      * ✅ New armor slot: None, Leichte Rüstung
-      * ✅ New shild slot: None, Shield
-    * Speerträger
-      * ✅ New armor slot: None, Leichte Rüstung
-    * Bihandkämpfer
-      * ✅ New armor slot: None, Leichte Rüstung
-    * Schwertkämpfer
-      * ✅ New armor slot: None, Leichte Rüstung
-    * Musketenschüzten
-      * ✅ New armor slot: None, Leichte Rüstung
-    * Bogenschützen
-      * ✅ New armor slot: None, Leichte Rüstung
-      * ✅ New shield slot: None, Shield
-    * Armbrustschützen
-      * ✅ New armor slot: None, Leichte Rüstung
-      * ✅ New shield slot: None, Shield
-    * Zwerge
-      * ✅ New melee weapon slot: None, Speer
-      * ✅ New shield slot: None, Shield
-      * ✅ New ranged weapon slot: None, Armbrust
-    * Halblinge
-      * ✅ New melee weapon slot: None, Speer
-      * ✅ New shield slot: None, Shield
-      * ✅ New ranged weapon slot: None, Bogen
-      * ✅ New armor slot: None, Leichte Rüstung
-    * Oger
-      * new melee weapon slot: None, zweite Handwaffe, zweihändige Waffe, Hellebarde
-      * New armor slot: None, Leichte Rüstung
+  * Check points of all trooper models!!!
   * Check save of all mounted trooper models!!!
+  * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
   * War machines
     * Mörser: Add description: Reichweite: 12-48", S: 7, Schaden: W3, RW: -4
     * Grosskanone: Add description: Reichweite: 60", S: 10, Schaden: W6, RW: keiner
