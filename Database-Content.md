@@ -117,7 +117,7 @@ INSERT INTO slot_selection VALUES(244,5114,30); -- keines
 INSERT INTO slot_selection VALUES(245,5114,31); -- Schild
 
 INSERT INTO slot_selection VALUES(246,5115,10); -- kein 
-INSERT INTO slot_selection VALUES(247,5115,12); -- Bogen
+INSERT INTO slot_selection VALUES(247,5115,11); -- Bogen
 
 INSERT INTO slot_selection VALUES(248,5116,40); -- keine
 INSERT INTO slot_selection VALUES(249,5116,41); -- Leichte Rüstung
