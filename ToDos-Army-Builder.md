@@ -23,15 +23,15 @@
   * ✅ Characters
   * Troopers
     * Ritter des Weißen Wolfes
-      * Existing armor slot: Schwere Rüstung, Roßharnisch
+      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
     * Pantherritter
-      * Existing armor slot: Schwere Rüstung, Roßharnisch
+      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
     * Ritter der Reichsgard
-      * Existing armor slot: Schwere Rüstung, Roßharnisch
+      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
     * Ritter des Sonnenordens
-      * Existing armor slot: Schwere Rüstung, Roßharnisch
+      * ✅ Existing armor slot: Schwere Rüstung, Roßharnisch
     * Schützenreiter
-      * Existing armor slot: Leichte Rüstung, Roßharnisch
+      * ✅ Existing armor slot: Leichte Rüstung, Roßharnisch
       * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
     * Hellebardenträger
       * New armor slot: None, Leichte Rüstung
