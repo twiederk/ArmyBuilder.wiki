@@ -39,6 +39,7 @@
   * Todeskragen
   * Hakenhellebarde
   * Morgenstern
+* Add Bloodthirster to figure table
 
 
 # Ideas
