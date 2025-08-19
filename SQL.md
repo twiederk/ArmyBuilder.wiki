@@ -53,7 +53,7 @@ SELECT count(*) FROM army_category;
 SELECT COUNT(*) FROM item_class;
 -- => 7
 SELECT count(*) FROM profile;
--- => 586
+-- => 589
 SELECT count(*) FROM main_model;
 -- => 858
 SELECT count(*) FROM single_model;
@@ -75,17 +75,17 @@ SELECT count(*) FROM misc;
 SELECT count(*) FROM item;
 -- => 448
 SELECT COUNT(*) FROM slot;
--- => 2114
+-- => 2156
 SELECT COUNT(*) FROM slot_selection;
--- => 218
+-- => 258
 SELECT count(*) FROM mount_model;
 -- => 97
 SELECT count(*) FROM figure;
--- => 467
+-- => 468
 SELECT count(*) FROM main_model_figure;
 -- => 344
 SELECT sum(number_of_figures) FROM figure;
--- => 2198
+-- => 2199
 ```
 
 ## Select statements
