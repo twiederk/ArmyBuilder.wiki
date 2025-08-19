@@ -11,6 +11,8 @@
   * Copy all images to project.
   * In Visual Studio set property `Copy to Ouput Directory` of all images to `Copy if newer`
   * Add all images to publish settings
+  * [How to check images](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#how-to-check-images)
+  * [Add figure to main model]()
 * [Unique items](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#unique-items)
 
 
