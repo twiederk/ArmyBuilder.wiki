@@ -1,4 +1,10 @@
 # Domain
+* Add example army of empire
+* Display proper costs for equipment for single models with cost <= 5
+* Create separate private repository for ArmyBuilder resources
+* Display descriptor of normal items in print out
+* Add description to normal items: Sichelräder, Magische Kriegsbemalung
+* Check [versions of army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
 * Add description and image to mount models
 * Add Chariot as selectable mount
 * Scan characters, troopers, war machines, monsters and special characters of all army lists and store them in resources/armylists folder
@@ -85,6 +91,10 @@
 
 
 # Database
+* Fix equipment of Kriegswagen
+  * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
+  * Bündelmuskete, Pfefferbüchse, Hochland-Langbüchse, Donnerbüchse, Todeskragen, Hakenhellebarde, Morgenstern
+* Image of Dampfpanzer is missing
 * Wild orc boss profile points are the same as orc boss, but in all other character models wild orc profile is more expensiven than orc profile
 * Digitalize all cards of magic items
 * Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
@@ -104,7 +114,7 @@
 |Dwarves|✅|✅|✅|✅|
 |Dark Elves|✅|✅|✅|✅|
 |Orcs & Goblins|✅|✅|✅|✅|
-|Empire|||||
+|Empire|✅|✅|✅|✅|
 |Skaven|||||
 |Wood Elves|||||
 |Chaos|||||
@@ -114,7 +124,6 @@
 
 * What to do with the Bestienmeister minature in the dark elf army list (`DarkElf_Bestienmeister.jpg`)
   * The Bestienmeister was published in the same White Dwarf edition as the chariot of the dark elf army list was published. These White Dwarf edition was published at the same time as the dark elf army list book was published.
-* Add equipment option to dragons to add wings
 * Using wrong image, because correct images is missing
 
 |Id|Name|producer|
