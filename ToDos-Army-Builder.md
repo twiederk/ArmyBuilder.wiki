@@ -28,10 +28,6 @@
   * ✅ Add all images to publish settings
   * ✅ [How to check images](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#how-to-check-images)
   * ✅ [Add figure to main model](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#add-figure-to-main-model)
-  * Manual check of images
-    * Champion, Held, General: 6th image is false, because this is an wizard
-    * Zauberer, Oberzauberer, Großzauberer, Meisterzauberer: 7th image is false, because this is a fighter
-    * Image of Dampfpanzer is missing
 * [Unique items](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#unique-items)
 * New items
   * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
@@ -46,6 +42,7 @@
 
 
 # Ideas
+* Image of Dampfpanzer is missing
 * Add example army of empire
 * Display proper costs for equipment for single models with cost <= 5
 * Create separate private repository for ArmyBuilder resources
