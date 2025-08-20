@@ -29,6 +29,7 @@
   * ✅ Add all images to publish settings
   * [How to check images](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#how-to-check-images)
   * [Add figure to main model](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#add-figure-to-main-model)
+  * Image of Dampfpanzer is missing
 * [Unique items](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#unique-items)
 * New items
   * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
@@ -39,6 +40,7 @@
   * Todeskragen
   * Hakenhellebarde
   * Morgenstern
+
 
 
 # Ideas
