@@ -4,7 +4,7 @@
 * ✅ Bug: Units are missing musician in print out
 * ✅ Compare Orcs & Goblins example army with army in Army Builder
 * ✅ Add Hexenkönigin as main model to dark elf army list
-* Add empire army list
+* ✅ Add empire army list
 
 
 
@@ -16,32 +16,15 @@
 
 
 # To-Dos
-* ✅ [Assign profile points](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#assign-profile-points)
-* ✅ [Equipment](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#equipment)
-  * ✅ Characters
-  * ✅ Troopers
-  * ✅ War machines
-  * ✅ Monsters
-* [Figures](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#figures)
-  * ✅ Copy all images to project.
-  * ✅ In Visual Studio set property `Copy to Ouput Directory` of all images to `Copy if newer`
-  * ✅ Add all images to publish settings
-  * ✅ [How to check images](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#how-to-check-images)
-  * ✅ [Add figure to main model](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#add-figure-to-main-model)
-* [Unique items](https://github.com/twiederk/ArmyBuilder/wiki/Database-Content#unique-items)
-* New items
-  * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
-  * Bündelmuskete
-  * Pfefferbüchse
-  * Hochland-Langbüchse
-  * Donnerbüchse
-  * Todeskragen
-  * Hakenhellebarde
-  * Morgenstern
+* DoD
+* Release
 
 
 
 # Ideas
+* Fix equipment of Kriegswagen
+  * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
+  * Bündelmuskete, Pfefferbüchse, Hochland-Langbüchse, Donnerbüchse, Todeskragen, Hakenhellebarde, Morgenstern
 * Image of Dampfpanzer is missing
 * Add example army of empire
 * Display proper costs for equipment for single models with cost <= 5
