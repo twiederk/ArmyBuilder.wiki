@@ -1,4 +1,5 @@
 # Domain
+* Check number of Helebardenträger of Empire
 * Add example army of empire
 * Display proper costs for equipment for single models with cost <= 5
 * Create separate private repository for ArmyBuilder resources
