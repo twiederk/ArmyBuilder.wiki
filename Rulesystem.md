@@ -1,3 +1,6 @@
+* Army books
+
+
 * Create own magic system
   * Spells are like magic items, they provide extra power for additional point costs
   * for each level a spell caster can buy a spell
