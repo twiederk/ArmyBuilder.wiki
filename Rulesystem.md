@@ -1,4 +1,30 @@
-* Army books
+# [Army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
+
+## 4th Edition
+* Empire
+* Orcs & Goblins
+* Dwaves
+* Chaos Dwarfs
+* Dark Elves
+* Undead
+* Skaven
+* Wood Elves
+* Chaos
+
+## 5th Edtion
+* High Elves
+* Vampire Counts
+* Dogs of War
+* Lizardmen
+* Bretonnia
+* Realm of Chaos
+* Champions of Chaos
+
+## 6th Edition
+* Hordes of Chaos
+
+
+
 
 
 * Create own magic system
