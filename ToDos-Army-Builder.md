@@ -1,10 +1,10 @@
 # Requirements
 ## Business
+* Check [versions of army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
 * Check number of Helebardenträger of Empire
 * Add example army of empire
 * Print description of normal items
 * Add description to normal items: Sichelräder, Magische Kriegsbemalung
-* Check [versions of army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
 * ⭐ Sort MainModelTreeNode of UnitTreeNode to have characters, before troopers
 * Fix equipment of Kriegswagen
   * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
@@ -34,6 +34,9 @@
 
 
 # To-Dos
+* Add cover images to army books
+* Add German titles to army books
+* Add link to scanned content
 
 
 
