@@ -1,5 +1,11 @@
 # [Army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
 
+| German | English| Edition |
+|----------|----------|------------|
+| Imperium | Empire | 4th |
+| Imperium | Empire | 4th |
+| Imperium | Empire | 4th |
+| Imperium | Empire | 4th |
 ## 4th Edition
 * Empire
 * Orcs & Goblins
