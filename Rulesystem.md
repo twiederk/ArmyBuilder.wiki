@@ -3,19 +3,15 @@
 | German | English| Edition |
 |----------|----------|------------|
 | Imperium | Empire | 4th |
-| Imperium | Empire | 4th |
-| Imperium | Empire | 4th |
-| Imperium | Empire | 4th |
-## 4th Edition
-* Empire
-* Orcs & Goblins
-* Dwaves
-* Chaos Dwarfs
-* Dark Elves
-* Undead
-* Skaven
-* Wood Elves
-* Chaos
+| Orks & Goblins | Orcs & Goblins| 4th |
+| Zwerge| Dwaves| 4th |
+| Chaos Zwerge | Chaos Dwarfs| 4th |
+| Dunkelelfen | Dark Elves| 4th |
+| Untote | Undead| 4th |
+| Skaven | Skaven| 4th |
+| Waldelfen | Wood Elves| 4th |
+| Chaos | Chaos | 4th |
+
 
 ## 5th Edtion
 * High Elves
