@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* Check [versions of army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
+* ✅ Check [versions of army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
 * Check number of Helebardenträger of Empire
 * Add example army of empire
 * Print description of normal items
@@ -34,9 +34,6 @@
 
 
 # To-Dos
-* Add cover images to army books
-* Add German titles to army books
-* Add link to scanned content
 
 
 
