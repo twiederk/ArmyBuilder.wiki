@@ -11,22 +11,14 @@
 | Skaven | Skaven| 4th |
 | Waldelfen | Wood Elves| 4th |
 | Chaos | Chaos | 4th |
-
-
-## 5th Edtion
-* High Elves
-* Vampire Counts
-* Dogs of War
-* Lizardmen
-* Bretonnia
-* Realm of Chaos
-* Champions of Chaos
-
-## 6th Edition
-* Hordes of Chaos
-
-
-
+| Hochlelfen| High Elves | 5th |
+| Vampire| Vampire Counts | 5th |
+| Söldner| Dogs of War | 5th |
+| Echsenmenschen| Lizardmen | 5th |
+| Bretonia | Bretonnia | 5th |
+| Reich des Chaos| Realm of Chaos | 5th |
+| Champions des Chaos | Champions of Chaos | 5th |
+| Horden des Chaos | Hordes of Chaos | 6th |
 
 
 * Create own magic system
