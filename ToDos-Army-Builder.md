@@ -3,12 +3,7 @@
 * ✅ Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
 * Add example army of empire
 * ⭐ Add description of all magic items of High Elf, Dark Elf, Orc & Goblin, Dwarf and Empire army lists.
-* Print description of normal items
-* Add description to normal items: Sichelräder, Magische Kriegsbemalung, Armbrust
-* ⭐ Sort MainModelTreeNode of UnitTreeNode to have characters, before troopers
-* Fix equipment of Kriegswagen
-  * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
-  * Bündelmuskete, Pfefferbüchse, Hochland-Langbüchse, Donnerbüchse, Todeskragen, Hakenhellebarde, Morgenstern
+
 
 ### Images
 * Image of Dampfpanzer is missing
@@ -42,6 +37,12 @@
 
 
 # Ideas
+* Print description of normal items
+* Add description to normal items: Sichelräder, Magische Kriegsbemalung, Armbrust
+* ⭐ Sort MainModelTreeNode of UnitTreeNode to have characters, before troopers
+* Fix equipment of Kriegswagen
+  * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
+  * Bündelmuskete, Pfefferbüchse, Hochland-Langbüchse, Donnerbüchse, Todeskragen, Hakenhellebarde, Morgenstern
 
 
 
