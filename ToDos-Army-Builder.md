@@ -36,6 +36,8 @@
 
 
 # To-Dos
+* Add description of all magic items of High Elf, Dark Elf, Orc & Goblin, Dwarf and Empire army lists.
+  * Complete `resources\db\MagicItems.xlsx'
 
 
 
