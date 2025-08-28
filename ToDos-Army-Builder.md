@@ -1,7 +1,5 @@
 # Requirements
 ## Business
-* ✅ Check [versions of army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
-* Check number of Helebardenträger of Empire
 * Add example army of empire
 * Print description of normal items
 * Add description to normal items: Sichelräder, Magische Kriegsbemalung
@@ -12,7 +10,6 @@
 * Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
 * Add description to normal items, like range to Armbrust
 * ⭐ Add description of all magic items of High Elf, Dark Elf, Orc & Goblin, Dwarf and Empire army lists.
-* Add index on id columns: single_model(main_model_id), main_model_figure(main_model_id), slot_selection(slot_id), ...
 * Image of Dampfpanzer is missing
 * Using wrong image, because correct images is missing
 
@@ -30,6 +27,9 @@
 
 
 ## Technical
+* ✅ Check [versions of army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
+* ✅ Check number of Hellebardenträger of Empire
+* Add index on id columns: single_model(main_model_id), main_model_figure(main_model_id), slot_selection(slot_id), ...
 
 
 
