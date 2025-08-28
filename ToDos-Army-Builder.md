@@ -28,6 +28,7 @@
 
 
 ## Technical
+* ✅ Scan Chaos Dwarfs, Champions of Chaos, Bretonnen
 * ✅ Check [versions of army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
 * ✅ Check number of Hellebardenträger of Empire
 * Add index on id columns: single_model(main_model_id), main_model_figure(main_model_id), slot_selection(slot_id), ...
