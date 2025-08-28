@@ -1,5 +1,6 @@
 # Requirements
 ## Business
+* ✅ Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
 * Add example army of empire
 * Print description of normal items
 * Add description to normal items: Sichelräder, Magische Kriegsbemalung
@@ -7,7 +8,6 @@
 * Fix equipment of Kriegswagen
   * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
   * Bündelmuskete, Pfefferbüchse, Hochland-Langbüchse, Donnerbüchse, Todeskragen, Hakenhellebarde, Morgenstern
-* Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
 * Add description to normal items, like range to Armbrust
 * ⭐ Add description of all magic items of High Elf, Dark Elf, Orc & Goblin, Dwarf and Empire army lists.
 * Image of Dampfpanzer is missing
