@@ -6,8 +6,8 @@
 
 
 ### Images
-* ✅Add image of Dampfpanzer
-* ✅ Add proper images of Jungferngarde (Eigenproduktion), Phönixgarde (Eigenproduktion), Seegarde von Lothern (Eigenproduktion), Schattenkrieger (Eigenproduktion), Silberhelme (Eigenproduktion), Standartenträger der Hochelfen (Fremdfirma), Zwergen Champion mit Schwert (Games Workshop)
+* ✅ Add image of Dampfpanzer
+* ✅ Add proper images of self produced models for High Elves
 
 
 
