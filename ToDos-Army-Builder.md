@@ -16,7 +16,6 @@
 |100|Seegarde von Lothern|Eigenproduktion|
 |102|Schattenkrieger|Eigenproduktion|
 |104|Silberhelme|Eigenproduktion|
-|108|Zwillingsklinge|Eigenproduktion|
 |111|Standartenträger der Hochelfen|Fremdfirma|
 |216|Zwergen Champion mit Schwert|Games Workshop|
 
