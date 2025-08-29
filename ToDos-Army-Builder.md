@@ -6,18 +6,8 @@
 
 
 ### Images
-*  ✅Add image of Dampfpanzer
-* Using wrong image, because correct images is missing
-
-|Id|Name|producer|
-|:--------|:----:|:---:|
-|96|Jungferngarde|Eigenproduktion|
-|98|Phönixgarde|Eigenproduktion|
-|100|Seegarde von Lothern|Eigenproduktion|
-|102|Schattenkrieger|Eigenproduktion|
-|104|Silberhelme|Eigenproduktion|
-|111|Standartenträger der Hochelfen|Fremdfirma|
-|216|Zwergen Champion mit Schwert|Games Workshop|
+* ✅Add image of Dampfpanzer
+* ✅ Add proper images of Jungferngarde (Eigenproduktion), Phönixgarde (Eigenproduktion), Seegarde von Lothern (Eigenproduktion), Schattenkrieger (Eigenproduktion), Silberhelme (Eigenproduktion), Standartenträger der Hochelfen (Fremdfirma), Zwergen Champion mit Schwert (Games Workshop)
 
 
 
