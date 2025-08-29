@@ -26,6 +26,7 @@
 
 
 # Ideas
+* Add description to all magic items (109) not belonging to an army list
 * Print description of normal items
 * Add description to normal items: Sichelräder, Magische Kriegsbemalung, Armbrust
 * ⭐ Sort MainModelTreeNode of UnitTreeNode to have characters, before troopers
