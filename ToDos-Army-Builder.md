@@ -6,7 +6,7 @@
 
 
 ### Images
-* Image of Dampfpanzer is missing
+*  ✅Add image of Dampfpanzer
 * Using wrong image, because correct images is missing
 
 |Id|Name|producer|
