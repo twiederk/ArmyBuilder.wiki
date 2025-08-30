@@ -1,4 +1,11 @@
 # Domain
+* Add description to all magic items (109) not belonging to an army list
+* Print description of normal items
+* Add description to normal items: Sichelräder, Magische Kriegsbemalung, Armbrust
+* ⭐ Sort MainModelTreeNode of UnitTreeNode to have characters, before troopers
+* Fix equipment of Kriegswagen
+  * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
+  * Bündelmuskete, Pfefferbüchse, Hochland-Langbüchse, Donnerbüchse, Todeskragen, Hakenhellebarde, Morgenstern
 * Display proper costs for equipment for single models with cost <= 5
 * Create separate private repository for ArmyBuilder resources
 * Add description and image to mount models
@@ -44,7 +51,6 @@
 
 
 ## NewArmyView
-* Display number of figures to each army in NewArmyView
 
 
 ## ArmyView
@@ -65,12 +71,6 @@
 * Display ArmyCategoryPoints
 * When I drop a main model on an empty space in the army tree a new unit is created.
 * Display total point to right of TreeView, use whole width for each TreeNode
-* 🧑‍🦰 When I double click on a model in the army list, the model is added to the selected unit
-* 🧑‍🦰 Move main models from one unit to another
-* 🧑‍🦰 Move units in army
-* 🧑‍🦰 Mouse wheel should scroll items in drop down
-* 🧑‍🦰 When adding a champion to a unit the proper equipment is assigned
-* 🧑‍🦰 When adding a hero to a unit the user get asked if the proper eqiupment should be added
 
 
 ## SelectMountWindow
