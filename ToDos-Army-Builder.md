@@ -20,12 +20,12 @@
 
 
 # To-Dos
-* Add description of all magic items of High Elf, Dark Elf, Orc & Goblin, Dwarf and Empire army lists.
-  * Complete `resources\db\MagicItems.xlsx'
+
 
 
 
 # Ideas
+* `Axt Morgor` and `Morgors Axt` exist twice as magic item
 * Add description to all magic items (109) not belonging to an army list
 * Print description of normal items
 * Add description to normal items: Sichelräder, Magische Kriegsbemalung, Armbrust
