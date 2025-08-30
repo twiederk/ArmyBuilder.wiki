@@ -79,13 +79,13 @@ SELECT COUNT(*) FROM slot;
 SELECT COUNT(*) FROM slot_selection;
 -- => 258
 SELECT count(*) FROM mount_model;
--- => 97
+-- => 98
 SELECT count(*) FROM figure;
--- => 468
+-- => 469
 SELECT count(*) FROM main_model_figure;
--- => 344
+-- => 452
 SELECT sum(number_of_figures) FROM figure;
--- => 2199
+-- => 2200
 ```
 
 ## Select statements
