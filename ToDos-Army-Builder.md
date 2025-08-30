@@ -23,6 +23,8 @@
 
 
 # Ideas
+* Fix publish warning: `C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\Microsoft.Common.CurrentVersion.targets(4701,5): Warning MSB3331: Unable to apply publish properties for item "images\empire\empire_ludwig_schwartzhelm.jpg".`
+
 * `Axt Morgor` and `Morgors Axt` exist twice as magic item
 * Add description to all magic items (109) not belonging to an army list
 * Print description of normal items
