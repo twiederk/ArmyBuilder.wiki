@@ -2,7 +2,7 @@
 ## Business
 * ✅ Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
 * ✅ Add example army of empire
-* ⭐ Add description of all magic items of High Elf, Dark Elf, Orc & Goblin, Dwarf and Empire army lists.
+* ✅ Add description of all magic items of High Elf, Dark Elf, Orc & Goblin, Dwarf and Empire army lists.
 
 
 ### Images
