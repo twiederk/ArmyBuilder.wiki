@@ -3,9 +3,6 @@
 * ✅ Add range to war machines (Flammenkanone, Steinscheuder, Orgelkanone, Speerschleuder usw.)
 * ✅ Add example army of empire
 * ✅ Add description of all magic items of High Elf, Dark Elf, Orc & Goblin, Dwarf and Empire army lists.
-
-
-### Images
 * ✅ Add image of Dampfpanzer
 * ✅ Add proper images of self produced models for High Elves
 
@@ -15,12 +12,13 @@
 * ✅ Scan Chaos Dwarfs, Champions of Chaos, Bretonnen
 * ✅ Check [versions of army books](https://en.wikipedia.org/wiki/Warhammer_Army_Book)
 * ✅ Check number of Hellebardenträger of Empire
-* Add index on id columns: single_model(main_model_id), main_model_figure(main_model_id), slot_selection(slot_id), ...
+* ✅ Add index on id columns: single_model(main_model_id), main_model_figure(main_model_id), slot_selection(slot_id), ...
 
 
 
 # To-Dos
-
+* DoD
+* Release
 
 
 
@@ -33,7 +31,6 @@
 * Fix equipment of Kriegswagen
   * Rename Pellet Musket to Bündelmuskete oder Pfefferbüchse
   * Bündelmuskete, Pfefferbüchse, Hochland-Langbüchse, Donnerbüchse, Todeskragen, Hakenhellebarde, Morgenstern
-
 
 
 
