@@ -59,7 +59,7 @@ SELECT count(*) FROM main_model;
 SELECT count(*) FROM single_model;
 -- => 1009
 SELECT count(*) FROM melee_weapon;
--- => 202
+-- => 201
 SELECT count(*) FROM ranged_weapon;
 -- => 21
 SELECT count(*) FROM armor;
@@ -73,7 +73,7 @@ SELECT count(*) FROM instrument;
 SELECT count(*) FROM misc;
 -- => 88
 SELECT count(*) FROM item;
--- => 448
+-- => 447
 SELECT COUNT(*) FROM slot;
 -- => 2156
 SELECT COUNT(*) FROM slot_selection;
