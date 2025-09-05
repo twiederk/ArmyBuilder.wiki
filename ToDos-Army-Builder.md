@@ -17,7 +17,7 @@
 
 
 # To-Dos
-
+* Add instructions for AI
 
 
 # Ideas
