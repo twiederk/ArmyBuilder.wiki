@@ -1,4 +1,5 @@
 # Domain
+* Orcs & Goblin army list is missing Waldspinne as mount
 * Add description to all magic items (109) not belonging to an army list
 * Print description of normal items
 * Add description to normal items: Sichelräder, Magische Kriegsbemalung, Armbrust
